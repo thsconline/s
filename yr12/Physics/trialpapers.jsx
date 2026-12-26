@@ -83,7 +83,9 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 6528)}>Baulkham Hills 2011 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 6528)}>Baulkham Hills 2021 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 6528)}>Baulkham Hills 2022 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 6528)}>Baulkham Hills 2023 w. sol</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6528)}>Baulkham Hills 2023 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6528)}>Baulkham Hills 2024</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6528)}>Baulkham Hills 2025</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Caringbah</summary><br />
 <span className="content">
@@ -113,6 +115,7 @@ export default function Page() {
 <tr><td><details open><summary>Cherrybrook Tech</summary><br />
 <span className="content">
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 6528)}>Cherrybrook Tech 2019</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6528)}>Cherrybrook Tech 2024</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 6528)}>Cherrybrook Tech 2025 w. sol</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Cranbrook</summary><br />
@@ -233,7 +236,7 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 6528)}>North Sydney Boys 2021 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 6528)}>North Sydney Boys 2022 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 6528)}>North Sydney Boys 2023 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 6528)}>North Sydney Boys 2025</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6528)}>North Sydney Boys 2025 w. sol</a>
 </span></details></td></tr>
 <tr><td><details open><summary>North Sydney Girls</summary><br />
 <span className="content">

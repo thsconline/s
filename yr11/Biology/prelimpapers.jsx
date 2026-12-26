@@ -48,6 +48,7 @@ export default function Page() {
 </span></details></td></tr>
 <tr><td><details open><summary>Fort St</summary><br />
 <span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1368)}>Fort St 2018</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1368)}>Fort St 2022 w. sol</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Girraween</summary><br />
@@ -78,6 +79,10 @@ export default function Page() {
 <span className="content">
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1368)}>Manly 2019 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1368)}>Manly 2020 w. sol</a>
+</span></details></td></tr>
+<tr><td><details open><summary>Normanhurst Boys</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1368)}>Normanhurst Boys 2023 w. sol</a>
 </span></details></td></tr>
 <tr><td><details open><summary>North Sydney Girls</summary><br />
 <span className="content">

@@ -42,6 +42,10 @@ export default function Page() {
 <li>To contribute past papers or other practice questions, <a href="/s/upload">upload files here</a></li>
 </ul></td></tr>
 
+<tr><td><details open><summary>Abbotsleigh</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1818)}>Abbotsleigh 2025</a>
+</span></details></td></tr>
 <tr><td><details open><summary>Barker</summary><br />
 <span className="content">
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1818)}>Barker 2019</a>
@@ -122,6 +126,7 @@ export default function Page() {
 </span></details></td></tr>
 <tr><td><details open><summary>North Sydney Boys</summary><br />
 <span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1818)}>North Sydney Boys 2019 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1818)}>North Sydney Boys 2024 w. sol</a>
 </span></details></td></tr>
 <tr><td><details open><summary>North Sydney Girls</summary><br />

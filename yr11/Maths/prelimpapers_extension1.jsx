@@ -156,6 +156,11 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5238)}>Gosford 2020 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5238)}>Gosford 2022 w. sol</a>
 </span></details></td></tr>
+<tr><td><details open><summary>Hills Grammar</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5238)}>Hills Grammar 2021</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5238)}>Hills Grammar 2023</a>
+</span></details></td></tr>
 <tr><td><details open><summary>Hornsby Girls</summary><br />
 <span className="content">
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5238)}>Hornsby Girls 2004 w. sol</a><br />

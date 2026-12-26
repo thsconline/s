@@ -42,6 +42,10 @@ export default function Page() {
 <li>To contribute past papers or other practice questions, <a href="/s/upload">upload files here</a></li>
 </ul></td></tr>
 
+<tr><td><details open><summary>Amity</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1378)}>Amity 2023 w. sol</a>
+</span></details></td></tr>
 <tr><td><details open><summary>Ascham</summary><br />
 <span className="content">
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1378)}>Ascham 2005</a><br />
@@ -66,6 +70,11 @@ export default function Page() {
 <tr><td><details open><summary>Caringbah</summary><br />
 <span className="content">
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1378)}>Caringbah 2021</a>
+</span></details></td></tr>
+<tr><td><details open><summary>Cranbrook</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1378)}>Cranbrook 2021</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1378)}>Cranbrook 2023</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Girraween</summary><br />
 <span className="content">
@@ -97,7 +106,8 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1378)}>James Ruse 2010 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1378)}>James Ruse 2020 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1378)}>James Ruse 2021 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1378)}>James Ruse 2022</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1378)}>James Ruse 2022</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1378)}>James Ruse 2023</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Kings</summary><br />
 <span className="content">

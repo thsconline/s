@@ -228,6 +228,10 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5336)}>Pymble 2002 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5336)}>Pymble 2003 w. sol</a>
 </span></details></td></tr>
+<tr><td><details open><summary>Redlands</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5336)}>Redlands 2022 w. sol</a>
+</span></details></td></tr>
 <tr><td><details open><summary>Riverview</summary><br />
 <span className="content">
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5336)}>Riverview 2008 w. sol</a>

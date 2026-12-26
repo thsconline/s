@@ -50,7 +50,8 @@ export default function Page() {
 <tr><td><details open><summary>Barker</summary><br />
 <span className="content">
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>Barker 2006 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>Barker 2007 w. sol</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>Barker 2007 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>Barker 2019</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Cheltenham Girls</summary><br />
 <span className="content">
@@ -84,26 +85,6 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>Hurlstone 2010 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>Hurlstone 2011 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>Hurlstone 2012 w. sol</a>
-</span></details></td></tr>
-<tr><td><details open><summary>James Ruse</summary><br />
-<span className="content">
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>James Ruse 2001</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>James Ruse 2002 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>James Ruse 2003 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>James Ruse 2004 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>James Ruse 2005 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>James Ruse 2006 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>James Ruse 2007 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>James Ruse 2008 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>James Ruse 2009 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>James Ruse 2010 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>James Ruse 2011 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>James Ruse 2012 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>James Ruse 2013 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>James Ruse 2014 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>James Ruse 2015 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>James Ruse 2016 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1826)}>James Ruse 2019 w. sol</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Killara</summary><br />
 <span className="content">
@@ -198,7 +179,8 @@ export default function Page() {
 </span></details></td></tr>
 
 <tr><td><h5 id="task-2-exams">CT2 Feb-Mar Assessments</h5></td></tr>
-<tr><td>No exams. See also the HY exams posted above.</td></tr>
+<tr className="content"><td>Typically Task 2 exams held in Term 1. See also the <a href="#half-yearly-exams">HY exams posted above.</a></td></tr>
+
 <tr><td><h5 id="task-3-exams">CT3 May-Jun Assessments</h5></td></tr>
 <tr className="content"><td>Typically Task 3 exams held in Term 2</td></tr>
 <tr><td>&#160;</td></tr>

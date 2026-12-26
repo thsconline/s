@@ -68,7 +68,6 @@ export default function Page() {
 </span></details></td></tr>
 <tr><td><details open><summary>James Ruse</summary><br />
 <span className="content">
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 6526)}>James Ruse 2019</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 6526)}>James Ruse 2024</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Shore</summary><br />
@@ -112,7 +111,8 @@ export default function Page() {
 </span></details></td></tr>
 
 <tr><td><h5 id="task-2-exams">CT2 Feb-Mar Assessments</h5></td></tr>
-<tr><td>No exams. See also the HY exams posted above.</td></tr>
+<tr className="content"><td>Typically Task 2 exams held in Term 1. See also the <a href="#half-yearly-exams">HY exams posted above.</a></td></tr>
+
 <tr><td><h5 id="task-3-exams">CT3 May-Jun Assessments</h5></td></tr>
 <tr className="content"><td>Typically Task 3 exams held in Term 2</td></tr>
 <tr><td>&#160;</td></tr>

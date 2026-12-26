@@ -79,7 +79,7 @@ export default function Page() {
 <span className="content">
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5328)}>Ascham 1999 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5328)}>Ascham 2000 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 5328)}>Ascham 2001</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5328)}>Ascham 2001 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5328)}>Ascham 2003 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5328)}>Ascham 2004 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5328)}>Ascham 2007 w. sol</a><br />
@@ -116,7 +116,8 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5328)}>Barker 2022 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5328)}>Barker 2023 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5328)}>Barker 2024 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 5328)}>Barker 2025 w. sol</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5328)}>Barker 2025 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5328)}>Barker 2026</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Baulkham Hills</summary><br />
 <span className="content">

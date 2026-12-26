@@ -93,7 +93,8 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Baulkham Hills 2019 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Baulkham Hills 2020 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Baulkham Hills 2021</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Baulkham Hills 2022 w. sol</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Baulkham Hills 2022 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Baulkham Hills 2025</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Blacktown Boys</summary><br />
 <span className="content">
@@ -198,12 +199,14 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>James Ruse 2022 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>James Ruse 2023 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>James Ruse 2024 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>James Ruse 2025 w. sol</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>James Ruse 2025 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>James Ruse 2026 w. sol</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Killara</summary><br />
 <span className="content">
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Killara 2016 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Killara 2019 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Killara 2021 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Killara 2025 w. sol</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Kincoppal</summary><br />
@@ -222,7 +225,7 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Knox 2007</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Knox 2019 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Knox 2020 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Knox 2026</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Knox 2026 w. sol</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Loreto Normanhurst</summary><br />
 <span className="content">
@@ -247,7 +250,7 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Normanhurst Boys 2021 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Normanhurst Boys 2022 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Normanhurst Boys 2023 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Normanhurst Boys 2025</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Normanhurst Boys 2025 w. sol</a>
 </span></details></td></tr>
 <tr><td><details open><summary>North Sydney Boys</summary><br />
 <span className="content">
@@ -259,10 +262,11 @@ export default function Page() {
 <span className="content">
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>North Sydney Girls 2019 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>North Sydney Girls 2020 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>North Sydney Girls 2021</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>North Sydney Girls 2021 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>North Sydney Girls 2022 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>North Sydney Girls 2023</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>North Sydney Girls 2024 w. sol</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>North Sydney Girls 2023 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>North Sydney Girls 2024 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>North Sydney Girls 2025 w. sol</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Penrith</summary><br />
 <span className="content">
@@ -324,7 +328,8 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Sydney Boys 2019 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Sydney Boys 2020 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Sydney Boys 2022 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Sydney Boys 2023 w. sol</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Sydney Boys 2023 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Sydney Boys 2025</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Sydney Girls</summary><br />
 <span className="content">
@@ -362,6 +367,11 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Sydney Tech 2013 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Sydney Tech 2021 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>Sydney Tech 2025</a>
+</span></details></td></tr>
+<tr><td><details open><summary>William Carey</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>William Carey 2014 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1828)}>William Carey 2016 w. sol</a>
 </span></details></td></tr>
 
 </tbody></table>

@@ -51,7 +51,8 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 2718)}>Abbotsleigh 2022 P1</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 2718)}>Abbotsleigh 2023 P1</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 2718)}>Abbotsleigh 2024 P1</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 2718)}>Abbotsleigh 2025 P1</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 2718)}>Abbotsleigh 2025 P1</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 2718)}>Abbotsleigh 2026 P1</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Ascham</summary><br />
 <span className="content">
@@ -66,6 +67,7 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 2718)}>Barker 2021 P1</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 2718)}>Barker 2022 P1</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 2718)}>Barker 2023 P1</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 2718)}>Barker 2025 P1</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 2718)}>Barker 2026 P1</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Baulkham Hills</summary><br />
@@ -193,7 +195,8 @@ export default function Page() {
 <span className="content">
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 2718)}>Newington 2021 P1</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 2718)}>Newington 2022 P1</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 2718)}>Newington 2023 P1</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 2718)}>Newington 2023 P1</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 2718)}>Newington 2026 P1</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Normanhurst Boys</summary><br />
 <span className="content">

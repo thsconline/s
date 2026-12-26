@@ -43,7 +43,7 @@ export default function Page() {
 <span style={{ paddingLeft: '29px' }}>13 papers online, 13 w. sol</span></span><br />
 <span><img src="/s/images/icon_folder.png" />&#160;&#160;
 <a href="prelimpapers_extension1.html">Maths Ext 1 Year 11 Yearly Papers </a><br />
-<span style={{ paddingLeft: '29px' }}>264 papers online, 238 w. sol</span></span><br />
+<span style={{ paddingLeft: '29px' }}>266 papers online, 238 w. sol</span></span><br />
 <br />
 <span><img src="/s/images/icon_folder.png" />&#160;&#160;
 <a href="assessment-tasks_advanced.html">Maths (2U) Internal Assessment Tasks</a><br />
