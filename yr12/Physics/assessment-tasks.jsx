@@ -112,6 +112,7 @@ export default function Page() {
 
 <tr><td><h5 id="task-2-exams">CT2 Feb-Mar Assessments</h5></td></tr>
 <tr className="content"><td>Typically Task 2 exams held in Term 1. See also the <a href="#half-yearly-exams">HY exams posted above.</a></td></tr>
+<tr><td>&#160;</td></tr>
 
 <tr><td><details open><summary>Abbotsleigh</summary><br />
 <span className="content">
@@ -159,6 +160,16 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 6523)}>Hurlstone 2009 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 6523)}>Hurlstone 2010 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 6523)}>Hurlstone 2011 w. sol</a>
+</span></details></td></tr>
+<tr><td><details open><summary>James Ruse</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6523)}>James Ruse 2010 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6523)}>James Ruse 2011 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6523)}>James Ruse 2012 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6523)}>James Ruse 2013 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6523)}>James Ruse 2014 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6523)}>James Ruse 2015 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6523)}>James Ruse 2016 w. sol</a>
 </span></details></td></tr>
 
 </tbody></table>

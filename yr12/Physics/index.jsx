@@ -39,7 +39,7 @@ export default function Page() {
 <span style={{ paddingLeft: '29px' }}>186 papers online, 130 w. sol</span></span><br />
 <span><img src="/s/images/icon_folder.png" />&#160;&#160;
 <a href="assessment-tasks.html">Physics Internal Assessment Tasks</a><br />
-<span style={{ paddingLeft: '29px' }}>55 papers online, 49 w. sol</span></span><br />
+<span style={{ paddingLeft: '29px' }}>62 papers online, 56 w. sol</span></span><br />
 </div></div></div></div>
 </div>
         </>
