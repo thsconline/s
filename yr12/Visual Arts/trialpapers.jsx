@@ -47,6 +47,7 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 8678)}>Barker 2022</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 8678)}>Barker 2023 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 8678)}>Barker 2024 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 8678)}>Barker 2025 w. sol</a>
 </span></td></tr>
 <tr><td>Shore<br />
 <span className="content">

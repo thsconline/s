@@ -35,7 +35,7 @@ export default function Page() {
 
 <span><img src="/s/images/icon_folder.png" />&#160;&#160;
 <a href="trialpapers.html">Visual Arts Trial Papers</a><br />
-<span style={{ paddingLeft: '29px' }}>5 papers online, 2 w. sol</span></span><br />
+<span style={{ paddingLeft: '29px' }}>6 papers online, 3 w. sol</span></span><br />
 </div></div></div></div>
 </div>
         </>
