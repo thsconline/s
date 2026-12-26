@@ -113,6 +113,41 @@ export default function Page() {
 <tr><td><h5 id="task-2-exams">CT2 Feb-Mar Assessments</h5></td></tr>
 <tr className="content"><td>Typically Task 2 exams held in Term 1. See also the <a href="#half-yearly-exams">HY exams posted above.</a></td></tr>
 
+<tr><td><details open><summary>Abbotsleigh</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6522)}>Abbotsleigh 2023 w. sol</a>
+</span></details></td></tr>
+<tr><td><details open><summary>James Ruse</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6522)}>James Ruse 2010 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6522)}>James Ruse 2011 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6522)}>James Ruse 2012 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6522)}>James Ruse 2013 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6522)}>James Ruse 2014 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6522)}>James Ruse 2015 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6522)}>James Ruse 2016 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6522)}>James Ruse 2019 w. sol</a>
+</span></details></td></tr>
+<tr><td><details open><summary>North Sydney Boys</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6522)}>North Sydney Boys 2021 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6522)}>North Sydney Boys 2022 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6522)}>North Sydney Boys 2023 w. sol</a>
+</span></details></td></tr>
+<tr><td><details open><summary>North Sydney Girls</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6522)}>North Sydney Girls 2019 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6522)}>North Sydney Girls 2020 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6522)}>North Sydney Girls 2021 w. sol</a>
+</span></details></td></tr>
+<tr><td><details open><summary>Pymble</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6522)}>Pymble 2019 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6522)}>Pymble 2020 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6522)}>Pymble 2021 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6522)}>Pymble 2022 w. sol</a>
+</span></details></td></tr>
+
 <tr><td><h5 id="task-3-exams">CT3 May-Jun Assessments</h5></td></tr>
 <tr className="content"><td>Typically Task 3 exams held in Term 2</td></tr>
 <tr><td>&#160;</td></tr>
