@@ -285,6 +285,10 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5221)}>Newington 2022</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5221)}>Newington 2023</a>
 </span></details></td></tr>
+<tr><td><details open><summary>Normanhurst Boys</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5221)}>Normanhurst Boys 2021 w. sol</a>
+</span></details></td></tr>
 <tr><td><details open><summary>North Sydney Boys</summary><br />
 <span className="content">
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5221)}>North Sydney Boys 2013 w. sol</a>
@@ -354,6 +358,7 @@ export default function Page() {
 <tr><td><details open><summary>Normanhurst Boys</summary><br />
 <span className="content">
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5222)}>Normanhurst Boys 2019 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5222)}>Normanhurst Boys 2021 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5222)}>Normanhurst Boys 2023 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5222)}>Normanhurst Boys 2024 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5222)}>Normanhurst Boys 2025 w. sol</a>

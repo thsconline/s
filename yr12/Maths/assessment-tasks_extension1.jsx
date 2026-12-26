@@ -393,7 +393,8 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5331)}>Girraween 2020 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5331)}>Girraween 2021 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5331)}>Girraween 2023 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 5331)}>Girraween 2024 w. sol</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5331)}>Girraween 2024 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5331)}>Girraween 2025 w. sol</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Glenwood</summary><br />
 <span className="content">
@@ -416,7 +417,8 @@ export default function Page() {
 </span></details></td></tr>
 <tr><td><details open><summary>Hurlstone</summary><br />
 <span className="content">
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 5331)}>Hurlstone 2021 w. sol</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5331)}>Hurlstone 2021 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5331)}>Hurlstone 2024 w. sol</a>
 </span></details></td></tr>
 <tr><td><details open><summary>James Ruse</summary><br />
 <span className="content">
@@ -482,7 +484,12 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5331)}>North Sydney Girls 2012 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5331)}>North Sydney Girls 2013 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5331)}>North Sydney Girls 2014 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 5331)}>North Sydney Girls 2015 w. sol</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5331)}>North Sydney Girls 2015 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5331)}>North Sydney Girls 2022 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5331)}>North Sydney Girls 2023 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5331)}>North Sydney Girls 2024 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5331)}>North Sydney Girls 2025 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5331)}>North Sydney Girls 2026 w. sol</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Pymble</summary><br />
 <span className="content">
@@ -573,7 +580,9 @@ export default function Page() {
 </span></details></td></tr>
 <tr><td><details open><summary>Hurlstone</summary><br />
 <span className="content">
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 5332)}>Hurlstone 2021 w. sol</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5332)}>Hurlstone 2021 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5332)}>Hurlstone 2022 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5332)}>Hurlstone 2024 w. sol</a>
 </span></details></td></tr>
 <tr><td><details open><summary>James Ruse</summary><br />
 <span className="content">
@@ -689,7 +698,9 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5333)}>Girraween 2004 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5333)}>Girraween 2005</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5333)}>Girraween 2006 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 5333)}>Girraween 2007 w. sol</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5333)}>Girraween 2007 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5333)}>Girraween 2024 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5333)}>Girraween 2025 w. sol</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Gosford</summary><br />
 <span className="content">

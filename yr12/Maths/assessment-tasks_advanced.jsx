@@ -310,7 +310,7 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5321)}>Hurlstone 2010 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5321)}>Hurlstone 2012 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5321)}>Hurlstone 2021 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 5321)}>Hurlstone 2023</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5321)}>Hurlstone 2024 w. sol</a>
 </span></details></td></tr>
 <tr><td><details open><summary>James Ruse</summary><br />
 <span className="content">
@@ -459,6 +459,7 @@ export default function Page() {
 <tr><td><details open><summary>Hurlstone</summary><br />
 <span className="content">
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5322)}>Hurlstone 2021 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 5322)}>Hurlstone 2022 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5322)}>Hurlstone 2023 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5322)}>Hurlstone 2024 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 5322)}>Hurlstone 2025 w. sol</a>

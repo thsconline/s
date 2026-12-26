@@ -47,13 +47,13 @@ export default function Page() {
 <br />
 <span><img src="/s/images/icon_folder.png" />&#160;&#160;
 <a href="assessment-tasks_advanced.html">Maths (2U) Internal Assessment Tasks</a><br />
-<span style={{ paddingLeft: '29px' }}>229 papers online, 216 w. sol</span></span><br />
+<span style={{ paddingLeft: '29px' }}>231 papers online, 218 w. sol</span></span><br />
 <span><img src="/s/images/icon_folder.png" />&#160;&#160;
 <a href="assessment-tasks_accelerated.html">Maths Accelerated Internal Assessment Tasks</a><br />
 <span style={{ paddingLeft: '29px' }}>6 papers online, 5 w. sol</span></span><br />
 <span><img src="/s/images/icon_folder.png" />&#160;&#160;
 <a href="assessment-tasks_extension1.html">Maths Ext 1 Internal Assessment Tasks</a><br />
-<span style={{ paddingLeft: '29px' }}>215 papers online, 191 w. sol</span></span><br />
+<span style={{ paddingLeft: '29px' }}>216 papers online, 192 w. sol</span></span><br />
 </div></div></div></div>
 </div>
         </>

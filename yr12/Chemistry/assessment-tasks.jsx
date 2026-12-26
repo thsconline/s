@@ -118,12 +118,26 @@ export default function Page() {
 <span className="content">
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Abbotsleigh 2025</a>
 </span></details></td></tr>
+<tr><td><details open><summary>Amity</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Amity 2019</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Amity 2020</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Amity 2021</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Amity 2022 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Amity 2023</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Amity 2024 w. sol</a>
+</span></details></td></tr>
+<tr><td><details open><summary>Fort St</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Fort St 2023 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Fort St 2024 w. sol</a>
+</span></details></td></tr>
 <tr><td><details open><summary>Hornsby Girls</summary><br />
 <span className="content">
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Hornsby Girls 2020</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Hornsby Girls 2021</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Hornsby Girls 2019</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Hornsby Girls 2021 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Hornsby Girls 2022</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Hornsby Girls 2023</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Hornsby Girls 2023 w. sol</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Hurlstone</summary><br />
 <span className="content">
@@ -154,16 +168,30 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>James Ruse 2018 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>James Ruse 2019 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>James Ruse 2021 w. sol</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>James Ruse 2022 w. sol</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>James Ruse 2022 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>James Ruse 2023 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>James Ruse 2024 w. sol</a>
+</span></details></td></tr>
+<tr><td><details open><summary>Killara</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Killara 2023 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Killara 2024 w. sol</a>
 </span></details></td></tr>
 <tr><td><details open><summary>Knox</summary><br />
 <span className="content">
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Knox 2022</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Knox 2020</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Knox 2021</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Knox 2022 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Knox 2022</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Knox 2023 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Knox 2024 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Knox 2025</a>
 </span></details></td></tr>
 <tr><td><details open><summary>North Sydney Boys</summary><br />
 <span className="content">
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>North Sydney Boys 2021</a><br />
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>North Sydney Boys 2022</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>North Sydney Boys 2020</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>North Sydney Boys 2021 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>North Sydney Boys 2022 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>North Sydney Boys 2024</a>
 </span></details></td></tr>
 <tr><td><details open><summary>North Sydney Girls</summary><br />
@@ -175,7 +203,17 @@ export default function Page() {
 </span></details></td></tr>
 <tr><td><details open><summary>Scots</summary><br />
 <span className="content">
-<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Scots 2018 w. sol</a>
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Scots 2018 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Scots 2023 w. sol</a>
+</span></details></td></tr>
+<tr><td><details open><summary>Sydney Boys</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Sydney Boys 2023 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Sydney Boys 2024 w. sol</a>
+</span></details></td></tr>
+<tr><td><details open><summary>Sydney Girls</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 1821)}>Sydney Girls 2022 w. sol</a>
 </span></details></td></tr>
 
 <tr><td><h5 id="task-2-exams">CT2 Feb-Mar Assessments</h5></td></tr>

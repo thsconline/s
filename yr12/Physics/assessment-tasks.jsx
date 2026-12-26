@@ -94,6 +94,10 @@ export default function Page() {
 <tr className="content"><td>Typically Task 1 exams held in Term 4.<br /> <span style={{ color: '#0000FF' }}><b>Note: </b></span> The year listed is that which the paper was held not the graduating HSC year</td></tr>
 <tr><td>&#160;</td></tr>
 
+<tr><td><details open><summary>Abbotsleigh</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6521)}>Abbotsleigh 2021 w. sol</a>
+</span></details></td></tr>
 <tr><td><details open><summary>Hurlstone</summary><br />
 <span className="content">
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 6521)}>Hurlstone 2003</a><br />
@@ -105,9 +109,25 @@ export default function Page() {
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 6521)}>Hurlstone 2010 w. sol</a><br />
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 6521)}>Hurlstone 2011</a>
 </span></details></td></tr>
+<tr><td><details open><summary>James Ruse</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6521)}>James Ruse 2003</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6521)}>James Ruse 2006</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6521)}>James Ruse 2010 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6521)}>James Ruse 2011 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6521)}>James Ruse 2012 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6521)}>James Ruse 2013 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6521)}>James Ruse 2014 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6521)}>James Ruse 2015 w. sol</a><br />
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6521)}>James Ruse 2016 w. sol</a>
+</span></details></td></tr>
 <tr><td><details open><summary>Knox</summary><br />
 <span className="content">
 <a href="#v" onClick={(e) => pdf(e.currentTarget, 6521)}>Knox 2023</a>
+</span></details></td></tr>
+<tr><td><details open><summary>Normanhurst Boys</summary><br />
+<span className="content">
+<a href="#v" onClick={(e) => pdf(e.currentTarget, 6521)}>Normanhurst Boys 2023</a>
 </span></details></td></tr>
 
 <tr><td><h5 id="task-2-exams">CT2 Feb-Mar Assessments</h5></td></tr>
