@@ -9,10 +9,13 @@ export default defineConfig({
         emptyOutDir: true,
 
         rollupOptions: {
-            input: "app.jsx",
+            input: {
+                web: "app_web.js",
+                router: "app_router.js"
+            },
 
             output: {
-                entryFileNames: "app.js",
+                entryFileNames: "[name].js",
                 chunkFileNames: "assets/[name]-[hash].js",
                 assetFileNames: "assets/[name]-[hash][extname]"
             }
