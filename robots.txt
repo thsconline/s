@@ -1,2 +1,43 @@
+# Google
+User-agent: Googlebot
+Allow: /
+Disallow: /s/v
+Disallow: /s/api/
+Disallow: /s/d/
+Disallow: /s/fz/
+
+# Bing
+User-agent: Bingbot
+Allow: /
+Disallow: /s/v
+Disallow: /s/api/
+Disallow: /s/d/
+Disallow: /s/fz/
+
+# DuckDuckGo
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /s/v
+Disallow: /s/api/
+Disallow: /s/d/
+Disallow: /s/fz/
+
+# Yahoo
+User-agent: Slurp
+Allow: /
+Disallow: /s/v
+Disallow: /s/api/
+Disallow: /s/d/
+Disallow: /s/fz/
+
+# Apple
+User-agent: Applebot
+Allow: /
+Disallow: /s/v
+Disallow: /s/api/
+Disallow: /s/d/
+Disallow: /s/fz/
+
+# Block all other crawlers
 User-agent: *
 Disallow: /
