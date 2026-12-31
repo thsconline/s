@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://w3.org">
   <title>THSC Online Change Log</title>
-  <updated>2026-12-31T07:45:11Z</updated>
+  <updated>2026-12-31T10:53:49Z</updated>
   <id>urn:uuid:thsconline-papers-root</id>
   <entry xmlns="">
     <title>Roseville 2026 P1</title>
@@ -137,5 +137,270 @@
     <title>Barker 2026 w. sol</title>
     <collection>5348</collection>
     <updated>2026-12-31T07:45:11Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Riverview 2012 w. sol</title>
+    <collection>1578</collection>
+    <updated>2026-12-27T13:36:35Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2018</title>
+    <collection>1818</collection>
+    <updated>2026-12-27T16:10:58Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2011 w. sol</title>
+    <collection>1821</collection>
+    <updated>2026-12-27T07:45:10Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2012 w. sol</title>
+    <collection>1821</collection>
+    <updated>2026-12-27T07:47:02Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2013 w. sol</title>
+    <collection>1821</collection>
+    <updated>2026-12-27T07:46:44Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2014 w. sol</title>
+    <collection>1821</collection>
+    <updated>2026-12-27T07:46:54Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2015 w. sol</title>
+    <collection>1821</collection>
+    <updated>2026-12-27T07:47:10Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2017 w. sol</title>
+    <collection>1823</collection>
+    <updated>2026-12-27T07:48:36Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2002 w. sol</title>
+    <collection>1828</collection>
+    <updated>2026-12-28T00:15:54Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2017 w. sol</title>
+    <collection>1828</collection>
+    <updated>2026-12-27T07:50:27Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2023 w. sol</title>
+    <collection>2478</collection>
+    <updated>2026-12-27T08:30:42Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2015 w. sol</title>
+    <collection>5028</collection>
+    <updated>2026-12-27T23:33:26Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2026 w. sol</title>
+    <collection>5318</collection>
+    <updated>2026-12-27T07:33:04Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2005</title>
+    <collection>5326</collection>
+    <updated>2026-12-28T00:32:43Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2014 w. sol</title>
+    <collection>5328</collection>
+    <updated>2026-12-28T01:36:27Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2003 w. sol</title>
+    <collection>5328</collection>
+    <updated>2026-12-28T00:20:02Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2009 w. sol</title>
+    <collection>5328</collection>
+    <updated>2026-12-28T00:46:31Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2017 w. sol</title>
+    <collection>5328</collection>
+    <updated>2026-12-28T01:32:57Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2023</title>
+    <collection>5333</collection>
+    <updated>2026-12-27T07:24:18Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2008 w. sol</title>
+    <collection>5333</collection>
+    <updated>2026-12-28T05:26:56Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2003 w. sol</title>
+    <collection>5338</collection>
+    <updated>2026-12-27T07:25:13Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Cranbrook 2001 w. sol</title>
+    <collection>5338</collection>
+    <updated>2026-12-27T07:42:34Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2017 w. sol</title>
+    <collection>5338</collection>
+    <updated>2026-12-28T01:50:58Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2008 w. sol</title>
+    <collection>5338</collection>
+    <updated>2026-12-28T05:11:56Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2026-12-28T01:43:22Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2011 w. sol</title>
+    <collection>5341</collection>
+    <updated>2026-12-28T14:47:04Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2013 w. sol</title>
+    <collection>5341</collection>
+    <updated>2026-12-28T14:56:44Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2008 w. sol</title>
+    <collection>5341</collection>
+    <updated>2026-12-28T14:47:52Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2005 w. sol</title>
+    <collection>5341</collection>
+    <updated>2026-12-28T15:16:54Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2007 w. sol</title>
+    <collection>5341</collection>
+    <updated>2026-12-28T15:14:27Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2011 w. sol</title>
+    <collection>5343</collection>
+    <updated>2026-12-28T14:26:08Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2009 w. sol</title>
+    <collection>5343</collection>
+    <updated>2026-12-28T14:31:34Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2010 w. sol</title>
+    <collection>5343</collection>
+    <updated>2026-12-28T14:27:23Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2013 w. sol</title>
+    <collection>5343</collection>
+    <updated>2026-12-28T14:23:05Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2008 w. sol</title>
+    <collection>5343</collection>
+    <updated>2026-12-28T14:36:36Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2014 w. sol</title>
+    <collection>5343</collection>
+    <updated>2026-12-28T07:03:21Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2015 w. sol</title>
+    <collection>5343</collection>
+    <updated>2026-12-28T06:58:56Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2018 w. sol</title>
+    <collection>5343</collection>
+    <updated>2026-12-28T06:59:31Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2012 w. sol</title>
+    <collection>5346</collection>
+    <updated>2026-12-29T02:08:03Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2008 w. sol</title>
+    <collection>5346</collection>
+    <updated>2026-12-29T00:08:44Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2011 w. sol</title>
+    <collection>5346</collection>
+    <updated>2026-12-29T00:15:55Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2014 w. sol</title>
+    <collection>5346</collection>
+    <updated>2026-12-28T07:01:53Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2015 w. sol</title>
+    <collection>5346</collection>
+    <updated>2026-12-29T02:02:52Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2016 w. sol</title>
+    <collection>5346</collection>
+    <updated>2026-12-29T01:33:37Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Ascham 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2026-12-29T12:25:34Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2015 w. sol</title>
+    <collection>5348</collection>
+    <updated>2026-12-27T07:18:21Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2022 w. sol</title>
+    <collection>5348</collection>
+    <updated>2026-12-27T07:10:04Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2024 w. sol</title>
+    <collection>5348</collection>
+    <updated>2026-12-27T07:10:54Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Fort St 2013 w. sol</title>
+    <collection>5348</collection>
+    <updated>2026-12-30T03:54:18Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2010 w. sol</title>
+    <collection>5348</collection>
+    <updated>2026-12-29T02:45:04Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2011 w. sol</title>
+    <collection>5348</collection>
+    <updated>2026-12-28T02:10:17Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2003</title>
+    <collection>6523</collection>
+    <updated>2026-12-28T00:26:09Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2019 w. sol</title>
+    <collection>6528</collection>
+    <updated>2026-12-27T07:30:05Z</updated>
   </entry>
 </feed>
