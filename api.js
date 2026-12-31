@@ -781,19 +781,17 @@ function getFileName(viewno, titlex) {
    ========================================================= */
 
 async function fetchWorker(env, objectName, options = {}) {
-
-    const headers = new Headers(options.headers || {});
-
     return env.B2_WORKER.fetch(
         new Request(
             `https://b2.internal/${encodeURIComponent(objectName)}`,
             {
                 method: options.method || "GET",
-                headers
+                headers: options.headers || {}
             }
         )
     );
 }
+
 
 /* =========================================================
    API
@@ -1044,51 +1042,36 @@ export async function onRequest(context) {
 
         try {
 
-    console.log("GETPDF REQUEST:", {
-        viewno,
-        titlex,
-        filename,
-        pdfEndpoint
-    });
+            const response = await fetchWorker(
+                env,
+                pdfEndpoint,
+                {
+                    method: request.method,
+                    headers: {
+                        ...(request.headers.has("Range")
+                            ? {
+                                Range: request.headers.get("Range")
+                            }
+                            : {})
+                    }
+                }
+            );
 
-			const response = await fetchWorker(
-				env,
-				pdfEndpoint,
-				{
-					method: "GET",
-					headers: {
-						...(request.headers.has("Range")
-							? {
-								Range: request.headers.get("Range")
-							}
-							: {})
-					}
-				}
-			);
+            /*
+             * Preserve the Worker response and its streaming body.
+             */
+            return corsifyResponse(request, response);
 
-			console.log("B2 RESPONSE:", {
-				status: response.status,
-				statusText: response.statusText,
-				contentType: response.headers.get("Content-Type"),
-				contentLength: response.headers.get("Content-Length"),
-				contentRange: response.headers.get("Content-Range"),
-				acceptRanges: response.headers.get("Accept-Ranges")
-			});
+        } catch (error) {
 
-			return corsifyResponse(request, response);
-
-		} catch (error) {
-
-			console.error("GETPDF ERROR:", error);
-
-			return errorResponse(
-				request,
-				502,
-				error instanceof Error
-					? error.message
-					: "Unable to retrieve PDF"
-			);
-		}
+            return errorResponse(
+                request,
+                502,
+                error instanceof Error
+                    ? error.message
+                    : "Unable to retrieve PDF"
+            );
+        }
     }
 
 
