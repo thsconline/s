@@ -40,6 +40,7 @@ function selectworker(includeFallback = true) {
     : fallback;
 }
 
+
 async function download(viewno, titlex) {
     const API = "https://www.thsconline.net/api/v1";
     const encode = encodeURIComponent;
@@ -49,7 +50,9 @@ async function download(viewno, titlex) {
     }
 
     const request = async (url) => {
-        const response = await fetch(url, { cache: "no-cache" });
+        const response = await fetch(url, {
+            cache: "no-cache"
+        });
 
         if (!response.ok) {
             throw new Error(`Request failed: HTTP ${response.status}`);
@@ -60,7 +63,7 @@ async function download(viewno, titlex) {
 
     // 1. Fetch metadata
     const metadataUrl =
-        `${API}/getmetadata/${encode(viewno)}/${encode(titlex)}`;
+        `${API}/getMetadata/${encode(viewno)}/${encode(titlex)}`;
 
     const metadata = await (await request(metadataUrl)).json();
 
@@ -68,67 +71,32 @@ async function download(viewno, titlex) {
         throw new Error(metadata.error);
     }
 
-    const fragmentCount = Number(metadata.fragmentCount);
+    // 2. Download complete PDF
+    const pdfUrl =
+        `${API}/getPDF/${encode(viewno)}/${encode(titlex)}`;
 
-    if (!Number.isSafeInteger(fragmentCount) || fragmentCount < 1) {
-        throw new Error("Invalid fragment count.");
-    }
-
-    // 2. Download all fragments concurrently, preserving index order
-    const fragments = await Promise.all(
-        Array.from({ length: fragmentCount }, (_, index) => {
-            const url =
-                `${API}/getfragment/${encode(viewno)}/` +
-                `${encode(titlex)}/${index}`;
-
-            return request(url).then(response => response.arrayBuffer());
-        })
-    );
-
-    // 3. Combine fragments into the original GZIP stream
-    const totalLength = fragments.reduce(
-        (total, fragment) => total + fragment.byteLength,
-        0
-    );
-
-    const gzip = new Uint8Array(totalLength);
-    let offset = 0;
-
-    for (const fragment of fragments) {
-        gzip.set(new Uint8Array(fragment), offset);
-        offset += fragment.byteLength;
-    }
-
-    // 4. Decompress GZIP to PDF bytes
-    if (typeof DecompressionStream === "undefined") {
-        throw new Error(
-            "Your browser is not supported. Please update your browser."
-        );
-    }
-
-    const decompressedStream = new Blob([gzip])
-        .stream()
-        .pipeThrough(new DecompressionStream("gzip"));
+    const pdfResponse = await request(pdfUrl);
 
     const pdfBytes = new Uint8Array(
-        await new Response(decompressedStream).arrayBuffer()
+        await pdfResponse.arrayBuffer()
     );
 
-    // 5. Validate PDF signature
+    // 3. Validate PDF signature
     if (
         pdfBytes.length < 5 ||
         String.fromCharCode(...pdfBytes.subarray(0, 5)) !== "%PDF-"
     ) {
-        throw new Error("The decompressed data is not a valid PDF.");
+        throw new Error("The downloaded data is not a valid PDF.");
     }
 
-    // 6. Create PDF Blob
+    // 4. Create PDF Blob
     const pdfBlob = new Blob([pdfBytes], {
         type: "application/pdf"
     });
 
-    // 7. Determine a safe filename
-    let filename = metadata.originalFileName || `${titlex}.pdf`;
+    // 5. Determine a safe filename
+    let filename =
+        metadata.originalFileName || `${titlex}.pdf`;
 
     filename = filename.split(/[\\/]/).pop();
 
@@ -137,7 +105,7 @@ async function download(viewno, titlex) {
         filename = filename.replace(/\.[^.]+$/, "") + ".pdf";
     }
 
-    // 8. Trigger download
+    // 6. Trigger download
     const objectUrl = URL.createObjectURL(pdfBlob);
     const link = document.createElement("a");
 
@@ -149,11 +117,12 @@ async function download(viewno, titlex) {
     link.click();
     link.remove();
 
-    // Revoke after the browser has had time to process the download
+    // Revoke after the browser has processed the download
     setTimeout(() => URL.revokeObjectURL(objectUrl), 60000);
 
     return pdfBlob;
 }
+
 
 function loadshell()
 {
