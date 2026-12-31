@@ -1,2676 +1,3416 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://w3.org">
   <title>THSC Online Change Log</title>
-  <updated>2026-12-31T12:12:38Z</updated>
+  <updated>2026-12-31T12:13:01Z</updated>
   <id>urn:uuid:thsconline-papers-root</id>
-  <entry xmlns="">
-    <title>Girraween 2025 w. sol</title>
-    <collection>1368</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2025 w. sol</title>
-    <collection>1378</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2025</title>
-    <collection>1378</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2025 w. sol</title>
-    <collection>1578</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Shore 2025 w. sol</title>
-    <collection>1578</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Abbotsleigh 2025</title>
-    <collection>1818</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2025 w. sol</title>
-    <collection>1818</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Abbotsleigh 2025</title>
-    <collection>1821</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Knox 2025</title>
-    <collection>1821</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Amity 2025 w. sol</title>
-    <collection>1822</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Amity 2025 w. sol</title>
-    <collection>1823</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Abbotsleigh 2025 w. sol</title>
-    <collection>1828</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2025</title>
-    <collection>1828</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2025</title>
-    <collection>1828</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2025 w. sol</title>
-    <collection>1828</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Killara 2025 w. sol</title>
-    <collection>1828</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Normanhurst Boys 2025 w. sol</title>
-    <collection>1828</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2025 w. sol</title>
-    <collection>1828</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Pymble 2025</title>
-    <collection>1828</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Smiths Hill 2025</title>
-    <collection>1828</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2025</title>
-    <collection>1828</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2025 w. sol</title>
-    <collection>1828</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Tech 2025</title>
-    <collection>1828</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Abbotsleigh 2025 w. sol</title>
-    <collection>2478</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2025 w. sol</title>
-    <collection>2478</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Knox 2025 w. sol</title>
-    <collection>2478</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Newington 2025 w. sol</title>
-    <collection>2478</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Oxley 2025</title>
-    <collection>2478</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Riverview 2025 w. sol</title>
-    <collection>2478</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2025 w. sol</title>
-    <collection>2478</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2025</title>
-    <collection>2478</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Abbotsleigh 2025 P1</title>
-    <collection>2718</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2025 P1</title>
-    <collection>2718</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Fort St 2025 P1</title>
-    <collection>2718</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2025 P1</title>
-    <collection>2718</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Kambala 2025 P1</title>
-    <collection>2718</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Knox 2025 P1</title>
-    <collection>2718</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Boys 2025 P1</title>
-    <collection>2718</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2025 P1</title>
-    <collection>2718</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Pymble 2025 P1</title>
-    <collection>2718</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>St George Girls 2025 P1</title>
-    <collection>2718</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2025 P1</title>
-    <collection>2718</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2025 P1</title>
-    <collection>2718</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Abbotsleigh 2025 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2025 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Caringbah 2025 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Fort St 2025 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2025 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2025 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Manly 2025 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Boys 2025 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Pymble 2025 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Shore 2025 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>St George Girls 2025 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Abbotsleigh 2025</title>
-    <collection>2738</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Caringbah 2025</title>
-    <collection>2738</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2025</title>
-    <collection>2738</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2025</title>
-    <collection>2738</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Kambala 2025</title>
-    <collection>2738</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Knox 2025</title>
-    <collection>2738</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Normanhurst Boys 2025</title>
-    <collection>2738</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>St George Girls 2025</title>
-    <collection>2738</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2025</title>
-    <collection>2738</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Trinity Grammar 2025</title>
-    <collection>2738</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2025 w. sol</title>
-    <collection>5028</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Normanhurst Boys 2025 w. sol</title>
-    <collection>5098</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2025 w. sol</title>
-    <collection>5098</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2025 w. sol</title>
-    <collection>5098</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2025 w. sol</title>
-    <collection>5098</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Tech 2025 w. sol</title>
-    <collection>5098</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2025 w. sol</title>
-    <collection>5108</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2025 w. sol</title>
-    <collection>5108</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2025</title>
-    <collection>5108</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cheltenham Girls 2025</title>
-    <collection>5218G</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2025 w. sol</title>
-    <collection>5222</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Normanhurst Boys 2025 w. sol</title>
-    <collection>5222</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2025 w. sol</title>
-    <collection>5226</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cheltenham Girls 2025 w. sol</title>
-    <collection>5228</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hurlstone 2025 w. sol</title>
-    <collection>5228</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Knox 2025 w. sol</title>
-    <collection>5228</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Moriah 2025 w. sol</title>
-    <collection>5228</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Riverview 2025 w. sol</title>
-    <collection>5228</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>St George Girls 2025 w. sol</title>
-    <collection>5228</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Trinity Grammar 2025 w. sol</title>
-    <collection>5228</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Penrith 2025</title>
-    <collection>5231</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Boys 2025 w. sol</title>
-    <collection>5232</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2025 w. sol</title>
-    <collection>5236</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hurlstone 2025 w. sol</title>
-    <collection>5236</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2025 w. sol</title>
-    <collection>5238</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Caringbah 2025 w. sol</title>
-    <collection>5238</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2025 w. sol</title>
-    <collection>5238</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hurlstone 2025 w. sol</title>
-    <collection>5238</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Manly 2025 w. sol</title>
-    <collection>5238</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Moriah 2025 w. sol</title>
-    <collection>5238</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Penrith 2025</title>
-    <collection>5238</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Tech 2025 w. sol</title>
-    <collection>5238</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Abbotsleigh 2025</title>
-    <collection>5318</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Ascham 2025 w. sol</title>
-    <collection>5318</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2025 w. sol</title>
-    <collection>5318</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Blacktown Boys 2025 w. sol</title>
-    <collection>5318</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Caringbah 2025 w. sol</title>
-    <collection>5318</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hornsby Girls 2025 w. sol</title>
-    <collection>5318</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hunters Hill 2025 w. sol</title>
-    <collection>5318</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hurlstone 2025 w. sol</title>
-    <collection>5318</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Killara 2025 w. sol</title>
-    <collection>5318</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Riverview 2025 w. sol</title>
-    <collection>5318</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>St George Girls 2025 w. sol</title>
-    <collection>5318</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2025 w. sol</title>
-    <collection>5318</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2025 w. sol</title>
-    <collection>5321</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hurlstone 2025 w. sol</title>
-    <collection>5322</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2025 w. sol</title>
-    <collection>5323</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Abbotsleigh 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Blacktown Boys 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Caringbah 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Fort St 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Glenwood 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Gosford 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hills Grammar 2025</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hornsby Girls 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hunters Hill 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hurlstone 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Killara 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Manly 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Merewether 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Normanhurst Boys 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Boys 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Penrith 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Pymble 2025</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Riverview 2025</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>St George Girls 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Girls 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Tech 2025 w. sol</title>
-    <collection>5328</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2025 w. sol</title>
-    <collection>5331</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2025 w. sol</title>
-    <collection>5331</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2025 w. sol</title>
-    <collection>5333</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cherrybrook 2025 w. sol</title>
-    <collection>5333</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2025 w. sol</title>
-    <collection>5333</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2025 w. sol</title>
-    <collection>5336</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Abbotsleigh 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Ascham 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Blacktown Boys 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Caringbah 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Danebank 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Fort St 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Gosford 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hills Grammar 2025</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hornsby Girls 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hurlstone 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Killara 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Knox 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Manly 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Merewether 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Newcastle Grammar 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Normanhurst Boys 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Boys 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Penrith 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Pymble 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Riverview 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Roseville 2025</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Smiths Hill 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>St George Girls 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Girls 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Tech 2025 w. sol</title>
-    <collection>5338</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cranbrook 2025</title>
-    <collection>5341</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Kambala 2025 w. sol</title>
-    <collection>5341</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Fort St 2025 w. sol</title>
-    <collection>5342</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2025 w. sol</title>
-    <collection>5342</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hurlstone 2025 w. sol</title>
-    <collection>5342</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2025 w. sol</title>
-    <collection>5343</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hurlstone 2025</title>
-    <collection>5343</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Abbotsleigh 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Ascham 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Caringbah 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cheltenham Girls 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Fort St 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Gosford 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hills Grammar 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hornsby Girls 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hurlstone 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Killara 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Kinross Wolaroi 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Knox 2025</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Manly 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Merewether 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Newington 2025</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Normanhurst Boys 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Boys 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Penrith 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Pymble 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Riverview 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Smiths Hill 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>St George Girls 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Girls 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Tech 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Trinity Grammar 2025 w. sol</title>
-    <collection>5348</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Boys 2025 w. sol</title>
-    <collection>6518</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Abbotsleigh 2025</title>
-    <collection>6528</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2025</title>
-    <collection>6528</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2025</title>
-    <collection>6528</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cherrybrook Tech 2025 w. sol</title>
-    <collection>6528</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Knox 2025 w. sol</title>
-    <collection>6528</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Boys 2025 w. sol</title>
-    <collection>6528</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2025 w. sol</title>
-    <collection>6528</collection>
-    <updated>2026-12-31T11:07:08Z</updated>
-  </entry>
   <entry xmlns="">
     <title>Penrith 2024</title>
     <collection>1368</collection>
-    <updated>2025-09-10T10:43:29Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2024 w. sol</title>
     <collection>1378</collection>
-    <updated>2026-08-08T11:38:57Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2024</title>
     <collection>1378</collection>
-    <updated>2024-12-30T13:11:20Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Penrith 2024</title>
     <collection>1378</collection>
-    <updated>2026-10-17T13:20:20Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Ravenswood 2024 w. sol</title>
     <collection>1378</collection>
-    <updated>2026-04-04T04:42:36Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Smiths Hill 2024 w. sol</title>
     <collection>1378</collection>
-    <updated>2026-10-18T06:24:46Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024 w. sol</title>
     <collection>1818</collection>
-    <updated>2026-11-12T13:44:08Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2024 w. sol</title>
     <collection>1818</collection>
-    <updated>2026-01-14T12:43:44Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2024 w. sol</title>
     <collection>1818</collection>
-    <updated>2026-11-12T12:38:33Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2024 w. sol</title>
     <collection>1818</collection>
-    <updated>2025-09-10T11:05:04Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2024 w. sol</title>
     <collection>1818</collection>
-    <updated>2026-11-12T13:40:49Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Boys 2024 w. sol</title>
     <collection>1818</collection>
-    <updated>2026-11-12T14:24:57Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2024 w. sol</title>
     <collection>1818</collection>
-    <updated>2026-04-04T04:05:04Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Penrith 2024</title>
     <collection>1818</collection>
-    <updated>2026-01-13T21:30:30Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Riverview 2024 w. sol</title>
     <collection>1818</collection>
-    <updated>2026-10-17T13:41:31Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Girls 2024 w. sol</title>
     <collection>1818</collection>
-    <updated>2025-09-10T10:49:23Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Amity 2024 w. sol</title>
     <collection>1821</collection>
-    <updated>2026-12-23T11:05:15Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Fort St 2024 w. sol</title>
     <collection>1821</collection>
-    <updated>2026-12-23T11:15:55Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2024 w. sol</title>
     <collection>1821</collection>
-    <updated>2026-12-23T11:19:09Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2024 w. sol</title>
     <collection>1821</collection>
-    <updated>2026-12-23T11:18:03Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2024 w. sol</title>
     <collection>1821</collection>
-    <updated>2026-12-23T11:01:04Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Boys 2024</title>
     <collection>1821</collection>
-    <updated>2026-01-18T09:56:53Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2024 w. sol</title>
     <collection>1821</collection>
-    <updated>2026-11-12T15:10:40Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Amity 2024 w. sol</title>
     <collection>1822</collection>
-    <updated>2026-12-23T11:25:57Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2024</title>
     <collection>1822</collection>
-    <updated>2026-12-23T10:55:36Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Amity 2024 w. sol</title>
     <collection>1823</collection>
-    <updated>2026-12-23T11:22:03Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2024</title>
     <collection>1823</collection>
-    <updated>2026-01-03T19:23:32Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Abbotsleigh 2024 w. sol</title>
     <collection>1828</collection>
-    <updated>2026-08-08T11:18:28Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2024 w. sol</title>
     <collection>1828</collection>
-    <updated>2026-08-11T14:13:25Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Caringbah 2024</title>
     <collection>1828</collection>
-    <updated>2026-10-31T13:55:45Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Fort St 2024 w. sol</title>
     <collection>1828</collection>
-    <updated>2024-12-30T02:12:00Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2024 w. sol</title>
     <collection>1828</collection>
-    <updated>2026-11-12T12:11:12Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2024 w. sol</title>
     <collection>1828</collection>
-    <updated>2026-09-14T09:57:45Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2024 w. sol</title>
     <collection>1828</collection>
-    <updated>2026-12-10T11:47:58Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Penrith 2024</title>
     <collection>1828</collection>
-    <updated>2025-09-05T03:44:16Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Pymble 2024</title>
     <collection>1828</collection>
-    <updated>2025-09-01T02:15:14Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2024 w. sol</title>
     <collection>1828</collection>
-    <updated>2026-05-18T12:10:01Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2024 w. sol</title>
     <collection>2478</collection>
-    <updated>2026-10-27T13:17:34Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024 w. sol</title>
     <collection>2478</collection>
-    <updated>2026-11-28T12:39:22Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2024 w. sol</title>
     <collection>2478</collection>
-    <updated>2026-05-02T12:10:29Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Riverview 2024 w. sol</title>
     <collection>2478</collection>
-    <updated>2026-05-05T13:29:07Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2024 w. sol</title>
     <collection>2478</collection>
-    <updated>2026-10-27T13:32:02Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Abbotsleigh 2024 P1</title>
     <collection>2718</collection>
-    <updated>2024-12-30T00:47:30Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Caringbah 2024 P1</title>
     <collection>2718</collection>
-    <updated>2026-05-02T08:08:15Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cherrybrook Tech 2024 P1</title>
     <collection>2718</collection>
-    <updated>2026-08-08T10:09:52Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Fort St 2024 P1</title>
     <collection>2718</collection>
-    <updated>2024-10-12T09:14:12Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2024 P1</title>
     <collection>2718</collection>
-    <updated>2026-08-08T11:07:29Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Kambala 2024 P1</title>
     <collection>2718</collection>
-    <updated>2024-12-30T00:48:40Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Boys 2024 P1</title>
     <collection>2718</collection>
-    <updated>2024-10-12T08:00:47Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2024 P1</title>
     <collection>2718</collection>
-    <updated>2026-06-15T10:05:51Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Pymble 2024 P1</title>
     <collection>2718</collection>
-    <updated>2025-09-26T14:35:40Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Shore 2024 P1</title>
     <collection>2718</collection>
-    <updated>2024-12-29T13:15:11Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>St George Girls 2024 P1</title>
     <collection>2718</collection>
-    <updated>2026-08-08T11:17:39Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2024 P1</title>
     <collection>2718</collection>
-    <updated>2024-10-12T13:15:18Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Girls 2024 P1</title>
     <collection>2718</collection>
-    <updated>2026-06-02T14:42:36Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2024 P1</title>
     <collection>2718</collection>
-    <updated>2024-12-29T13:14:28Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Abbotsleigh 2024 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2024-10-12T14:14:18Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2024 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2026-08-08T10:36:53Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Caringbah 2024 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2026-06-15T09:52:23Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cherrybrook Tech 2024 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2026-08-08T10:07:40Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2024 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2024-10-12T08:01:12Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2024 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2026-05-02T12:43:36Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Newington 2024 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2026-06-02T14:34:37Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Pymble 2024 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2025-09-27T11:19:35Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Riverview 2024 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2026-08-08T10:13:21Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Shore 2024 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2026-06-05T11:22:31Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>St George Girls 2024 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2026-08-08T11:16:02Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2024 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2024-10-12T13:12:57Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Abbotsleigh 2024</title>
     <collection>2738</collection>
-    <updated>2026-10-18T05:37:49Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024</title>
     <collection>2738</collection>
-    <updated>2026-11-13T12:15:42Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2024</title>
     <collection>2738</collection>
-    <updated>2026-10-18T05:37:10Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Kinross Wolaroi 2024</title>
     <collection>2738</collection>
-    <updated>2026-10-06T11:20:20Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Newington 2024</title>
     <collection>2738</collection>
-    <updated>2026-10-18T05:36:38Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Pymble 2024</title>
     <collection>2738</collection>
-    <updated>2026-10-27T13:47:53Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Shore 2024</title>
     <collection>2738</collection>
-    <updated>2026-10-18T05:36:51Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Girls 2024</title>
     <collection>2738</collection>
-    <updated>2026-10-18T05:31:14Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2024</title>
     <collection>2738</collection>
-    <updated>2026-11-13T12:15:08Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2024</title>
     <collection>5028</collection>
-    <updated>2026-05-02T05:14:31Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024 w. sol</title>
     <collection>5028</collection>
-    <updated>2026-04-04T00:26:47Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Fort St 2024 w. sol</title>
     <collection>5028</collection>
-    <updated>2025-09-10T10:46:08Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2024</title>
     <collection>5028</collection>
-    <updated>2026-02-15T13:58:25Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Riverview 2024</title>
     <collection>5028</collection>
-    <updated>2025-12-20T09:39:44Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024</title>
     <collection>5098</collection>
-    <updated>2026-11-18T14:00:03Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2024 w. sol</title>
     <collection>5098</collection>
-    <updated>2026-11-13T12:07:35Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>St George Girls 2024 w. sol</title>
     <collection>5098</collection>
-    <updated>2025-12-03T15:08:18Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2024 w. sol</title>
     <collection>5098</collection>
-    <updated>2026-09-25T23:40:16Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2024 w. sol</title>
     <collection>5098</collection>
-    <updated>2026-10-18T05:27:38Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Tech 2024 w. sol</title>
     <collection>5098</collection>
-    <updated>2026-12-15T11:28:19Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Canberra Grammar 2024 w. sol</title>
     <collection>5108</collection>
-    <updated>2026-04-04T05:16:53Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2024</title>
     <collection>5108</collection>
-    <updated>2025-10-05T10:43:22Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2024 w. sol</title>
     <collection>5108</collection>
-    <updated>2026-10-29T14:43:57Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Penrith 2024 w. sol</title>
     <collection>5108</collection>
-    <updated>2025-09-29T06:58:08Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Scots 2024 w. sol</title>
     <collection>5108</collection>
-    <updated>2025-12-03T14:00:20Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2024 w. sol</title>
     <collection>5108</collection>
-    <updated>2026-09-25T23:43:56Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cheltenham Girls 2024</title>
     <collection>5218G</collection>
-    <updated>2026-08-31T10:26:50Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2024 w. sol</title>
     <collection>5221</collection>
-    <updated>2025-12-17T15:06:23Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2024 w. sol</title>
     <collection>5221</collection>
-    <updated>2026-01-17T02:07:45Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2024 w. sol</title>
     <collection>5221</collection>
-    <updated>2026-04-04T13:27:15Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2024 w. sol</title>
     <collection>5221</collection>
-    <updated>2026-04-04T05:08:23Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2024 w. sol</title>
     <collection>5222</collection>
-    <updated>2025-08-19T23:43:14Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2024 w. sol</title>
     <collection>5222</collection>
-    <updated>2026-04-04T04:52:21Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Normanhurst Boys 2024 w. sol</title>
     <collection>5222</collection>
-    <updated>2026-09-23T09:29:03Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Pymble 2024 w. sol</title>
     <collection>5222</collection>
-    <updated>2026-01-17T14:07:40Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024 w. sol</title>
     <collection>5226</collection>
-    <updated>2026-04-03T11:36:18Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2024 w. sol</title>
     <collection>5226</collection>
-    <updated>2026-01-17T02:11:19Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Abbotsleigh 2024</title>
     <collection>5228</collection>
-    <updated>2026-04-04T05:25:20Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2024 w. sol</title>
     <collection>5228</collection>
-    <updated>2025-12-17T15:00:41Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024 w. sol</title>
     <collection>5228</collection>
-    <updated>2026-04-04T00:10:58Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cheltenham Girls 2024 w. sol</title>
     <collection>5228</collection>
-    <updated>2026-10-31T05:36:01Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2024 w. sol</title>
     <collection>5228</collection>
-    <updated>2026-08-09T12:57:17Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Gosford 2024</title>
     <collection>5228</collection>
-    <updated>2024-12-30T13:52:53Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2024 w. sol</title>
     <collection>5228</collection>
-    <updated>2025-09-08T08:27:06Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2024</title>
     <collection>5228</collection>
-    <updated>2025-09-10T10:53:57Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Moriah 2024 w. sol</title>
     <collection>5228</collection>
-    <updated>2026-09-25T23:57:51Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Boys 2024 w. sol</title>
     <collection>5228</collection>
-    <updated>2025-09-28T06:42:32Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Penrith 2024 w. sol</title>
     <collection>5228</collection>
-    <updated>2026-11-13T12:28:45Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Riverview 2024 w. sol</title>
     <collection>5228</collection>
-    <updated>2026-08-31T10:21:20Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>St George Girls 2024 w. sol</title>
     <collection>5228</collection>
-    <updated>2026-09-23T12:06:07Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2024</title>
     <collection>5232</collection>
-    <updated>2026-04-18T13:55:21Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2024 w. sol</title>
     <collection>5232</collection>
-    <updated>2026-04-04T04:50:31Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Normanhurst Boys 2024 w. sol</title>
     <collection>5232</collection>
-    <updated>2026-04-04T04:47:35Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Boys 2024 w. sol</title>
     <collection>5232</collection>
-    <updated>2026-08-31T10:28:13Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024 w. sol</title>
     <collection>5236</collection>
-    <updated>2026-04-03T11:35:09Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Abbotsleigh 2024</title>
     <collection>5238</collection>
-    <updated>2025-08-17T09:07:45Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024 w. sol</title>
     <collection>5238</collection>
-    <updated>2026-04-03T11:06:13Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Blacktown Boys 2024 w. sol</title>
     <collection>5238</collection>
-    <updated>2025-09-10T10:22:39Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Caringbah 2024 w. sol</title>
     <collection>5238</collection>
-    <updated>2026-11-13T13:08:11Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2024 w. sol</title>
     <collection>5238</collection>
-    <updated>2026-11-13T15:34:47Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Glenwood 2024 w. sol</title>
     <collection>5238</collection>
-    <updated>2025-09-10T10:20:01Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2024 w. sol</title>
     <collection>5238</collection>
-    <updated>2025-09-17T13:04:02Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2024 w. sol</title>
     <collection>5238</collection>
-    <updated>2025-09-10T11:02:18Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Manly 2024 w. sol</title>
     <collection>5238</collection>
-    <updated>2026-09-23T11:26:55Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Moriah 2024 w. sol</title>
     <collection>5238</collection>
-    <updated>2026-09-25T23:52:00Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Penrith 2024 w. sol</title>
     <collection>5238</collection>
-    <updated>2025-08-21T08:32:58Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Tech 2024 w. sol</title>
     <collection>5238</collection>
-    <updated>2026-09-16T09:15:29Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Abbotsleigh 2024 w. sol</title>
     <collection>5318</collection>
-    <updated>2024-10-19T02:44:34Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Ascham 2024 w. sol</title>
     <collection>5318</collection>
-    <updated>2024-10-19T03:59:13Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2024 w. sol</title>
     <collection>5318</collection>
-    <updated>2025-10-13T00:25:23Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Blacktown Boys 2024 w. sol</title>
     <collection>5318</collection>
-    <updated>2024-10-19T04:09:05Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Caringbah 2024 w. sol</title>
     <collection>5318</collection>
-    <updated>2024-10-19T03:53:10Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Gosford 2024 w. sol</title>
     <collection>5318</collection>
-    <updated>2024-09-17T21:26:12Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2024 w. sol</title>
     <collection>5318</collection>
-    <updated>2024-10-19T03:52:42Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hunters Hill 2024 w. sol</title>
     <collection>5318</collection>
-    <updated>2024-12-29T05:12:44Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2024 w. sol</title>
     <collection>5318</collection>
-    <updated>2024-09-17T21:26:13Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2024 w. sol</title>
     <collection>5318</collection>
-    <updated>2026-11-28T12:43:52Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2024</title>
     <collection>5318</collection>
-    <updated>2024-12-30T01:03:32Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Manly 2024 w. sol</title>
     <collection>5318</collection>
-    <updated>2024-10-07T20:10:00Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Merewether 2024 w. sol</title>
     <collection>5318</collection>
-    <updated>2025-12-07T14:27:40Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Pymble 2024</title>
     <collection>5318</collection>
-    <updated>2026-04-04T14:32:29Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Riverview 2024 w. sol</title>
     <collection>5318</collection>
-    <updated>2026-09-16T09:21:51Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Shore 2024 w. sol</title>
     <collection>5318</collection>
-    <updated>2025-12-24T04:01:21Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>St George Girls 2024 w. sol</title>
     <collection>5318</collection>
-    <updated>2026-10-18T09:20:28Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2024 w. sol</title>
     <collection>5318</collection>
-    <updated>2026-09-16T12:10:26Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024 w. sol</title>
     <collection>5321</collection>
-    <updated>2025-09-27T13:13:18Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2024 w. sol</title>
     <collection>5321</collection>
-    <updated>2026-12-15T13:02:43Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2024 w. sol</title>
     <collection>5321</collection>
-    <updated>2026-05-02T02:00:08Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2024 w. sol</title>
     <collection>5322</collection>
-    <updated>2025-08-19T23:43:15Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2024 w. sol</title>
     <collection>5322</collection>
-    <updated>2026-12-15T12:57:56Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2024 w. sol</title>
     <collection>5322</collection>
-    <updated>2026-04-04T13:29:55Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Scots 2024 w. sol</title>
     <collection>5322</collection>
-    <updated>2026-04-04T14:02:08Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2024 w. sol</title>
     <collection>5323</collection>
-    <updated>2025-12-17T15:04:28Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024 w. sol</title>
     <collection>5323</collection>
-    <updated>2025-09-27T13:12:56Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2024 w. sol</title>
     <collection>5326</collection>
-    <updated>2025-12-17T15:05:12Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024 w. sol</title>
     <collection>5326</collection>
-    <updated>2025-09-27T13:05:29Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Abbotsleigh 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2025-09-23T13:40:33Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Amity 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2026-08-08T11:30:51Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Ascham 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2025-09-22T14:51:15Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2026-01-18T13:48:59Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2025-09-27T12:54:59Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Blacktown Boys 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2024-10-20T10:28:39Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Caringbah 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2024-10-20T03:41:23Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2024-10-19T04:17:37Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Gosford 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2024-10-19T04:24:43Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2024-10-19T04:27:13Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hunters Hill 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2025-09-22T12:45:16Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2024-09-17T21:26:13Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2026-09-14T12:26:50Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2024-10-19T04:21:04Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2025-10-20T11:32:23Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Loreto Kirribilli 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2026-10-18T05:24:12Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Manly 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2024-12-29T03:39:27Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Newington 2024</title>
     <collection>5328</collection>
-    <updated>2025-01-07T14:30:59Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Normanhurst Boys 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2025-09-22T12:47:17Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Boys 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2026-09-26T00:15:49Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2024-10-19T04:16:47Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Penrith 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2026-09-26T00:18:34Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Pymble 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2026-05-05T13:40:42Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Riverview 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2024-12-30T13:54:46Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Roseville 2024</title>
     <collection>5328</collection>
-    <updated>2026-05-05T13:39:05Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Shore 2024</title>
     <collection>5328</collection>
-    <updated>2024-12-30T12:36:50Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>St George Girls 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2024-10-19T08:28:52Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2024-10-19T04:18:43Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Girls 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2024-12-29T11:41:15Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2024-10-19T07:06:44Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Tech 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2024-10-19T04:22:34Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Trinity Grammar 2024 w. sol</title>
     <collection>5328</collection>
-    <updated>2026-01-17T12:44:08Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024 w. sol</title>
     <collection>5331</collection>
-    <updated>2025-09-27T13:17:31Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Caringbah 2024 w. sol</title>
     <collection>5331</collection>
-    <updated>2026-09-14T13:49:18Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2024 w. sol</title>
     <collection>5331</collection>
-    <updated>2026-09-28T11:56:22Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2024 w. sol</title>
     <collection>5331</collection>
-    <updated>2026-10-17T04:38:03Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2024 w. sol</title>
     <collection>5331</collection>
-    <updated>2026-11-13T12:13:56Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2024 w. sol</title>
     <collection>5332</collection>
-    <updated>2026-04-04T02:05:34Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2024 w. sol</title>
     <collection>5332</collection>
-    <updated>2026-10-17T04:37:30Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2024 w. sol</title>
     <collection>5332</collection>
-    <updated>2026-09-26T00:47:44Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024 w. sol</title>
     <collection>5333</collection>
-    <updated>2025-09-27T13:16:10Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2024 w. sol</title>
     <collection>5333</collection>
-    <updated>2026-11-18T15:37:29Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2024 w. sol</title>
     <collection>5333</collection>
-    <updated>2026-04-04T03:24:46Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Pymble 2024</title>
     <collection>5333</collection>
-    <updated>2026-05-02T02:04:13Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Girls 2024 w. sol</title>
     <collection>5333</collection>
-    <updated>2026-04-04T03:21:19Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2024 w. sol</title>
     <collection>5336</collection>
-    <updated>2026-04-05T07:04:54Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024 w. sol</title>
     <collection>5336</collection>
-    <updated>2025-09-27T13:14:34Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Caringbah 2024 w. sol</title>
     <collection>5336</collection>
-    <updated>2026-04-04T02:01:18Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2024 w. sol</title>
     <collection>5336</collection>
-    <updated>2026-11-13T15:30:20Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Shore 2024 w. sol</title>
     <collection>5336</collection>
-    <updated>2026-04-05T07:12:29Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Abbotsleigh 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-12-30T00:51:24Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Ascham 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-10-20T09:48:31Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2026-06-03T08:15:03Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-10-20T09:08:08Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Blacktown Boys 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-12-29T03:21:19Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Caringbah 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-12-29T03:21:50Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cheltenham Girls 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2025-09-10T10:56:54Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Fort St 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-12-28T02:38:37Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-09-17T21:26:11Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Gosford 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-12-29T03:21:14Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-10-20T09:14:37Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hunters Hill 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-09-17T21:26:12Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-09-17T21:26:13Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-11-14T06:08:04Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-10-20T09:13:52Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2024</title>
     <collection>5338</collection>
-    <updated>2025-10-20T11:04:56Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Manly 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-10-20T09:10:20Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Newcastle Grammar 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2026-08-08T13:35:33Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Newington 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-10-07T20:10:00Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Normanhurst Boys 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-12-29T03:21:19Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Boys 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2025-01-07T12:30:57Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-12-29T03:21:52Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Penrith 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-11-14T10:19:40Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Pymble 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2026-05-03T11:26:23Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Riverview 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-12-30T13:55:02Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>St George Girls 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2026-02-07T01:49:50Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2026-09-14T12:01:57Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Girls 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-12-29T03:21:19Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-12-28T14:13:04Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Tech 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2024-12-28T14:12:55Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Trinity Grammar 2024 w. sol</title>
     <collection>5338</collection>
-    <updated>2026-01-17T12:56:08Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024 w. sol</title>
     <collection>5341</collection>
-    <updated>2026-11-29T06:55:33Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2024 w. sol</title>
     <collection>5341</collection>
-    <updated>2026-11-18T14:50:03Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2024</title>
     <collection>5341</collection>
-    <updated>2026-04-04T14:07:40Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2024 w. sol</title>
     <collection>5341</collection>
-    <updated>2026-04-04T03:50:42Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2024 w. sol</title>
     <collection>5342</collection>
-    <updated>2026-09-28T11:20:47Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2024 w. sol</title>
     <collection>5342</collection>
-    <updated>2026-04-04T14:07:20Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2024 w. sol</title>
     <collection>5342</collection>
-    <updated>2026-09-26T00:50:31Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2024</title>
     <collection>5342</collection>
-    <updated>2025-05-30T18:14:14Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Manly 2024 w. sol</title>
     <collection>5342</collection>
-    <updated>2024-05-16T05:32:34Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Normanhurst Boys 2024 w. sol</title>
     <collection>5342</collection>
-    <updated>2025-03-06T12:34:34Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Pymble 2024 w. sol</title>
     <collection>5342</collection>
-    <updated>2026-11-12T14:32:22Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Scots 2024</title>
     <collection>5342</collection>
-    <updated>2026-04-04T12:03:54Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024 w. sol</title>
     <collection>5343</collection>
-    <updated>2025-09-27T13:20:59Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2024 w. sol</title>
     <collection>5343</collection>
-    <updated>2026-11-18T14:45:02Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2024 w. sol</title>
     <collection>5343</collection>
-    <updated>2026-04-04T14:07:05Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2024</title>
     <collection>5343</collection>
-    <updated>2025-05-30T18:38:52Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2024 w. sol</title>
     <collection>5343</collection>
-    <updated>2026-03-30T14:12:43Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Girls 2024 w. sol</title>
     <collection>5343</collection>
-    <updated>2026-03-30T14:09:32Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Tech 2024 w. sol</title>
     <collection>5343</collection>
-    <updated>2026-09-26T00:25:20Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024 w. sol</title>
     <collection>5346</collection>
-    <updated>2025-09-27T13:22:10Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Caringbah 2024 w. sol</title>
     <collection>5346</collection>
-    <updated>2026-11-12T14:35:51Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Abbotsleigh 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2026-05-03T11:03:43Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Ascham 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2024-10-18T21:33:27Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2026-12-25T22:59:38Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2024-10-18T21:39:28Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Blacktown Boys 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2024-10-18T22:55:35Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Caringbah 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2026-12-27T07:10:54Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cheltenham Girls 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2025-09-28T01:22:12Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Fort St 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2024-10-18T21:54:23Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2024-12-31T20:21:43Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2024-10-18T21:42:27Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hunters Hill 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2024-10-19T14:59:17Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2024-09-17T21:26:13Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2026-10-18T12:36:01Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2024-10-18T22:35:32Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2026-08-12T13:52:24Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Manly 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2024-10-07T20:10:00Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Normanhurst Boys 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2024-09-17T21:26:16Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Boys 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2024-10-18T22:34:44Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2026-01-18T09:52:09Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Penrith 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2024-10-18T22:35:55Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Pymble 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2026-05-03T11:21:19Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Riverview 2024</title>
     <collection>5348</collection>
-    <updated>2026-11-05T14:37:06Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Shore 2024</title>
     <collection>5348</collection>
-    <updated>2024-12-30T00:44:33Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Smiths Hill 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2026-08-08T11:11:57Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>St George Girls 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2026-06-16T14:54:25Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2025-01-07T14:34:36Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Girls 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2026-12-13T12:19:05Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2026-06-09T14:14:14Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Tech 2024 w. sol</title>
     <collection>5348</collection>
-    <updated>2024-10-18T22:19:37Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2024 w. sol</title>
     <collection>6518</collection>
-    <updated>2025-09-10T10:25:06Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Pymble 2024 w. sol</title>
     <collection>6518</collection>
-    <updated>2026-05-03T11:32:30Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Riverview 2024</title>
     <collection>6518</collection>
-    <updated>2026-04-05T06:28:01Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2024</title>
     <collection>6526</collection>
-    <updated>2026-04-04T13:28:11Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Ascham 2024</title>
     <collection>6528</collection>
-    <updated>2026-11-21T00:01:29Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2024</title>
     <collection>6528</collection>
-    <updated>2026-11-05T14:52:32Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Caringbah 2024 w. sol</title>
     <collection>6528</collection>
-    <updated>2026-08-14T11:11:36Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cherrybrook Tech 2024</title>
     <collection>6528</collection>
-    <updated>2026-11-29T07:40:24Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2024 w. sol</title>
     <collection>6528</collection>
-    <updated>2026-11-20T23:58:49Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2024 w. sol</title>
     <collection>6528</collection>
-    <updated>2026-11-20T14:57:22Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2024 w. sol</title>
     <collection>6528</collection>
-    <updated>2026-10-17T13:07:34Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Newington 2024 w. sol</title>
     <collection>6528</collection>
-    <updated>2026-05-10T05:29:57Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2024 w. sol</title>
     <collection>6528</collection>
-    <updated>2026-09-25T23:35:30Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Penrith 2024</title>
     <collection>6528</collection>
-    <updated>2025-08-18T13:18:31Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2024 w. sol</title>
     <collection>6528</collection>
-    <updated>2026-10-17T13:12:25Z</updated>
+    <updated>2026-12-31T12:12:38Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2023 w. sol</title>
+    <collection>1368</collection>
+    <updated>2024-12-30T12:51:12Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Normanhurst Boys 2023 w. sol</title>
+    <collection>1368</collection>
+    <updated>2026-11-28T12:30:37Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2023 w. sol</title>
+    <collection>1368</collection>
+    <updated>2024-12-30T12:47:54Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Penrith 2023</title>
+    <collection>1368</collection>
+    <updated>2025-09-10T10:43:27Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Pymble 2023</title>
+    <collection>1368</collection>
+    <updated>2025-09-10T10:21:05Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Tech 2023</title>
+    <collection>1368</collection>
+    <updated>2025-09-10T10:23:36Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Amity 2023 w. sol</title>
+    <collection>1378</collection>
+    <updated>2026-12-25T22:53:15Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Blacktown Boys 2023</title>
+    <collection>1378</collection>
+    <updated>2025-09-10T10:40:39Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Cranbrook 2023</title>
+    <collection>1378</collection>
+    <updated>2026-12-25T22:36:33Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2023</title>
+    <collection>1378</collection>
+    <updated>2026-12-26T02:23:58Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Pymble 2023 w. sol</title>
+    <collection>1378</collection>
+    <updated>2025-10-20T12:08:05Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Smiths Hill 2023 w. sol</title>
+    <collection>1378</collection>
+    <updated>2026-10-18T06:22:21Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2023 w. sol</title>
+    <collection>1378</collection>
+    <updated>2024-12-30T14:09:25Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Girls 2023 w. sol</title>
+    <collection>1378</collection>
+    <updated>2026-10-17T13:35:29Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Barker 2023</title>
+    <collection>1578</collection>
+    <updated>2026-11-29T07:12:11Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Riverview 2023</title>
+    <collection>1578</collection>
+    <updated>2026-10-28T14:27:27Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2023 w. sol</title>
+    <collection>1818</collection>
+    <updated>2026-11-12T14:23:33Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2023 w. sol</title>
+    <collection>1818</collection>
+    <updated>2026-11-12T12:38:21Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2023 w. sol</title>
+    <collection>1818</collection>
+    <updated>2026-11-12T13:44:04Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2023 w. sol</title>
+    <collection>1818</collection>
+    <updated>2026-11-12T13:40:15Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2023 w. sol</title>
+    <collection>1818</collection>
+    <updated>2026-10-17T13:39:33Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Penrith 2023</title>
+    <collection>1818</collection>
+    <updated>2026-01-13T21:30:30Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Pymble 2023 w. sol</title>
+    <collection>1818</collection>
+    <updated>2024-12-30T00:06:51Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Riverview 2023 w. sol</title>
+    <collection>1818</collection>
+    <updated>2026-10-17T13:41:12Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Shore 2023 w. sol</title>
+    <collection>1818</collection>
+    <updated>2026-06-06T00:45:32Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Girls 2023 w. sol</title>
+    <collection>1818</collection>
+    <updated>2026-10-17T13:38:06Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2023 w. sol</title>
+    <collection>1818</collection>
+    <updated>2026-10-17T13:32:10Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Amity 2023</title>
+    <collection>1821</collection>
+    <updated>2026-12-23T11:21:31Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Fort St 2023 w. sol</title>
+    <collection>1821</collection>
+    <updated>2026-12-23T11:14:51Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hornsby Girls 2023 w. sol</title>
+    <collection>1821</collection>
+    <updated>2026-11-12T15:02:51Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2023 w. sol</title>
+    <collection>1821</collection>
+    <updated>2026-12-23T11:18:33Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2023 w. sol</title>
+    <collection>1821</collection>
+    <updated>2026-12-23T11:17:57Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2023 w. sol</title>
+    <collection>1821</collection>
+    <updated>2026-12-23T11:00:53Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Scots 2023 w. sol</title>
+    <collection>1821</collection>
+    <updated>2026-11-12T15:09:55Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2023 w. sol</title>
+    <collection>1821</collection>
+    <updated>2026-11-12T15:10:48Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Amity 2023 w. sol</title>
+    <collection>1822</collection>
+    <updated>2026-12-23T11:25:30Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2023</title>
+    <collection>1822</collection>
+    <updated>2026-12-23T10:55:36Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2023</title>
+    <collection>1822</collection>
+    <updated>2026-12-23T10:55:36Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Amity 2023</title>
+    <collection>1823</collection>
+    <updated>2026-12-23T11:22:28Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hornsby Girls 2023</title>
+    <collection>1823</collection>
+    <updated>2026-01-03T19:23:32Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2023</title>
+    <collection>1823</collection>
+    <updated>2026-01-03T19:23:32Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Scots 2023 w. sol</title>
+    <collection>1823</collection>
+    <updated>2026-11-12T15:07:25Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Abbotsleigh 2023 w. sol</title>
+    <collection>1828</collection>
+    <updated>2026-08-08T11:18:24Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Ascham 2023 w. sol</title>
+    <collection>1828</collection>
+    <updated>2024-01-05T12:01:24Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Barker 2023</title>
+    <collection>1828</collection>
+    <updated>2026-08-11T15:38:58Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2023 w. sol</title>
+    <collection>1828</collection>
+    <updated>2024-01-05T15:10:50Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Danebank 2023</title>
+    <collection>1828</collection>
+    <updated>2026-11-13T12:18:54Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2023 w. sol</title>
+    <collection>1828</collection>
+    <updated>2024-01-04T16:49:21Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Manly 2023 w. sol</title>
+    <collection>1828</collection>
+    <updated>2024-01-05T13:36:18Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Normanhurst Boys 2023 w. sol</title>
+    <collection>1828</collection>
+    <updated>2026-08-12T14:46:12Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2023 w. sol</title>
+    <collection>1828</collection>
+    <updated>2026-12-10T11:46:22Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Penrith 2023 w. sol</title>
+    <collection>1828</collection>
+    <updated>2025-09-10T10:51:24Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Pymble 2023 w. sol</title>
+    <collection>1828</collection>
+    <updated>2024-01-05T13:34:30Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2023 w. sol</title>
+    <collection>1828</collection>
+    <updated>2024-12-30T12:40:55Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2023 w. sol</title>
+    <collection>1828</collection>
+    <updated>2024-12-30T03:33:13Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Abbotsleigh 2023 w. sol</title>
+    <collection>2478</collection>
+    <updated>2026-05-03T10:57:39Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2023 w. sol</title>
+    <collection>2478</collection>
+    <updated>2026-12-27T08:30:42Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2023</title>
+    <collection>2478</collection>
+    <updated>2025-09-24T11:27:39Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Abbotsleigh 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2024-12-30T01:28:36Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Ascham 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2024-01-02T02:13:35Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Barker 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2026-08-11T16:04:05Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Cheltenham Girls 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2024-01-02T02:15:04Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Cherrybrook Tech 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2024-10-13T00:52:53Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Fort St 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2023-09-17T07:22:33Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hornsby Girls 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2024-01-04T04:24:13Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2026-11-28T13:48:50Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Kincoppal 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2026-05-05T14:11:22Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Kings 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2026-08-08T10:05:24Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Kinross Wolaroi 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2026-08-11T16:04:31Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2024-10-12T09:18:14Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Merewether 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2026-04-04T05:05:42Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Newington 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2025-09-28T14:38:50Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2026-06-15T10:06:14Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Pymble 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2026-11-05T14:47:39Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Riverview 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2024-10-12T08:45:54Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Shore 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2026-08-11T15:42:12Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2023-10-09T14:38:46Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Girls 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2026-06-02T14:32:21Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2023 P1</title>
+    <collection>2718</collection>
+    <updated>2024-01-04T04:05:11Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2023 P2 (Std.)</title>
+    <collection>2727</collection>
+    <updated>2026-11-05T14:41:18Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Pymble 2023 P2 (Std.)</title>
+    <collection>2727</collection>
+    <updated>2026-11-05T14:44:21Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2023 P2 (Std.)</title>
+    <collection>2727</collection>
+    <updated>2026-11-05T14:39:55Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Ascham 2023 P2 (Adv.)</title>
+    <collection>2728</collection>
+    <updated>2024-01-02T02:13:51Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Barker 2023 P2 (Adv.)</title>
+    <collection>2728</collection>
+    <updated>2026-06-03T08:27:50Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Cheltenham Girls 2023 P2 (Adv.)</title>
+    <collection>2728</collection>
+    <updated>2024-01-02T02:14:44Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Fort St 2023 P2 (Adv.)</title>
+    <collection>2728</collection>
+    <updated>2024-01-04T02:33:39Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2023 P2 (Adv.)</title>
+    <collection>2728</collection>
+    <updated>2024-01-04T02:21:41Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Pymble 2023 P2 (Adv.)</title>
+    <collection>2728</collection>
+    <updated>2026-05-03T11:57:46Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2023 P2 (Adv.)</title>
+    <collection>2728</collection>
+    <updated>2023-10-09T14:41:24Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hornsby Girls 2023</title>
+    <collection>2738</collection>
+    <updated>2024-01-05T13:00:50Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Shore 2023</title>
+    <collection>2738</collection>
+    <updated>2026-10-18T05:35:56Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Girls 2023</title>
+    <collection>2738</collection>
+    <updated>2024-10-12T14:11:24Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2023 w. sol</title>
+    <collection>5028</collection>
+    <updated>2026-04-04T00:17:13Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Fort St 2023 w. sol</title>
+    <collection>5028</collection>
+    <updated>2025-09-10T10:46:10Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2023</title>
+    <collection>5028</collection>
+    <updated>2026-10-27T10:08:34Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2023</title>
+    <collection>5098</collection>
+    <updated>2026-11-18T14:05:44Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2023 w. sol</title>
+    <collection>5098</collection>
+    <updated>2026-11-13T12:07:46Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2023 w. sol</title>
+    <collection>5098</collection>
+    <updated>2026-09-25T23:39:41Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2023 w. sol</title>
+    <collection>5098</collection>
+    <updated>2026-09-25T23:41:50Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Tech 2023 w. sol</title>
+    <collection>5098</collection>
+    <updated>2026-08-08T11:33:27Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Fort St 2023 w. sol</title>
+    <collection>5108</collection>
+    <updated>2026-04-04T05:01:27Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2023 w. sol</title>
+    <collection>5108</collection>
+    <updated>2024-12-30T14:06:33Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Pages from Girraween 2023 w. sol</title>
+    <collection>5108</collection>
+    <updated>2026-11-19T11:50:48Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Manly 2023 w. sol</title>
+    <collection>5108</collection>
+    <updated>2026-10-31T04:44:41Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Merewether 2023 w. sol</title>
+    <collection>5108</collection>
+    <updated>2026-04-04T04:56:07Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>NBCS 2023 w. sol</title>
+    <collection>5108</collection>
+    <updated>2026-04-04T13:52:19Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2023 w. sol</title>
+    <collection>5108</collection>
+    <updated>2026-10-29T14:43:50Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Pymble 2023 w. sol</title>
+    <collection>5108</collection>
+    <updated>2024-12-29T13:05:28Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Scots 2023 w. sol</title>
+    <collection>5108</collection>
+    <updated>2025-12-03T13:57:47Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2023 w. sol</title>
+    <collection>5108</collection>
+    <updated>2026-09-25T23:44:10Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2023 w. sol</title>
+    <collection>5221</collection>
+    <updated>2026-01-17T01:57:48Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hornsby Girls 2023 w. sol</title>
+    <collection>5221</collection>
+    <updated>2025-12-18T12:26:21Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2023 w. sol</title>
+    <collection>5221</collection>
+    <updated>2026-05-17T05:24:31Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Newington 2023</title>
+    <collection>5221</collection>
+    <updated>2026-04-04T04:58:10Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Pymble 2023 w. sol</title>
+    <collection>5221</collection>
+    <updated>2026-01-17T14:00:47Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hornsby Girls 2023 w. sol</title>
+    <collection>5222</collection>
+    <updated>2026-04-04T04:52:12Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2023 w. sol</title>
+    <collection>5222</collection>
+    <updated>2026-05-17T05:26:00Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Normanhurst Boys 2023 w. sol</title>
+    <collection>5222</collection>
+    <updated>2026-04-04T04:46:33Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Pymble 2023 w. sol</title>
+    <collection>5222</collection>
+    <updated>2026-01-17T14:06:53Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2023 w. sol</title>
+    <collection>5226</collection>
+    <updated>2026-04-03T11:36:11Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hurlstone 2023 w. sol</title>
+    <collection>5226</collection>
+    <updated>2026-01-17T02:12:02Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2023 w. sol</title>
+    <collection>5228</collection>
+    <updated>2026-04-04T00:10:51Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Blacktown Boys 2023 w. sol</title>
+    <collection>5228</collection>
+    <updated>2024-01-10T12:02:22Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Cheltenham Girls 2023 w. sol</title>
+    <collection>5228</collection>
+    <updated>2026-10-31T05:38:28Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2023 w. sol</title>
+    <collection>5228</collection>
+    <updated>2024-12-30T14:00:30Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Gosford 2023</title>
+    <collection>5228</collection>
+    <updated>2024-12-30T14:01:38Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hurlstone 2023 w. sol</title>
+    <collection>5228</collection>
+    <updated>2024-12-29T06:02:16Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Kambala 2023 w. sol</title>
+    <collection>5228</collection>
+    <updated>2025-09-18T13:05:04Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2023 w. sol</title>
+    <collection>5228</collection>
+    <updated>2025-09-10T10:35:24Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2023 w. sol</title>
+    <collection>5228</collection>
+    <updated>2024-12-29T06:58:55Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Moriah 2023 w. sol</title>
+    <collection>5228</collection>
+    <updated>2026-09-25T23:53:45Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2023 w. sol</title>
+    <collection>5228</collection>
+    <updated>2025-09-17T14:07:02Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Penrith 2023 w. sol</title>
+    <collection>5228</collection>
+    <updated>2026-11-13T12:22:25Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Presbyterian 2023 w. sol</title>
+    <collection>5228</collection>
+    <updated>2024-12-29T07:33:55Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Riverview 2023 w. sol</title>
+    <collection>5228</collection>
+    <updated>2026-08-31T10:21:08Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Shore 2023 w. sol</title>
+    <collection>5228</collection>
+    <updated>2025-09-07T05:53:47Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>St George Girls 2023 w. sol</title>
+    <collection>5228</collection>
+    <updated>2024-12-29T08:44:30Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2023 w. sol</title>
+    <collection>5228</collection>
+    <updated>2024-12-29T10:38:38Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2023 w. sol</title>
+    <collection>5231</collection>
+    <updated>2026-05-17T05:29:24Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Penrith 2023 w. sol</title>
+    <collection>5231</collection>
+    <updated>2026-04-18T13:29:32Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Pymble 2023</title>
+    <collection>5231</collection>
+    <updated>2025-12-18T12:24:02Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Barker 2023 w. sol</title>
+    <collection>5232</collection>
+    <updated>2026-05-02T04:58:37Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2023</title>
+    <collection>5232</collection>
+    <updated>2026-04-18T13:55:56Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hornsby Girls 2023 w. sol</title>
+    <collection>5232</collection>
+    <updated>2026-04-04T04:50:18Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2023 w. sol</title>
+    <collection>5232</collection>
+    <updated>2026-05-17T05:29:14Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Normanhurst Boys 2023 w. sol</title>
+    <collection>5232</collection>
+    <updated>2026-04-04T04:47:33Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Pymble 2023 w. sol</title>
+    <collection>5232</collection>
+    <updated>2026-01-17T14:36:55Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2023 w. sol</title>
+    <collection>5236</collection>
+    <updated>2026-04-03T11:32:07Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hurlstone 2023 w. sol</title>
+    <collection>5236</collection>
+    <updated>2026-01-17T14:24:19Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Barker 2023 w. sol</title>
+    <collection>5238</collection>
+    <updated>2026-04-05T06:37:25Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2023 w. sol</title>
+    <collection>5238</collection>
+    <updated>2026-04-03T09:57:39Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Blacktown Boys 2023 w. sol</title>
+    <collection>5238</collection>
+    <updated>2024-09-15T02:10:21Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Fort St 2023 w. sol</title>
+    <collection>5238</collection>
+    <updated>2026-11-13T12:33:28Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2023 w. sol</title>
+    <collection>5238</collection>
+    <updated>2024-12-29T06:00:47Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Glenwood 2023 w. sol</title>
+    <collection>5238</collection>
+    <updated>2025-09-10T10:20:09Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hills Grammar 2023</title>
+    <collection>5238</collection>
+    <updated>2026-04-06T00:56:21Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hurlstone 2023</title>
+    <collection>5238</collection>
+    <updated>2024-12-29T09:44:47Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2023 w. sol</title>
+    <collection>5238</collection>
+    <updated>2024-12-29T06:58:01Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Manly 2023 w. sol</title>
+    <collection>5238</collection>
+    <updated>2026-09-23T11:26:37Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Boys 2023 w. sol</title>
+    <collection>5238</collection>
+    <updated>2024-12-30T01:29:44Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Penrith 2023 w. sol</title>
+    <collection>5238</collection>
+    <updated>2025-08-21T08:33:00Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Presbyterian 2023 w. sol</title>
+    <collection>5238</collection>
+    <updated>2024-12-29T07:46:40Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>SCEGGS 2023 w. sol</title>
+    <collection>5238</collection>
+    <updated>2026-04-04T13:17:12Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2023</title>
+    <collection>5238</collection>
+    <updated>2024-12-29T10:39:06Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Tech 2023 w. sol</title>
+    <collection>5238</collection>
+    <updated>2026-09-16T09:15:31Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Abbotsleigh 2023 w. sol</title>
+    <collection>5318</collection>
+    <updated>2026-05-03T12:27:28Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Ascham 2023 w. sol</title>
+    <collection>5318</collection>
+    <updated>2024-01-04T17:56:04Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Barker 2023 w. sol</title>
+    <collection>5318</collection>
+    <updated>2025-09-18T13:23:25Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Blacktown Boys 2023 w. sol</title>
+    <collection>5318</collection>
+    <updated>2024-01-04T17:57:33Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2023 w. sol</title>
+    <collection>5318</collection>
+    <updated>2026-09-14T13:44:25Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Gosford 2023 w. sol</title>
+    <collection>5318</collection>
+    <updated>2024-01-04T17:57:04Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hills Grammar 2023 w. sol</title>
+    <collection>5318</collection>
+    <updated>2026-12-14T12:23:39Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hunters Hill 2023 w. sol</title>
+    <collection>5318</collection>
+    <updated>2024-01-04T17:56:28Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hurlstone 2023 w. sol</title>
+    <collection>5318</collection>
+    <updated>2024-01-04T17:52:37Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Kambala 2023 w. sol</title>
+    <collection>5318</collection>
+    <updated>2024-01-04T17:49:45Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2023 w. sol</title>
+    <collection>5318</collection>
+    <updated>2024-01-04T17:59:57Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2023 w. sol</title>
+    <collection>5318</collection>
+    <updated>2024-01-05T13:31:46Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Manly 2023 w. sol</title>
+    <collection>5318</collection>
+    <updated>2024-01-04T17:59:45Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Merewether 2023 w. sol</title>
+    <collection>5318</collection>
+    <updated>2025-12-07T14:33:53Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Pymble 2023 w. sol</title>
+    <collection>5318</collection>
+    <updated>2025-09-18T13:24:51Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Riverview 2023 w. sol</title>
+    <collection>5318</collection>
+    <updated>2026-09-16T09:21:00Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Shore 2023 w. sol</title>
+    <collection>5318</collection>
+    <updated>2025-12-24T04:16:51Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>St George Girls 2023 w. sol</title>
+    <collection>5318</collection>
+    <updated>2024-01-04T17:58:56Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2023 w. sol</title>
+    <collection>5318</collection>
+    <updated>2026-11-28T12:46:35Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2023 w. sol</title>
+    <collection>5321</collection>
+    <updated>2025-09-27T13:13:25Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2023 w. sol</title>
+    <collection>5321</collection>
+    <updated>2025-12-17T14:03:54Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Barker 2023 w. sol</title>
+    <collection>5322</collection>
+    <updated>2025-08-19T23:43:23Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hurlstone 2023 w. sol</title>
+    <collection>5322</collection>
+    <updated>2026-04-04T04:29:19Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2023 w. sol</title>
+    <collection>5322</collection>
+    <updated>2025-12-17T13:35:10Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Pymble 2023</title>
+    <collection>5322</collection>
+    <updated>2025-09-27T10:45:01Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Barker 2023 w. sol</title>
+    <collection>5323</collection>
+    <updated>2025-12-17T15:04:20Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Cherrybrook 2023 w. sol</title>
+    <collection>5323</collection>
+    <updated>2026-06-06T00:51:25Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2023 w. sol</title>
+    <collection>5323</collection>
+    <updated>2025-12-17T14:41:49Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Barker 2023 w. sol</title>
+    <collection>5326</collection>
+    <updated>2025-12-17T15:05:44Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2023 w. sol</title>
+    <collection>5326</collection>
+    <updated>2025-09-27T13:05:22Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Abbotsleigh 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2026-11-20T13:44:10Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Amity 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2026-08-08T11:28:29Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Ascham 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2023-10-09T13:05:53Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Barker 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2025-08-19T23:43:19Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2023-10-09T13:06:10Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Blacktown Boys 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2023-09-17T13:19:08Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2023-09-17T13:59:24Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Cherrybrook Tech 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2026-08-08T11:03:28Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Cranbrook 2023</title>
+    <collection>5328</collection>
+    <updated>2025-07-22T00:00:36Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Danebank 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2026-11-13T12:43:06Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Fort St 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2023-10-10T11:19:21Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2023-10-09T15:34:32Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Glenwood 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2024-01-05T13:30:40Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Gosford 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2023-09-17T13:36:23Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hornsby Girls 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2023-09-17T13:37:56Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hunters Hill 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2023-09-17T13:36:27Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hurlstone 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2023-09-17T13:37:08Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2026-09-14T12:28:10Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2023-09-17T13:40:34Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2026-08-12T13:47:53Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Manly 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2023-09-17T13:40:46Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Moriah 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2023-10-09T13:25:14Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Normanhurst Boys 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2025-09-22T12:48:28Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Boys 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2023-09-17T13:49:10Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2023-09-17T13:49:10Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Penrith 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2026-09-26T00:18:04Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Pymble 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2023-09-17T13:19:25Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Riverview 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2025-12-03T15:02:52Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Roseville 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2026-04-06T01:03:45Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Shore 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2024-01-05T05:28:29Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>St George Girls 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2023-09-17T13:54:59Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2023-09-17T13:56:09Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Girls 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2023-09-17T13:55:47Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2026-11-01T13:31:56Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Tech 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2023-09-17T13:56:22Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Trinity Grammar 2023 w. sol</title>
+    <collection>5328</collection>
+    <updated>2026-01-17T12:02:13Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2023 w. sol</title>
+    <collection>5331</collection>
+    <updated>2026-09-28T11:24:16Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Fort St 2023 w. sol</title>
+    <collection>5331</collection>
+    <updated>2023-09-17T14:17:19Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2023 w. sol</title>
+    <collection>5331</collection>
+    <updated>2026-09-28T11:56:10Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hornsby Girls 2023</title>
+    <collection>5331</collection>
+    <updated>2025-11-24T17:22:28Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2023 w. sol</title>
+    <collection>5331</collection>
+    <updated>2026-09-26T00:49:11Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2023 w. sol</title>
+    <collection>5331</collection>
+    <updated>2026-11-13T12:12:28Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hornsby Girls 2023 w. sol</title>
+    <collection>5332</collection>
+    <updated>2026-04-04T02:05:22Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2023 w. sol</title>
+    <collection>5332</collection>
+    <updated>2026-09-26T00:47:56Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2023 w. sol</title>
+    <collection>5332</collection>
+    <updated>2026-04-04T03:18:41Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Scots 2023 w. sol</title>
+    <collection>5332</collection>
+    <updated>2026-04-05T07:12:00Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2023 w. sol</title>
+    <collection>5332</collection>
+    <updated>2026-03-30T14:06:00Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2023</title>
+    <collection>5333</collection>
+    <updated>2026-12-27T07:24:18Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2023 w. sol</title>
+    <collection>5333</collection>
+    <updated>2026-09-26T00:46:35Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2023 w. sol</title>
+    <collection>5333</collection>
+    <updated>2026-04-04T03:07:42Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2023 w. sol</title>
+    <collection>5333</collection>
+    <updated>2026-04-04T03:24:34Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2023 w. sol</title>
+    <collection>5333</collection>
+    <updated>2026-09-26T00:44:47Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Girls 2023 w. sol</title>
+    <collection>5333</collection>
+    <updated>2026-04-04T03:21:30Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Barker 2023 w. sol</title>
+    <collection>5336</collection>
+    <updated>2025-01-01T15:02:42Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2023 w. sol</title>
+    <collection>5336</collection>
+    <updated>2025-09-27T13:14:28Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2023 w. sol</title>
+    <collection>5336</collection>
+    <updated>2026-04-04T02:01:33Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Abbotsleigh 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2026-09-21T10:18:34Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Ascham 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-09-23T03:43:45Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-09-17T15:05:21Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Blacktown Boys 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-09-17T07:22:18Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-09-17T14:13:47Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Cheltenham Girls 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2025-09-10T10:55:48Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Cranbrook 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2024-12-29T23:43:20Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Danebank 2023</title>
+    <collection>5338</collection>
+    <updated>2023-09-17T14:15:30Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Fort St 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-10-09T13:41:19Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-09-17T14:17:47Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Glenwood 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-09-17T14:19:02Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Gosford 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-09-17T14:18:23Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hornsby Girls 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-09-17T14:17:59Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hunters Hill 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-09-17T14:21:00Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hurlstone 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-09-17T14:18:54Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-09-17T14:22:38Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2024-01-05T12:53:51Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Kinross Wolaroi 2023</title>
+    <collection>5338</collection>
+    <updated>2023-10-09T14:16:02Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-10-09T13:18:06Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Manly 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-09-17T14:20:37Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Moriah 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-09-17T14:20:47Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Newcastle Grammar 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2026-08-08T13:34:55Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Normanhurst Boys 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-10-09T13:55:12Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Boys 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-09-17T14:25:00Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-09-17T14:21:33Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Penrith 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-09-17T14:59:01Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Pymble 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-09-17T07:21:45Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Riverview 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2025-12-03T15:01:51Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>St George Girls 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-09-17T15:03:10Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2025-08-14T12:35:30Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Girls 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2026-04-04T14:30:10Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-10-09T13:58:47Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Tech 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-09-17T15:04:30Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Trinity Grammar 2023 w. sol</title>
+    <collection>5338</collection>
+    <updated>2026-01-17T12:55:13Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Amity 2023 w. sol</title>
+    <collection>5341</collection>
+    <updated>2026-11-29T06:54:54Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2023 w. sol</title>
+    <collection>5341</collection>
+    <updated>2025-09-27T13:19:18Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Cranbrook 2023 w. sol</title>
+    <collection>5341</collection>
+    <updated>2026-04-04T03:34:14Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2023 w. sol</title>
+    <collection>5341</collection>
+    <updated>2026-09-28T11:16:32Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2023 w. sol</title>
+    <collection>5341</collection>
+    <updated>2026-09-26T00:29:31Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Kambala 2023</title>
+    <collection>5341</collection>
+    <updated>2025-12-03T14:01:19Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2023 w. sol</title>
+    <collection>5341</collection>
+    <updated>2026-04-04T03:52:28Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Boys 2023 w. sol</title>
+    <collection>5341</collection>
+    <updated>2025-12-10T10:59:27Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2023 w. sol</title>
+    <collection>5341</collection>
+    <updated>2025-09-18T16:01:57Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Girls 2023 w. sol</title>
+    <collection>5341</collection>
+    <updated>2026-04-04T14:31:04Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Cranbrook 2023 w. sol</title>
+    <collection>5342</collection>
+    <updated>2026-11-12T14:39:23Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hurlstone 2023 w. sol</title>
+    <collection>5342</collection>
+    <updated>2026-04-04T03:31:48Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2023 w. sol</title>
+    <collection>5342</collection>
+    <updated>2026-04-04T13:12:46Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Manly 2023 w. sol</title>
+    <collection>5342</collection>
+    <updated>2025-05-30T18:10:42Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Normanhurst Boys 2023 w. sol</title>
+    <collection>5342</collection>
+    <updated>2025-01-01T15:36:34Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Scots 2023</title>
+    <collection>5342</collection>
+    <updated>2026-04-04T12:19:13Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Barker 2023 w. sol</title>
+    <collection>5343</collection>
+    <updated>2025-03-25T12:34:28Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2023 w. sol</title>
+    <collection>5343</collection>
+    <updated>2026-05-02T11:49:39Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2023 w. sol</title>
+    <collection>5343</collection>
+    <updated>2026-11-18T14:46:11Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hurlstone 2023 w. sol</title>
+    <collection>5343</collection>
+    <updated>2026-10-17T04:09:37Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2023 w. sol</title>
+    <collection>5343</collection>
+    <updated>2026-09-26T00:27:14Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2023 w. sol</title>
+    <collection>5343</collection>
+    <updated>2026-04-04T03:41:19Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Normanhurst Boys 2023 w. sol</title>
+    <collection>5343</collection>
+    <updated>2025-09-27T13:34:02Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2023 w. sol</title>
+    <collection>5343</collection>
+    <updated>2026-03-30T14:12:36Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2023 w. sol</title>
+    <collection>5343</collection>
+    <updated>2026-03-30T14:08:26Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Girls 2023 w. sol</title>
+    <collection>5343</collection>
+    <updated>2026-03-30T14:09:25Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Tech 2023 w. sol</title>
+    <collection>5343</collection>
+    <updated>2026-03-30T14:11:17Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Barker 2023 w. sol</title>
+    <collection>5346</collection>
+    <updated>2026-04-04T12:17:43Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2023 w. sol</title>
+    <collection>5346</collection>
+    <updated>2025-09-27T13:22:04Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2023 w. sol</title>
+    <collection>5346</collection>
+    <updated>2026-11-12T14:37:09Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Abbotsleigh 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-10-09T14:06:04Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Ascham 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2026-12-29T12:25:34Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Barker 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2026-12-25T22:59:08Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-10-09T14:13:51Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Blacktown Boys 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-09-17T13:31:38Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-09-17T13:31:54Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Cheltenham Girls 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-10-10T11:39:37Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Cranbrook 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2025-10-19T11:36:31Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Fort St 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-09-17T13:21:13Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-09-17T13:20:07Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Glenwood 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-09-17T13:21:17Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Gosford 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-09-17T13:18:04Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hornsby Girls 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-09-17T13:19:51Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hunters Hill 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-09-17T13:19:48Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hurlstone 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2024-01-05T16:04:23Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-09-17T13:23:51Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2024-01-05T16:11:43Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Kinross Wolaroi 2023</title>
+    <collection>5348</collection>
+    <updated>2023-10-09T14:16:38Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-10-09T13:18:06Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Manly 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-09-17T13:23:06Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Moriah 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-10-09T14:15:03Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Normanhurst Boys 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-09-17T13:24:59Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Boys 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-09-17T13:23:03Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2025-09-18T12:22:55Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Penrith 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-09-17T13:28:23Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Shore 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2026-01-05T15:50:51Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Smiths Hill 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2026-04-04T05:54:59Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>St George Girls 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-10-09T14:52:22Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2024-01-16T13:45:33Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Girls 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-10-10T11:33:25Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-09-17T13:34:17Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Tech 2023 w. sol</title>
+    <collection>5348</collection>
+    <updated>2023-09-17T13:32:26Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2023</title>
+    <collection>5528</collection>
+    <updated>2026-06-15T13:42:40Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2023</title>
+    <collection>6428</collection>
+    <updated>2026-04-04T13:53:17Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Pymble 2023</title>
+    <collection>6428</collection>
+    <updated>2026-05-03T12:01:30Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Fort St 2023 w. sol</title>
+    <collection>6518</collection>
+    <updated>2024-12-30T00:18:39Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2023 w. sol</title>
+    <collection>6518</collection>
+    <updated>2026-06-06T01:23:30Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Penrith 2023</title>
+    <collection>6518</collection>
+    <updated>2024-12-30T00:11:00Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Riverview 2023 w. sol</title>
+    <collection>6518</collection>
+    <updated>2026-09-25T23:48:51Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2023</title>
+    <collection>6521</collection>
+    <updated>2026-02-15T04:45:07Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Normanhurst Boys 2023</title>
+    <collection>6521</collection>
+    <updated>2025-11-02T14:13:31Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Abbotsleigh 2023 w. sol</title>
+    <collection>6522</collection>
+    <updated>2026-12-26T00:14:02Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Boys 2023 w. sol</title>
+    <collection>6522</collection>
+    <updated>2026-12-25T23:55:24Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2023 w. sol</title>
+    <collection>6526</collection>
+    <updated>2026-06-06T00:56:57Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Abbotsleigh 2023 w. sol</title>
+    <collection>6528</collection>
+    <updated>2026-11-21T00:00:30Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2023 w. sol</title>
+    <collection>6528</collection>
+    <updated>2026-11-21T00:08:55Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2023 w. sol</title>
+    <collection>6528</collection>
+    <updated>2023-09-18T04:55:46Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2023 w. sol</title>
+    <collection>6528</collection>
+    <updated>2026-11-20T23:58:18Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Gosford 2023</title>
+    <collection>6528</collection>
+    <updated>2026-06-06T00:34:29Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Kincoppal 2023</title>
+    <collection>6528</collection>
+    <updated>2026-05-05T14:01:23Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2023 w. sol</title>
+    <collection>6528</collection>
+    <updated>2026-10-17T13:08:22Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Newington 2023 w. sol</title>
+    <collection>6528</collection>
+    <updated>2026-05-10T05:30:39Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Normanhurst Boys 2023</title>
+    <collection>6528</collection>
+    <updated>2026-05-03T11:46:42Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Boys 2023 w. sol</title>
+    <collection>6528</collection>
+    <updated>2025-09-24T11:04:43Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2023 w. sol</title>
+    <collection>6528</collection>
+    <updated>2026-09-25T23:35:00Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2023 w. sol</title>
+    <collection>6528</collection>
+    <updated>2026-10-17T13:09:34Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2023</title>
+    <collection>6528</collection>
+    <updated>2026-10-17T13:12:09Z</updated>
   </entry>
 </feed>
