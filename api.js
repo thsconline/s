@@ -21,12 +21,14 @@ const ALLOWED_ORIGINS = new Set([
 function getCorsHeaders(request) {
     const origin = request.headers.get("Origin");
 
-    const headers = {
-        "Access-Control-Allow-Methods": "GET, OPTIONS",
-        "Access-Control-Allow-Headers": "Content-Type",
-        "Access-Control-Max-Age": "86400",
-        "Vary": "Origin"
-    };
+	const headers = {
+		"Access-Control-Allow-Methods": "GET, OPTIONS",
+		"Access-Control-Allow-Headers": "Content-Type, Range",
+		"Access-Control-Expose-Headers":
+			"Accept-Ranges, Content-Range, Content-Length, Content-Type",
+		"Access-Control-Max-Age": "86400",
+		"Vary": "Origin"
+	};
 
     if (origin && ALLOWED_ORIGINS.has(origin)) {
         headers["Access-Control-Allow-Origin"] = origin;
@@ -779,17 +781,19 @@ function getFileName(viewno, titlex) {
    ========================================================= */
 
 async function fetchWorker(env, objectName, options = {}) {
+
+    const headers = new Headers(options.headers || {});
+
     return env.B2_WORKER.fetch(
         new Request(
             `https://b2.internal/${encodeURIComponent(objectName)}`,
             {
                 method: options.method || "GET",
-                headers: options.headers || {}
+                headers
             }
         )
     );
 }
-
 
 /* =========================================================
    API
@@ -1040,36 +1044,51 @@ export async function onRequest(context) {
 
         try {
 
-            const response = await fetchWorker(
-                env,
-                pdfEndpoint,
-                {
-                    method: request.method,
-                    headers: {
-                        ...(request.headers.has("Range")
-                            ? {
-                                Range: request.headers.get("Range")
-                            }
-                            : {})
-                    }
-                }
-            );
+    console.log("GETPDF REQUEST:", {
+        viewno,
+        titlex,
+        filename,
+        pdfEndpoint
+    });
 
-            /*
-             * Preserve the Worker response and its streaming body.
-             */
-            return corsifyResponse(request, response);
+			const response = await fetchWorker(
+				env,
+				pdfEndpoint,
+				{
+					method: "GET",
+					headers: {
+						...(request.headers.has("Range")
+							? {
+								Range: request.headers.get("Range")
+							}
+							: {})
+					}
+				}
+			);
 
-        } catch (error) {
+			console.log("B2 RESPONSE:", {
+				status: response.status,
+				statusText: response.statusText,
+				contentType: response.headers.get("Content-Type"),
+				contentLength: response.headers.get("Content-Length"),
+				contentRange: response.headers.get("Content-Range"),
+				acceptRanges: response.headers.get("Accept-Ranges")
+			});
 
-            return errorResponse(
-                request,
-                502,
-                error instanceof Error
-                    ? error.message
-                    : "Unable to retrieve PDF"
-            );
-        }
+			return corsifyResponse(request, response);
+
+		} catch (error) {
+
+			console.error("GETPDF ERROR:", error);
+
+			return errorResponse(
+				request,
+				502,
+				error instanceof Error
+					? error.message
+					: "Unable to retrieve PDF"
+			);
+		}
     }
 
 
