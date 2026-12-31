@@ -933,7 +933,8 @@ export async function onRequest(context) {
 			return corsResponse(
 				request,
 				JSON.stringify({
-					originalFileName: filename || "404_html.pdf"
+					originalFileName: filename || "404_html.pdf",
+					fragmentCount: 1					
 				}),
 				{
 					status: 200,
@@ -948,6 +949,7 @@ export async function onRequest(context) {
 				request,
 				JSON.stringify({
 					originalFileName: "404_html.pdf",
+					fragmentCount: 0,
 					error: error instanceof Error
 						? error.message
 						: "Unknown metadata error"
