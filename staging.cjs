@@ -732,6 +732,7 @@ function buildFileBaseName(
 // Process Paper
 // -----------------------------------------------------------------------------
 
+
 async function processPaper(
   viewNo,
   title,
@@ -747,40 +748,6 @@ async function processPaper(
     `📁 Generated file base name: ${fileBaseName}`
   );
 
-  /*
-   * KV key deliberately matches the B2/API base name.
-   *
-   * Example:
-   * 5328-2025-acme-trials
-   */
-  const kvKey =
-    `${fileBaseName}`;
-
-  console.log(
-    `🔑 KV key: ${kvKey}`
-  );
-
-  /*
-   * ---------------------------------------------------------------------------
-   * READ PREVIOUS COUNT FROM KV
-   * ---------------------------------------------------------------------------
-   */
-
-  let previousKVCount =
-    await getKVCount(kvKey);
-
-  if (
-    previousKVCount === null
-  ) {
-    console.log(
-      "   ℹ️ No existing KV count found."
-    );
-  } else {
-    console.log(
-      `   📊 Previous KV fragment count: ${previousKVCount}`
-    );
-  }
-
   const workerToken =
     selectWorker(false);
 
@@ -789,25 +756,10 @@ async function processPaper(
       `https://script.google.com/macros/s/${workerToken}/exec`
     );
 
-  dataGasUrl.searchParams.set(
-    "export",
-    "view"
-  );
-
-  dataGasUrl.searchParams.set(
-    "base",
-    viewNo
-  );
-
-  dataGasUrl.searchParams.set(
-    "field",
-    title
-  );
-
-  dataGasUrl.searchParams.set(
-    "hash",
-    PASSWORD
-  );
+  dataGasUrl.searchParams.set("export", "view");
+  dataGasUrl.searchParams.set("base", viewNo);
+  dataGasUrl.searchParams.set("field", title);
+  dataGasUrl.searchParams.set("hash", PASSWORD);
 
   try {
     console.log(
@@ -834,20 +786,17 @@ async function processPaper(
       `password=${PASSWORD ? "SET" : "MISSING"}`
     );
 
-    const gasRequestStarted =
-      Date.now();
+    const gasRequestStarted = Date.now();
 
-    const response =
-      await fetch(
-        dataGasUrl.toString(),
-        {
-          method: "GET"
-        }
-      );
+    const response = await fetch(
+      dataGasUrl.toString(),
+      {
+        method: "GET"
+      }
+    );
 
     const gasRequestDuration =
-      Date.now() -
-      gasRequestStarted;
+      Date.now() - gasRequestStarted;
 
     console.log(
       `   📥 GAS response received after ${gasRequestDuration} ms`
@@ -870,8 +819,7 @@ async function processPaper(
     );
 
     if (!response.ok) {
-      const errorBody =
-        await response.text();
+      const errorBody = await response.text();
 
       console.error(
         `   ❌ GAS response body: ${errorBody}`
@@ -886,8 +834,7 @@ async function processPaper(
       "   📦 Parsing GAS JSON response..."
     );
 
-    const gasData =
-      await response.json();
+    const gasData = await response.json();
 
     console.log(
       "   ✅ GAS JSON response parsed successfully."
@@ -918,235 +865,87 @@ async function processPaper(
       `   ✅ GAS file data retrieved successfully (${gasData.data.length} characters).`
     );
 
-    const pdfBuffer =
-      Buffer.from(
-        gasData.data,
-        "base64"
-      );
+    const pdfBuffer = Buffer.from(
+      gasData.data,
+      "base64"
+    );
 
     console.log(
       `   📦 Received ${pdfBuffer.length} bytes from GAS.`
     );
 
+    if (pdfBuffer.length === 0) {
+      throw new Error(
+        "Received an empty PDF."
+      );
+    }
+
+    /*
+     * -------------------------------------------------------------------------
+     * UPLOAD COMPLETE PDF TO B2
+     * -------------------------------------------------------------------------
+     *
+     * One PDF = one B2 object.
+     * No GZIP.
+     * No fragment splitting.
+     */
+
+    const filename =
+      `${fileBaseName}.pdf`;
+
     console.log(
-      "   🗜️ Applying in-memory GZIP compression..."
+      `   ☁️ Uploading complete PDF: ${filename}`
     );
 
-    const gzippedBuffer =
-      zlib.gzipSync(
+    console.log(
+      `   📦 Upload size: ${pdfBuffer.length} bytes`
+    );
+
+    const uploadResult =
+      await uploadBufferToB2(
+        b2Session.uploadUrl,
+        b2Session.uploadToken,
+        filename,
         pdfBuffer
       );
 
     console.log(
-      `   📦 Compressed payload: ${gzippedBuffer.length} bytes.`
-    );
-
-    const newFragmentCount =
-      Math.ceil(
-        gzippedBuffer.length /
-        CHUNK_SIZE
-      );
-
-    console.log(
-      `   📊 New fragment count: ${newFragmentCount}`
-    );
-
-    /*
-     * -------------------------------------------------------------------------
-     * UPLOAD NEW FRAGMENTS
-     * -------------------------------------------------------------------------
-     */
-
-    let offset = 0;
-    let fragmentIndex = 0;
-
-    while (
-      offset < gzippedBuffer.length
-    ) {
-      const bytesLeft =
-        gzippedBuffer.length -
-        offset;
-
-      const lengthToWrite =
-        Math.min(
-          CHUNK_SIZE,
-          bytesLeft
-        );
-
-      const chunkSlice =
-        gzippedBuffer.subarray(
-          offset,
-          offset + lengthToWrite
-        );
-
-      const fragmentName =
-        `${fileBaseName}.${fragmentIndex}`;
-
-      console.log(
-        `      ☁️ Uploading segment: ${fragmentName} (${lengthToWrite} bytes)...`
-      );
-
-      const uploadResult =
-        await uploadBufferToB2(
-          b2Session.uploadUrl,
-          b2Session.uploadToken,
-          fragmentName,
-          chunkSlice
-        );
-
-      console.log(
-        `      ✅ Uploaded ${fragmentName} (fileId: ${uploadResult.fileId})`
-      );
-
-      offset += lengthToWrite;
-      fragmentIndex++;
-    }
-
-    console.log(
-      `✅ Uploaded ${newFragmentCount} new fragments.`
-    );
-
-    /*
-     * -------------------------------------------------------------------------
-     * REMOVE STALE B2 FRAGMENTS
-     * -------------------------------------------------------------------------
-     *
-     * We use the previous KV count to determine whether there may be stale
-     * fragments. If KV did not exist, we still inspect B2 only when necessary
-     * to clean up old fragments.
-     */
-
-    if (
-      previousKVCount !== null &&
-      previousKVCount > newFragmentCount
-    ) {
-      console.log(
-        `   🗑️ Removing ${previousKVCount - newFragmentCount} stale fragment(s)...`
-      );
-
-      const existingFiles =
-        await listExistingPaperFragments(
-          b2Session.apiUrl,
-          b2Session.authToken,
-          fileBaseName
-        );
-
-      for (
-        const file of existingFiles
-      ) {
-        if (
-          file.fragmentIndex >=
-          newFragmentCount
-        ) {
-          console.log(
-            `      🗑️ Deleting ${file.fileName}...`
-          );
-
-          await deleteB2FileVersion(
-            b2Session.apiUrl,
-            b2Session.authToken,
-            file.fileName,
-            file.fileId
-          );
-        }
-      }
-    }
-
-    /*
-     * -------------------------------------------------------------------------
-     * KV CHANGE TEST
-     * -------------------------------------------------------------------------
-     */
-
-    const kvChanged =
-      previousKVCount === null ||
-      previousKVCount !==
-        newFragmentCount;
-
-    if (!kvChanged) {
-      console.log(
-        `   ✅ KV count unchanged (${newFragmentCount}).`
-      );
-
-      console.log(
-        "   ⏩ Skipping KV write."
-      );
-
-      console.log(
-        "   ⏩ Skipping Cloudflare cache purge."
-      );
-
-      return;
-    }
-
-    /*
-     * -------------------------------------------------------------------------
-     * KV WRITE
-     * -------------------------------------------------------------------------
-     */
-
-    console.log(
-      `   🔄 KV count changed: ` +
-      `${previousKVCount === null ? "missing" : previousKVCount} → ` +
-      `${newFragmentCount}`
-    );
-
-    await putKVCount(
-      kvKey,
-      newFragmentCount
+      `   ✅ Uploaded ${filename}`
     );
 
     console.log(
-      `   ✅ KV updated: ${kvKey} = ${newFragmentCount}`
+      `   🆔 B2 file ID: ${uploadResult.fileId}`
     );
 
     /*
      * -------------------------------------------------------------------------
-     * CLOUDFLARE PURGE
+     * CLOUDFLARE CACHE PURGE
      * -------------------------------------------------------------------------
      *
-     * Purge the greater of the old and new counts.
+     * Purge the metadata and fragment URLs associated
+     * with this PDF.
      *
-     * This is important when a file shrinks:
-     *
-     * old = 15
-     * new = 12
-     *
-     * We purge 0–14, including stale 12–14 URLs.
+     * Retained temporarily for compatibility with the
+     * existing delivery system during migration.
      */
-
-    const purgeFragmentCount =
-      Math.max(
-        previousKVCount === null
-          ? 0
-          : previousKVCount,
-        newFragmentCount
-      );
 
     const purgeUrls =
       buildCloudflarePurgeUrls(
         viewNo,
         title,
-        purgeFragmentCount
+        10
       );
 
     console.log(
       `☁️ Purging ${purgeUrls.length} Cloudflare URL(s)...`
     );
 
-    /*
-     * Print the COMPLETE purge list.
-     */
     console.log(
       "\n----- CLOUDFLARE PURGE URL LIST -----"
     );
 
-    for (
-      const purgeUrl of purgeUrls
-    ) {
-      console.log(
-        purgeUrl
-      );
+    for (const purgeUrl of purgeUrls) {
+      console.log(purgeUrl);
     }
 
     console.log(
@@ -1163,11 +962,14 @@ async function processPaper(
 
   } catch (err) {
     console.error(
-      `❌ Thread exception handling paper index mapping [${title}]:`,
+      `❌ Exception handling paper index mapping [${title}]:`,
       err.message
     );
+
+    throw err;
   }
 }
+
 
 
 // -----------------------------------------------------------------------------
