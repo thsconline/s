@@ -905,115 +905,62 @@ export async function onRequest(context) {
     }
 
 
-    /* =====================================================
-          GET PDF METADATA
-       ===================================================== */
+	 /* =====================================================
+	   GET PDF METADATA
+	===================================================== */
 
-    const normalizedTitle = normalizeTitle(titlex);
-    const baseName = `${viewno}-${normalizedTitle}`;
+	const normalizedTitle = normalizeTitle(titlex);
+	const baseName = `${viewno}-${normalizedTitle}`;
 
-    if (
-        action === "getmetadata"
-    ) {
-        try {
-            const filename = getFileName(viewno, titlex);
+	if (action === "getmetadata") {
+		try {
+			const filename = getFileName(viewno, titlex);
 
-            const response = await fetchWorker(
-                env,
-                `${baseName}.count`
-            );
+			const response = await fetchWorker(
+				env,
+				`${baseName}.pdf`,
+				{
+					method: "HEAD"
+				}
+			);
 
-            if (!response.ok) {
-                return corsResponse(
-                    request,
-                    JSON.stringify({
-                        originalFileName: "404_html.pdf",
-                        fragmentCount: 0,
-                        error: `Count request failed with HTTP ${response.status}`
-                    }),
-                    {
-                        status: 200,
-                        headers: {
-                            "Content-Type": "application/json; charset=utf-8"
-                        }
-                    }
-                );
-            }
+			if (!response.ok) {
+				throw new Error(
+					`PDF HEAD request failed with HTTP ${response.status}`
+				);
+			}
 
-            let data;
+			return corsResponse(
+				request,
+				JSON.stringify({
+					originalFileName: filename || "404_html.pdf"
+				}),
+				{
+					status: 200,
+					headers: {
+						"Content-Type": "application/json; charset=utf-8"
+					}
+				}
+			);
 
-            try {
-                data = await response.json();
-            } catch {
-                return corsResponse(
-                    request,
-                    JSON.stringify({
-                        originalFileName: "404_html.pdf",
-                        fragmentCount: 0,
-                        error: "Count endpoint returned invalid JSON"
-                    }),
-                    {
-                        status: 200,
-                        headers: {
-                            "Content-Type": "application/json; charset=utf-8"
-                        }
-                    }
-                );
-            }
-
-            const count = data?.fragmentCount;
-
-            if (!Number.isInteger(count) || count < 0) {
-                return corsResponse(
-                    request,
-                    JSON.stringify({
-                        originalFileName: "404_html.pdf",
-                        fragmentCount: 0,
-                        error: "Count endpoint returned an invalid fragmentCount"
-                    }),
-                    {
-                        status: 200,
-                        headers: {
-                            "Content-Type": "application/json; charset=utf-8"
-                        }
-                    }
-                );
-            }
-
-            return corsResponse(
-                request,
-                JSON.stringify({
-                    originalFileName: filename || "404_html.pdf",
-                    fragmentCount: count
-                }),
-                {
-                    status: 200,
-                    headers: {
-                        "Content-Type": "application/json; charset=utf-8"
-                    }
-                }
-            );
-
-        } catch (error) {
-            return corsResponse(
-                request,
-                JSON.stringify({
-                    originalFileName: "404_html.pdf",
-                    fragmentCount: 0,
-                    error: error instanceof Error
-                        ? error.message
-                        : "Unknown error while retrieving fragment count"
-                }),
-                {
-                    status: 200,
-                    headers: {
-                        "Content-Type": "application/json; charset=utf-8"
-                    }
-                }
-            );
-        }
-    }
-
+		} catch (error) {
+			return corsResponse(
+				request,
+				JSON.stringify({
+					originalFileName: "404_html.pdf",
+					error: error instanceof Error
+						? error.message
+						: "Unknown metadata error"
+				}),
+				{
+					status: 200,
+					headers: {
+						"Content-Type": "application/json; charset=utf-8"
+					}
+				}
+			);
+		}
+	}
 
     /* =====================================================
        GET PDF
