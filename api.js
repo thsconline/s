@@ -905,135 +905,124 @@ export async function onRequest(context) {
     }
 
 
-	 /* =====================================================
-	   GET PDF METADATA
-	===================================================== */
+/* =====================================================
+   GET PDF METADATA
+   ===================================================== */
 
-	const normalizedTitle = normalizeTitle(titlex);
-	const baseName = `${viewno}-${normalizedTitle}`;
+const normalizedTitle = normalizeTitle(titlex);
+const baseName = `${viewno}-${normalizedTitle}`;
 
-	if (action === "getmetadata") {
-		try {
-			const filename = getFileName(viewno, titlex);
+if (action === "getmetadata") {
 
-			const response = await fetchWorker(
-				env,
-				`${baseName}.pdf`,
-				{
-					method: "HEAD"
-				}
-			);
+    if (request.method !== "GET") {
+        return corsResponse(request, null, {
+            status: 405,
+            headers: { Allow: "GET, OPTIONS" }
+        });
+    }
 
-			if (!response.ok) {
-				throw new Error(
-					`PDF HEAD request failed with HTTP ${response.status}`
-				);
-			}
-
-			return corsResponse(
-				request,
-				JSON.stringify({
-					originalFileName: filename || "404_html.pdf",
-					fragmentCount: 1					
-				}),
-				{
-					status: 200,
-					headers: {
-						"Content-Type": "application/json; charset=utf-8"
-					}
-				}
-			);
-
-		} catch (error) {
-			return corsResponse(
-				request,
-				JSON.stringify({
-					originalFileName: "404_html.pdf",
-					fragmentCount: 0,
-					error: error instanceof Error
-						? error.message
-						: "Unknown metadata error"
-				}),
-				{
-					status: 200,
-					headers: {
-						"Content-Type": "application/json; charset=utf-8"
-					}
-				}
-			);
-		}
-	}
-
-    /* =====================================================
-       GET PDF
-       ===================================================== */
-
-    if (action === "getpdf") {
-
+    try {
         const filename = getFileName(viewno, titlex);
 
         if (!filename) {
-            return errorResponse(
-                request,
-                404,
-                "PDF filename not found"
-            );
+            return errorResponse(request, 404, "PDF filename not found");
         }
 
-        /*
-         * The Worker uses the normalised API filename,
-         * not the original B2 filename.
-         *
-         * Example:
-         * 5348-2026-4u-trials.pdf
-         */
-        const pdfEndpoint = `${baseName}.pdf`;
+        const response = await fetchWorker(
+            env,
+            `${baseName}.pdf`,
+            { method: "GET" }
+        );
 
-        try {
-			const response = await fetchWorker(
-				env,
-				pdfEndpoint,
-				{
-					method: request.method,
-					headers: {
-						...(request.headers.has("Range")
-							? {
-								Range: request.headers.get("Range")
-							}
-							: {})
-					}
-				}
-			);
-
-			const headers = new Headers(response.headers);
-
-			headers.set(
-				"Content-Disposition",
-				`inline; filename="${filename}"`
-			);
-
-			return new Response(response.body, {
-				status: response.status,
-				statusText: response.statusText,
-				headers
-			});
-
-            /*
-             * Preserve the Worker response and its streaming body.
-             */
-            return corsifyResponse(request, response);
-
-        } catch (error) {
-
-            return errorResponse(
-                request,
-                502,
-                error instanceof Error
-                    ? error.message
-                    : "Unable to retrieve PDF"
-            );
+        if (!response.ok) {
+            return errorResponse(request, response.status, "PDF not found");
         }
+
+        return corsResponse(
+            request,
+            JSON.stringify({
+                originalFileName: filename,
+                fragmentCount: 1
+            }),
+            {
+                status: 200,
+                headers: {
+                    "Content-Type": "application/json; charset=utf-8"
+                }
+            }
+        );
+
+    } catch (error) {
+        return errorResponse(
+            request,
+            502,
+            error instanceof Error ? error.message : "Metadata request failed"
+        );
     }
+}
+
+
+/* =====================================================
+   GET PDF
+   ===================================================== */
+
+if (action === "getpdf") {
+
+    if (request.method !== "GET") {
+        return corsResponse(request, null, {
+            status: 405,
+            headers: { Allow: "GET, OPTIONS" }
+        });
+    }
+
+    const filename = getFileName(viewno, titlex);
+
+    if (!filename) {
+        return errorResponse(request, 404, "PDF filename not found");
+    }
+
+    const pdfEndpoint = `${baseName}.pdf`;
+
+    try {
+        const response = await fetchWorker(
+            env,
+            pdfEndpoint,
+            {
+                method: "POST",
+                headers: {
+                    ...(request.headers.has("Range")
+                        ? {
+                            Range: request.headers.get("Range")
+                        }
+                        : {})
+                }
+            }
+        );
+
+        const headers = new Headers(response.headers);
+
+        headers.set(
+            "Content-Disposition",
+            `inline; filename="${filename.replace(/["\\]/g, "")}"`
+        );
+
+        return corsifyResponse(
+            request,
+            new Response(response.body, {
+                status: response.status,
+                statusText: response.statusText,
+                headers
+            })
+        );
+
+    } catch (error) {
+        return errorResponse(
+            request,
+            502,
+            error instanceof Error ? error.message : "Unable to retrieve PDF"
+        );
+    }
+}
 
 
     /* =====================================================
