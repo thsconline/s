@@ -925,7 +925,11 @@ if (action === "getmetadata") {
         const filename = getFileName(viewno, titlex);
 
         if (!filename) {
-            return errorResponse(request, 404, "PDF filename not found");
+            return errorResponse(
+                request,
+                404,
+                "PDF filename not found"
+            );
         }
 
         const response = await fetchWorker(
@@ -935,28 +939,39 @@ if (action === "getmetadata") {
         );
 
         if (!response.ok) {
-            return errorResponse(request, response.status, "PDF not found");
+            return errorResponse(
+                request,
+                response.status,
+                "Metadata request failed"
+            );
         }
 
+        const metadata = await response.json();
+
         return corsResponse(
-            request,
-            JSON.stringify({
-                originalFileName: filename,
-                fragmentCount: 1
-            }),
-            {
-                status: 200,
-                headers: {
-                    "Content-Type": "application/json; charset=utf-8"
-                }
-            }
-        );
+			request,
+			JSON.stringify({
+				...metadata,
+				originalFileName: metadata.count > 0
+					? filename
+					: "404_html.pdf",
+				fragmentCount: metadata.count ?? 0
+			}),
+			{
+				status: 200,
+				headers: {
+					"Content-Type": "application/json; charset=utf-8"
+				}
+			}
+		);
 
     } catch (error) {
         return errorResponse(
             request,
             502,
-            error instanceof Error ? error.message : "Metadata request failed"
+            error instanceof Error
+                ? error.message
+                : "Metadata request failed"
         );
     }
 }
