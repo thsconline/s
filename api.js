@@ -778,12 +778,13 @@ function getFileName(viewno, titlex) {
    B2
    ========================================================= */
 
-async function fetchWorker(env, objectName) {
+async function fetchWorker(env, objectName, options = {}) {
     return env.B2_WORKER.fetch(
         new Request(
             `https://b2.internal/${encodeURIComponent(objectName)}`,
             {
-                method: "GET"
+                method: options.method || "GET",
+                headers: options.headers || {}
             }
         )
     );
@@ -841,7 +842,7 @@ export async function onRequest(context) {
         });
     }
 
-    const action = parts[2];
+    const action = parts[2].toLowerCase();
 
     let viewno;
     let titlex;
@@ -903,14 +904,13 @@ export async function onRequest(context) {
 
 
     /* =====================================================
-       METADATA / FRAGMENT COUNT
+          GET PDF METADATA
        ===================================================== */
 
     const normalizedTitle = normalizeTitle(titlex);
     const baseName = `${viewno}-${normalizedTitle}`;
 
     if (
-        action === "countfragments" ||
         action === "getmetadata"
     ) {
         try {
@@ -1014,51 +1014,62 @@ export async function onRequest(context) {
 
 
     /* =====================================================
-       GET FRAGMENT
+       GET PDF
        ===================================================== */
 
-    if (action === "getfragment") {
-        if (parts.length < 6) {
+    if (action === "getpdf") {
+
+        const filename = getFileName(viewno, titlex);
+
+        if (!filename) {
             return errorResponse(
                 request,
-                400,
-                "Missing fragment number"
-            );
-        }
-
-        let fragment;
-
-        try {
-            fragment = decodeURIComponent(parts[5]);
-        } catch {
-            return errorResponse(
-                request,
-                400,
-                "Invalid fragment number"
-            );
-        }
-
-        if (!/^\d+$/.test(fragment)) {
-            return errorResponse(
-                request,
-                400,
-                "Invalid fragment number"
+                404,
+                "PDF filename not found"
             );
         }
 
         /*
-         * B2_WORKER response does not automatically inherit
-         * CORS headers from this Pages Function.
+         * The Worker uses the normalised API filename,
+         * not the original B2 filename.
          *
-         * Therefore explicitly copy the response and add
-         * our CORS headers.
+         * Example:
+         * 5348-2026-4u-trials.pdf
          */
-        const response = await fetchWorker(
-            env,
-            `${baseName}.${fragment}`
-        );
+        const pdfEndpoint = `${baseName}.pdf`;
 
-        return corsifyResponse(request, response);
+        try {
+
+            const response = await fetchWorker(
+                env,
+                pdfEndpoint,
+                {
+                    method: request.method,
+                    headers: {
+                        ...(request.headers.has("Range")
+                            ? {
+                                Range: request.headers.get("Range")
+                            }
+                            : {})
+                    }
+                }
+            );
+
+            /*
+             * Preserve the Worker response and its streaming body.
+             */
+            return corsifyResponse(request, response);
+
+        } catch (error) {
+
+            return errorResponse(
+                request,
+                502,
+                error instanceof Error
+                    ? error.message
+                    : "Unable to retrieve PDF"
+            );
+        }
     }
 
 
