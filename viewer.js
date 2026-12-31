@@ -42,6 +42,7 @@ function selectworker(includeFallback = true) {
 
 
 async function download(viewno, titlex) {
+    const Base = "https://www.thsconline.net/s/";
     const API = "https://www.thsconline.net/api/v1";
     const encode = encodeURIComponent;
 
@@ -73,7 +74,7 @@ async function download(viewno, titlex) {
 
     // 2. Download complete PDF
     const pdfUrl =
-        `${API}/s/d/${encode(viewno)}/${encode(titlex)}`;
+        `${Base}/d/${encode(viewno)}/${encode(titlex)}`;
 
     const pdfResponse = await request(pdfUrl);
 
