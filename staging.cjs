@@ -331,7 +331,61 @@ async function deleteB2FileVersion(
   }
 
   return response.json();
+}	
+
+
+async function deleteLegacyPaperFragments(
+  apiUrl,
+  authToken,
+  fileBaseName
+) {
+  console.log(
+    `   🔍 Checking for legacy fragments: ${fileBaseName}.0–.9`
+  );
+
+  const existingFiles =
+    await listExistingPaperFragments(
+      apiUrl,
+      authToken,
+      fileBaseName
+    );
+
+  const legacyFragments =
+    existingFiles.filter(file =>
+      file.fragmentIndex >= 0 &&
+      file.fragmentIndex <= 9
+    );
+
+  if (legacyFragments.length === 0) {
+    console.log(
+      "   ℹ️ No legacy fragments found."
+    );
+
+    return;
+  }
+
+  console.log(
+    `   🗑️ Found ${legacyFragments.length} legacy fragment version(s).`
+  );
+
+  for (const fragment of legacyFragments) {
+    await deleteB2FileVersion(
+      apiUrl,
+      authToken,
+      fragment.fileName,
+      fragment.fileId
+    );
+
+    console.log(
+      `   ✅ Deleted ${fragment.fileName} (${fragment.action})`
+    );
+  }
+
+  console.log(
+    `   ✅ Legacy fragment cleanup complete.`
+  );
 }
+
 
 
 function escapeRegExp(value) {
@@ -531,36 +585,44 @@ async function purgeCloudflareUrls(
 }
 
 
+
+
 function buildCloudflarePurgeUrls(
   viewNo,
-  title,
-  fragmentCount
+  title
 ) {
   const bases = [
     PUBLIC_API_BASE_URL.replace(/\/+$/, ""),
     PUBLIC_API_BASE_URLWWW.replace(/\/+$/, "")
   ];
 
-  const encodedViewNo = encodeURIComponent(viewNo);
-  const encodedTitle = encodeURIComponent(title);
+  const encodedViewNo =
+    encodeURIComponent(viewNo);
+
+  const encodedTitle =
+    encodeURIComponent(title);
 
   const urls = [];
 
   for (const base of [...new Set(bases)]) {
+
+    // API endpoints
     urls.push(
+      `${base}/api/v1/getfilename/${encodedViewNo}/${encodedTitle}`,
       `${base}/api/v1/getmetadata/${encodedViewNo}/${encodedTitle}`,
-      `${base}/api/v1/countfragments/${encodedViewNo}/${encodedTitle}`
+      `${base}/api/v1/getpdf/${encodedViewNo}/${encodedTitle}`
     );
 
-    for (let fragmentIndex = 0; fragmentIndex < fragmentCount; fragmentIndex++) {
-      urls.push(
-        `${base}/api/v1/getfragment/${encodedViewNo}/${encodedTitle}/${fragmentIndex}`
-      );
-    }
+    // Dynamic PDF URL
+    urls.push(
+      `${base}/s/d/${encodedViewNo}/${encodedTitle}`
+    );
   }
 
   return urls;
 }
+
+
 
 
 // -----------------------------------------------------------------------------
@@ -917,6 +979,22 @@ async function processPaper(
       `   🆔 B2 file ID: ${uploadResult.fileId}`
     );
 
+
+	/*
+	 * -------------------------------------------------------------------------
+	 * DELETE LEGACY FRAGMENTS
+	 * -------------------------------------------------------------------------
+	 *
+	 * Remove old fragmented PDF objects (.0 through .9).
+	 * The replacement complete PDF has already been uploaded.
+	 */
+
+	await deleteLegacyPaperFragments(
+	  b2Session.apiUrl,
+	  b2Session.authToken,
+	  fileBaseName
+	);
+	
     /*
      * -------------------------------------------------------------------------
      * CLOUDFLARE CACHE PURGE
