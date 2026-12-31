@@ -73,7 +73,7 @@ async function download(viewno, titlex) {
 
     // 2. Download complete PDF
     const pdfUrl =
-        `${API}/getPDF/${encode(viewno)}/${encode(titlex)}`;
+        `${API}/s/d/${encode(viewno)}/${encode(titlex)}`;
 
     const pdfResponse = await request(pdfUrl);
 
@@ -600,7 +600,7 @@ function pdf(input, _viewno, event)
 
 	if (isMobile || legacymode == "1")
 	{
-		const viewerUrl = new URL(`/s/v/${viewno}/${titlex}`, "https://thsconline.github.io");
+		const viewerUrl = new URL(`/s/v/${viewno}/${titlex}`, "https://www.thsconline.net");
 		window.open(viewerUrl.href);
 		return;
 	}
@@ -619,8 +619,8 @@ async function pdfa(input, _viewno, event)
     .replace(/__ADV__/g, '(Adv.)')
     .replace(/__STD__/g, '(Std.)');
 	
-	const viewerUrl = new URL(`/s/v/${viewno}/${titlex}`, "https://thsconline.github.io");
-    //const downloaderUrl = new URL(`/s/d/${viewno}/${titlex}`, "https://thsconline.github.io");
+	const viewerUrl = new URL(`/s/v/${viewno}/${titlex}`, "https://www.thsconline.net");
+    const downloaderUrl = new URL(`/s/d/${viewno}/${titlex}`, "https://www.thsconline.net");
 	
 	var urlParams = new URLSearchParams(window.location.search);
 
