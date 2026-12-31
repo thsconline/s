@@ -1041,21 +1041,33 @@ export async function onRequest(context) {
         const pdfEndpoint = `${baseName}.pdf`;
 
         try {
+			const response = await fetchWorker(
+				env,
+				pdfEndpoint,
+				{
+					method: request.method,
+					headers: {
+						...(request.headers.has("Range")
+							? {
+								Range: request.headers.get("Range")
+							}
+							: {})
+					}
+				}
+			);
 
-            const response = await fetchWorker(
-                env,
-                pdfEndpoint,
-                {
-                    method: request.method,
-                    headers: {
-                        ...(request.headers.has("Range")
-                            ? {
-                                Range: request.headers.get("Range")
-                            }
-                            : {})
-                    }
-                }
-            );
+			const headers = new Headers(response.headers);
+
+			headers.set(
+				"Content-Disposition",
+				`inline; filename="${filename}"`
+			);
+
+			return new Response(response.body, {
+				status: response.status,
+				statusText: response.statusText,
+				headers
+			});
 
             /*
              * Preserve the Worker response and its streaming body.
