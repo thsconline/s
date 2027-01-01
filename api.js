@@ -1,10 +1,12 @@
-function normalizeTitle(titlex) {
-    return titlex
+function normalizeTitle(title) {
+    return title
         .toLowerCase()
         .replace(/\s*w\.\s*sol\s*$/i, "")
         .trim()
+        .replace(/[^a-z0-9\s-]/g, "")
         .replace(/\s+/g, "-")
-        .replace(/-+/g, "-");
+        .replace(/-+/g, "-")
+        .replace(/^-|-$/g, "");
 }
 
 
