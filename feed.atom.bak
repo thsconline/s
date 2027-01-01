@@ -1,3366 +1,2421 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://w3.org">
   <title>THSC Online Change Log</title>
-  <updated>2027-01-01T09:19:04Z</updated>
+  <updated>2027-01-01T15:22:32Z</updated>
   <id>urn:uuid:thsconline-papers-root</id>
-  <entry xmlns="">
-    <title>Girraween 2020 w. sol</title>
-    <collection>1368</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hornsby Girls 2020</title>
-    <collection>1368</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Manly 2020 w. sol</title>
-    <collection>1368</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2020 w. sol</title>
-    <collection>1368</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Penrith 2020</title>
-    <collection>1368</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Girls 2020 w. sol</title>
-    <collection>1368</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Tech 2020 w. sol</title>
-    <collection>1368</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hornsby Girls 2020 w. sol</title>
-    <collection>1378</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2020 w. sol</title>
-    <collection>1378</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Manly 2020 w. sol</title>
-    <collection>1378</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2020 w. sol</title>
-    <collection>1378</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Penrith 2020</title>
-    <collection>1378</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Pymble 2020 w. sol</title>
-    <collection>1378</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Shore 2020 w. sol</title>
-    <collection>1378</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2020 w. sol</title>
-    <collection>1378</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Girls 2020</title>
-    <collection>1378</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2020 w. sol</title>
-    <collection>1378</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Newington 2020 w. sol</title>
-    <collection>1578</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Penrith 2020 w. sol</title>
-    <collection>1578</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Shore 2020 w. sol</title>
-    <collection>1578</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2020 w. sol</title>
-    <collection>1818</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2020 w. sol</title>
-    <collection>1818</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Knox 2020 w. sol</title>
-    <collection>1818</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2020 w. sol</title>
-    <collection>1818</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Pymble 2020 w. sol</title>
-    <collection>1818</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Smiths Hill 2020 w. sol</title>
-    <collection>1818</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2020</title>
-    <collection>1818</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Girls 2020 w. sol</title>
-    <collection>1818</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2020 w. sol</title>
-    <collection>1818</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Amity 2020</title>
-    <collection>1821</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Giraween 2020 w. sol</title>
-    <collection>1821</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Knox 2020</title>
-    <collection>1821</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Boys 2020</title>
-    <collection>1821</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2020</title>
-    <collection>1821</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2020</title>
-    <collection>1822</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Normanhurst Boys 2020 w. sol</title>
-    <collection>1822</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2020</title>
-    <collection>1823</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Pymble 2020</title>
-    <collection>1823</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Abbotsleigh 2020 w. sol</title>
-    <collection>1828</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Ascham 2020 w. sol</title>
-    <collection>1828</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2020 w. sol</title>
-    <collection>1828</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2020 w. sol</title>
-    <collection>1828</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cheltenham Girls 2020 w. sol</title>
-    <collection>1828</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cranbrook 2020 w. sol</title>
-    <collection>1828</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Fort St 2020 w. sol</title>
-    <collection>1828</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2020 w. sol</title>
-    <collection>1828</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hornsby Girls 2020 w. sol</title>
-    <collection>1828</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2020 w. sol</title>
-    <collection>1828</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Knox 2020 w. sol</title>
-    <collection>1828</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Manly 2020 w. sol</title>
-    <collection>1828</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2020 w. sol</title>
-    <collection>1828</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Penrith 2020 w. sol</title>
-    <collection>1828</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Shore 2020 w. sol</title>
-    <collection>1828</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Strathfield Girls 2020 w. sol</title>
-    <collection>1828</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2020 w. sol</title>
-    <collection>1828</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Girls 2020</title>
-    <collection>1828</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2020 w. sol</title>
-    <collection>1828</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2020</title>
-    <collection>2478</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Knox 2020 w. sol</title>
-    <collection>2478</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2020 w. sol</title>
-    <collection>2478</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2020 w. sol</title>
-    <collection>2478</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Abbotsleigh 2020 P1</title>
-    <collection>2718</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2020 P1</title>
-    <collection>2718</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2020 P1</title>
-    <collection>2718</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cranbrook 2020 P1</title>
-    <collection>2718</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Danebank 2020 P1</title>
-    <collection>2718</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Fort St 2020 P1</title>
-    <collection>2718</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Homebush Boys 2020 P1</title>
-    <collection>2718</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hornsby Girls 2020 P1</title>
-    <collection>2718</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hurlstone 2020 P1</title>
-    <collection>2718</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2020 P1</title>
-    <collection>2718</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Killara 2020 P1</title>
-    <collection>2718</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Normanhurst Boys 2020 P1</title>
-    <collection>2718</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Boys 2020 P1</title>
-    <collection>2718</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Pymble 2020 P1</title>
-    <collection>2718</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>St George Girls 2020 P1</title>
-    <collection>2718</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2020 P1</title>
-    <collection>2718</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2020 P1</title>
-    <collection>2718</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cranbrook 2020 P2 (Std.)</title>
-    <collection>2727</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Killara 2020 P2 (Std.)</title>
-    <collection>2727</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Shore 2020 P2 (Std.)</title>
-    <collection>2727</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2020 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Caringbah 2020 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cranbrook 2020 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Danebank 2020 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Fort St 2020 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Homebush Boys 2020 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hornsby Girls 2020 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hurlstone 2020 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2020 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Boys 2020 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Riverview 2020 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2020 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Girls 2020 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2020 P2 (Adv.)</title>
-    <collection>2728</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2020</title>
-    <collection>2738</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2020</title>
-    <collection>2738</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cranbrook 2020</title>
-    <collection>2738</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Danebank 2020</title>
-    <collection>2738</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Fort St 2020</title>
-    <collection>2738</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hornsby Girls 2020</title>
-    <collection>2738</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2020</title>
-    <collection>2738</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Kambala 2020</title>
-    <collection>2738</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Kincoppal 2020</title>
-    <collection>2738</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Newington 2020</title>
-    <collection>2738</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2020</title>
-    <collection>2738</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Riverview 2020</title>
-    <collection>2738</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>St George Girls 2020</title>
-    <collection>2738</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2020</title>
-    <collection>2738</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Girls 2020</title>
-    <collection>2738</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2020</title>
-    <collection>2738</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2020 w. sol</title>
-    <collection>5028</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2020</title>
-    <collection>5098</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Normanhurst Boys 2020 w. sol</title>
-    <collection>5098</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Boys 2020 w. sol</title>
-    <collection>5098</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2020 w. sol</title>
-    <collection>5098</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2020 w. sol</title>
-    <collection>5098</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Tech 2020 w. sol</title>
-    <collection>5098</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2020 w. sol</title>
-    <collection>5108</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Fort St 2020 w. sol</title>
-    <collection>5108</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2020 w. sol</title>
-    <collection>5108</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Boys 2020 w. sol</title>
-    <collection>5108</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Scots 2020</title>
-    <collection>5108</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2020 w. sol</title>
-    <collection>5108</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2020 w. sol</title>
-    <collection>5108</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Tech 2020 w. sol</title>
-    <collection>5108</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Knox 2020 w. sol</title>
-    <collection>5221</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Newington 2020</title>
-    <collection>5221</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hornsby Girls 2020</title>
-    <collection>5222</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Knox 2020 w. sol</title>
-    <collection>5222</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2020 w. sol</title>
-    <collection>5222</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2020 w. sol</title>
-    <collection>5226</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hurlstone 2020 w. sol</title>
-    <collection>5226</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Abbotsleigh 2020</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Blacktown Boys 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Caringbah 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cheltenham Girls 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cherrybrook Tech 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Fort St 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hornsby Girls 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hurlstone 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>International Grammar 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Kambala 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Killara 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Knox 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Loreto Kirribilli 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Normanhurst Boys 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Penrith 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Riverview 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Roseville 2020</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>St George Girls 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Girls 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Tech 2020 w. sol</title>
-    <collection>5228</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Knox 2020 w. sol</title>
-    <collection>5231</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Pymble 2020</title>
-    <collection>5231</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2020 w. sol</title>
-    <collection>5231</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hornsby Girls 2020</title>
-    <collection>5232</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Knox 2020 w. sol</title>
-    <collection>5232</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Normanhurst Boys 2020 w. sol</title>
-    <collection>5232</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2020 w. sol</title>
-    <collection>5232</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2020 w. sol</title>
-    <collection>5236</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2020 w. sol</title>
-    <collection>5238</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Blacktown Boys 2020 w. sol</title>
-    <collection>5238</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Caringbah 2020 w. sol</title>
-    <collection>5238</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Fort St 2020 w. sol</title>
-    <collection>5238</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2020 w. sol</title>
-    <collection>5238</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Glenwood 2020 w. sol</title>
-    <collection>5238</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Gosford 2020 w. sol</title>
-    <collection>5238</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hornsby Girls 2020</title>
-    <collection>5238</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>International Grammar 2020 w. sol</title>
-    <collection>5238</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2020 w. sol</title>
-    <collection>5238</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Knox 2020 w. sol</title>
-    <collection>5238</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Manly 2020 w. sol</title>
-    <collection>5238</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Normanhurst Boys 2020 w. sol</title>
-    <collection>5238</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>St George Girls 2020</title>
-    <collection>5238</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Girls 2020 w. sol</title>
-    <collection>5238</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Tech 2020 w. sol</title>
-    <collection>5238</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Abbotsleigh 2020 w. sol</title>
-    <collection>5318</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Ascham 2020</title>
-    <collection>5318</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2020 w. sol</title>
-    <collection>5318</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Blacktown Boys 2020 w. sol</title>
-    <collection>5318</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Caringbah 2020 w. sol</title>
-    <collection>5318</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hornsby Girls 2020 w. sol</title>
-    <collection>5318</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hunters Hill 2020 w. sol</title>
-    <collection>5318</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hurlstone 2020 w. sol</title>
-    <collection>5318</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Kambala 2020 w. sol</title>
-    <collection>5318</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Manly 2020 w. sol</title>
-    <collection>5318</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Merewether 2020 w. sol</title>
-    <collection>5318</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Pymble 2020</title>
-    <collection>5318</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Shore 2020 w. sol</title>
-    <collection>5318</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>St George Girls 2020 w. sol</title>
-    <collection>5318</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2020 w. sol</title>
-    <collection>5318</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2020 w. sol</title>
-    <collection>5321</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2020 w. sol</title>
-    <collection>5321</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Glenwood 2020 w. sol</title>
-    <collection>5321</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2020 w. sol</title>
-    <collection>5322</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Killara 2020 w. sol</title>
-    <collection>5322</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Killara 2020 w. sol</title>
-    <collection>5323</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2020 w. sol</title>
-    <collection>5326</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2020 w. sol</title>
-    <collection>5326</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cheltenham Girls 2020 w. sol</title>
-    <collection>5326</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Abbotsleigh 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Amity 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Ascham 2020</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Blacktown Boys 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Caringbah 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cherrybrook Tech 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Danebank 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Fort St 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Glenwood 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Gosford 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hornsby Girls 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hunters Hill 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hurlstone 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Killara 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Manly 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Normanhurst Boys 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Boys 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Penrith 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>St George Girls 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Girls 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Tech 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Trinity Grammar 2020 w. sol</title>
-    <collection>5328</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2020 w. sol</title>
-    <collection>5331</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2020 w. sol</title>
-    <collection>5331</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Glenwood 2020 w. sol</title>
-    <collection>5331</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2020 w. sol</title>
-    <collection>5331</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Killara 2020 w. sol</title>
-    <collection>5331</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Tech 2020 w. sol</title>
-    <collection>5331</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hornsby Girls 2020 w. sol</title>
-    <collection>5332</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2020 w. sol</title>
-    <collection>5332</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Killara 2020 w. sol</title>
-    <collection>5332</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2020 w. sol</title>
-    <collection>5332</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cheltenham Girls 2020 w. sol</title>
-    <collection>5333</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cranbrook 2020</title>
-    <collection>5333</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2020 w. sol</title>
-    <collection>5333</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Killara 2020</title>
-    <collection>5333</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2020 w. sol</title>
-    <collection>5333</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Boys 2020 w. sol</title>
-    <collection>5334</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2020 w. sol</title>
-    <collection>5336</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Abbotsleigh 2020</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Ascham 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Blacktown Boys 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Caringbah 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cheltenham Girls 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cherrybrook Tech 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cranbrook 2020</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Fort St 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Glenwood 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Gosford 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hornsby Girls 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hunters Hill 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hurlstone 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Killara 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Manly 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Merewether 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Newcastle Grammar 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Normanhurst Boys 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Boys 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Penrith 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Riverview 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>St George Girls 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Girls 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Tech 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Trinity Grammar 2020 w. sol</title>
-    <collection>5338</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2020 w. sol</title>
-    <collection>5341</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hurlstone 2020</title>
-    <collection>5341</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2020 w. sol</title>
-    <collection>5341</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Boys 2020 w. sol</title>
-    <collection>5341</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2020 w. sol</title>
-    <collection>5341</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2020 w. sol</title>
-    <collection>5341</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Fort St 2020 w. sol</title>
-    <collection>5342</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2020 w. sol</title>
-    <collection>5342</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Kings 2020 w. sol</title>
-    <collection>5342</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Manly 2020 w. sol</title>
-    <collection>5342</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2020 w. sol</title>
-    <collection>5342</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Girls 2020 w. sol</title>
-    <collection>5342</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2020 w. sol</title>
-    <collection>5343</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2020 w. sol</title>
-    <collection>5343</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Killara 2020 w. sol</title>
-    <collection>5343</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Normanhurst Boys 2020 w. sol</title>
-    <collection>5343</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2020 w. sol</title>
-    <collection>5343</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Tech 2020 w. sol</title>
-    <collection>5343</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Boys 2020 w. sol</title>
-    <collection>5344</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2020 w. sol</title>
-    <collection>5346</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Ascham 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Blacktown Boys 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Caringbah 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cranbrook 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Fort St 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Gosford 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hunters Hill 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hurlstone 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Killara 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Manly 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Normanhurst Boys 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Boys 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>St George Girls 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Girls 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Tech 2020 w. sol</title>
-    <collection>5348</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>St George Girls 2020</title>
-    <collection>5528</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Ascham 2020 w. sol</title>
-    <collection>6428</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Shore 2020 w. sol</title>
-    <collection>6428</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Baulkham Hills 2020 w. sol</title>
-    <collection>6518</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hornsby Girls 2020 w. sol</title>
-    <collection>6518</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2020 w. sol</title>
-    <collection>6518</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Manly 2020 w. sol</title>
-    <collection>6518</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Riverview 2020 w. sol</title>
-    <collection>6518</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2020 w. sol</title>
-    <collection>6518</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2020 w. sol</title>
-    <collection>6522</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Pymble 2020 w. sol</title>
-    <collection>6522</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Shore 2020 w. sol</title>
-    <collection>6526</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2020 w. sol</title>
-    <collection>6526</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Barker 2020 w. sol</title>
-    <collection>6528</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Caringbah 2020 w. sol</title>
-    <collection>6528</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Cheltenham Girls 2020 w. sol</title>
-    <collection>6528</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Girraween 2020 w. sol</title>
-    <collection>6528</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Hornsby Girls 2020 w. sol</title>
-    <collection>6528</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>James Ruse 2020 w. sol</title>
-    <collection>6528</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Knox 2020 w. sol</title>
-    <collection>6528</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Kotara 2020 w. sol</title>
-    <collection>6528</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Normanhurst Boys 2020 w. sol</title>
-    <collection>6528</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Boys 2020 w. sol</title>
-    <collection>6528</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>North Sydney Girls 2020 w. sol</title>
-    <collection>6528</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Pymble 2020</title>
-    <collection>6528</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Shore 2020 w. sol</title>
-    <collection>6528</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Boys 2020 w. sol</title>
-    <collection>6528</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Girls 2020 w. sol</title>
-    <collection>6528</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
-  <entry xmlns="">
-    <title>Sydney Grammar 2020 w. sol</title>
-    <collection>6528</collection>
-    <updated>2027-01-01T09:17:34Z</updated>
-  </entry>
   <entry xmlns="">
     <title>Barker 2019</title>
     <collection>1368</collection>
-    <updated>2025-09-27T09:28:06Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Manly 2019 w. sol</title>
     <collection>1368</collection>
-    <updated>2026-10-24T12:49:26Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2019 w. sol</title>
     <collection>1368</collection>
-    <updated>2026-06-06T01:25:01Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Ascham 2019 w. sol</title>
     <collection>1378</collection>
-    <updated>2024-12-30T13:43:00Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2019</title>
     <collection>1378</collection>
-    <updated>2024-12-30T02:30:47Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Manly 2019 w. sol</title>
     <collection>1378</collection>
-    <updated>2026-10-24T12:19:25Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Penrith 2019 w. sol</title>
     <collection>1378</collection>
-    <updated>2026-02-28T10:54:13Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Shore 2019 w. sol</title>
     <collection>1378</collection>
-    <updated>2026-11-21T01:09:35Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2019</title>
     <collection>1378</collection>
-    <updated>2026-10-18T06:00:41Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Girls 2019 w. sol</title>
     <collection>1378</collection>
-    <updated>2026-10-17T13:36:08Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2019</title>
     <collection>1378</collection>
-    <updated>2026-10-17T13:34:46Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2019 w. sol</title>
     <collection>1578</collection>
-    <updated>2021-09-28T13:16:40Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Shore 2019 w. sol</title>
     <collection>1578</collection>
-    <updated>2026-11-21T00:19:56Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2019</title>
     <collection>1818</collection>
-    <updated>2026-05-02T04:55:58Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Fort St 2019 w. sol</title>
     <collection>1818</collection>
-    <updated>2024-01-04T15:28:57Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2019</title>
     <collection>1818</collection>
-    <updated>2023-01-07T02:07:51Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>International Grammar 2019</title>
     <collection>1818</collection>
-    <updated>2023-04-25T12:12:51Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2019 w. sol</title>
     <collection>1818</collection>
-    <updated>2026-11-12T12:35:46Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Boys 2019 w. sol</title>
     <collection>1818</collection>
-    <updated>2026-12-15T13:31:29Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2019 w. sol</title>
     <collection>1818</collection>
-    <updated>2026-04-04T04:08:04Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>St Aloysius 2019 w. sol</title>
     <collection>1818</collection>
-    <updated>2026-11-12T14:26:31Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2019</title>
     <collection>1818</collection>
-    <updated>2026-04-04T14:28:26Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Girls 2019 w. sol</title>
     <collection>1818</collection>
-    <updated>2026-10-17T13:38:52Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Amity 2019</title>
     <collection>1821</collection>
-    <updated>2026-12-23T11:21:29Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2019</title>
     <collection>1821</collection>
-    <updated>2026-01-03T19:23:12Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2019 w. sol</title>
     <collection>1821</collection>
-    <updated>2026-12-23T11:19:45Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2019 w. sol</title>
     <collection>1822</collection>
-    <updated>2026-01-18T12:20:05Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2019</title>
     <collection>1822</collection>
-    <updated>2026-12-23T10:55:35Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Pymble 2019 w. sol</title>
     <collection>1823</collection>
-    <updated>2026-11-12T15:05:39Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Scots 2019 w. sol</title>
     <collection>1823</collection>
-    <updated>2026-11-12T15:08:52Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2019</title>
     <collection>1826</collection>
-    <updated>2026-12-09T09:29:06Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cranbrook 2019 w. sol</title>
     <collection>1826</collection>
-    <updated>2026-01-18T13:29:54Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Ascham 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2021-07-18T14:21:32Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2020-09-15T08:06:54Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2020-10-08T22:42:17Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Blacktown Boys 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2024-05-18T18:00:36Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Caringbah 2019</title>
     <collection>1828</collection>
-    <updated>2026-11-01T14:05:56Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cheltenham Girls 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2026-10-17T12:56:57Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cranbrook 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2020-03-19T11:47:30Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Fort St 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2020-09-15T07:24:09Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2021-07-18T13:54:10Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Gosford 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2020-10-08T22:31:16Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2019</title>
     <collection>1828</collection>
-    <updated>2020-03-19T11:47:37Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2020-11-03T06:57:14Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2026-08-31T10:56:31Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2025-10-20T14:29:02Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Loreto Normanhurst 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2021-07-18T13:56:44Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Manly 2019</title>
     <collection>1828</collection>
-    <updated>2026-10-24T10:00:20Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Normanhurst Boys 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2024-01-16T17:15:31Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Boys 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2021-09-05T09:40:09Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2020-10-08T12:50:20Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Penrith 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2026-10-17T12:53:52Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Pymble 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2020-10-08T12:38:42Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Shore 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2026-11-12T12:13:50Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>St George Girls 2019</title>
     <collection>1828</collection>
-    <updated>2020-09-23T06:29:32Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2021-11-06T00:57:27Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Girls 2019</title>
     <collection>1828</collection>
-    <updated>2021-07-18T14:05:12Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2019 w. sol</title>
     <collection>1828</collection>
-    <updated>2020-09-06T12:32:36Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2019</title>
     <collection>2478</collection>
-    <updated>2026-04-18T13:00:33Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2019 w. sol</title>
     <collection>2478</collection>
-    <updated>2021-09-28T12:43:42Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Abbotsleigh 2019 P1</title>
     <collection>2718</collection>
-    <updated>2022-09-09T12:22:33Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Ascham 2019 P1</title>
     <collection>2718</collection>
-    <updated>2026-11-29T06:10:18Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2019 P1</title>
     <collection>2718</collection>
-    <updated>2025-11-22T05:59:45Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2019 P1</title>
     <collection>2718</collection>
-    <updated>2026-09-26T08:14:33Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cherrybrook Tech 2019 P1</title>
     <collection>2718</collection>
-    <updated>2021-02-07T12:11:50Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cranbrook 2019 P1</title>
     <collection>2718</collection>
-    <updated>2021-02-07T12:02:48Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Fort St 2019 P1</title>
     <collection>2718</collection>
-    <updated>2020-12-16T13:39:26Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Glenwood 2019 P1</title>
     <collection>2718</collection>
-    <updated>2021-02-07T12:47:28Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2019 P1</title>
     <collection>2718</collection>
-    <updated>2021-02-07T12:16:48Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2019 P1</title>
     <collection>2718</collection>
-    <updated>2020-12-16T12:42:17Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2019 P1</title>
     <collection>2718</collection>
-    <updated>2019-11-07T05:14:01Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2019 P1</title>
     <collection>2718</collection>
-    <updated>2019-11-07T05:14:01Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Kirrawee 2019 P1</title>
     <collection>2718</collection>
-    <updated>2019-11-07T05:13:58Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Merewether 2019 P1</title>
     <collection>2718</collection>
-    <updated>2020-12-16T13:29:00Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Normanhurst Boys 2019 P1</title>
     <collection>2718</collection>
-    <updated>2020-12-16T04:19:20Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Boys 2019 P1</title>
     <collection>2718</collection>
-    <updated>2025-10-20T09:17:27Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2019 P1</title>
     <collection>2718</collection>
-    <updated>2019-11-07T05:13:59Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Pymble 2019 P1</title>
     <collection>2718</collection>
-    <updated>2022-09-09T12:24:56Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Riverview 2019 P1</title>
     <collection>2718</collection>
-    <updated>2021-02-07T12:07:10Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Shore 2019 P1</title>
     <collection>2718</collection>
-    <updated>2020-04-05T13:06:54Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>St George Girls 2019 P1</title>
     <collection>2718</collection>
-    <updated>2019-11-07T05:14:03Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>St Ursulas 2019 P1</title>
     <collection>2718</collection>
-    <updated>2020-12-16T13:31:06Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2019 P1</title>
     <collection>2718</collection>
-    <updated>2019-11-07T05:13:59Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Girls 2019 P1</title>
     <collection>2718</collection>
-    <updated>2019-11-07T05:13:59Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2019 P1</title>
     <collection>2718</collection>
-    <updated>2021-02-07T12:04:48Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2019 P2 (Std.)</title>
     <collection>2727</collection>
-    <updated>2022-11-14T05:04:07Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Abbotsleigh 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2022-09-09T12:23:22Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2020-01-08T02:26:46Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2020-01-08T02:27:10Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cherrybrook Tech 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2022-11-14T02:43:14Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cranbrook 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2021-02-07T12:03:38Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Danebank 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2026-10-31T05:23:32Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Fort St 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2020-12-16T14:02:58Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2021-02-07T12:20:57Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2026-09-26T08:24:28Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2020-01-08T02:28:30Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Kirrawee 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2020-01-08T02:28:31Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2022-09-09T12:28:48Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Normanhurst Boys 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2020-01-08T02:29:01Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Boys 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2025-10-20T09:20:08Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2020-01-08T02:29:06Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Pymble 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2022-09-09T12:28:12Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Riverview 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2022-09-22T00:01:57Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Roseville 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2020-01-08T02:29:19Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Shore 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2022-09-09T12:25:52Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>St George Girls 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2020-01-08T02:29:24Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2020-01-08T02:29:30Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Girls 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2020-01-08T02:30:05Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2021-01-12T15:53:32Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Trinity Grammar 2019 P2 (Adv.)</title>
     <collection>2728</collection>
-    <updated>2026-03-08T14:26:11Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2019</title>
     <collection>2738</collection>
-    <updated>2026-03-06T19:40:18Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cranbrook 2019</title>
     <collection>2738</collection>
-    <updated>2024-10-12T08:13:00Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Fort St 2019</title>
     <collection>2738</collection>
-    <updated>2026-10-18T05:31:53Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2019</title>
     <collection>2738</collection>
-    <updated>2026-10-18T05:30:23Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Riverview 2019</title>
     <collection>2738</collection>
-    <updated>2025-09-24T13:06:04Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>St George Girls 2019</title>
     <collection>2738</collection>
-    <updated>2025-09-10T10:41:10Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2019</title>
     <collection>5028</collection>
-    <updated>2026-02-15T04:25:12Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2019</title>
     <collection>5028</collection>
-    <updated>2026-05-09T07:56:43Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2019</title>
     <collection>5028</collection>
-    <updated>2026-11-29T07:07:12Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2019</title>
     <collection>5028</collection>
-    <updated>2026-02-15T04:26:06Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Normanhurst Boys 2019 w. sol</title>
     <collection>5098</collection>
-    <updated>2022-11-14T02:37:00Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Boys 2019</title>
     <collection>5098</collection>
-    <updated>2025-07-30T23:23:54Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2019</title>
     <collection>5098</collection>
-    <updated>2026-11-13T12:09:30Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2019 w. sol</title>
     <collection>5098</collection>
-    <updated>2024-01-10T14:33:50Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2019 w. sol</title>
     <collection>5098</collection>
-    <updated>2025-09-17T13:47:54Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Tech 2019 w. sol</title>
     <collection>5098</collection>
-    <updated>2026-11-18T13:17:34Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2019 w. sol</title>
     <collection>5108</collection>
-    <updated>2025-09-17T13:58:24Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2019</title>
     <collection>5108</collection>
-    <updated>2026-04-18T13:53:50Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2019</title>
     <collection>5108</collection>
-    <updated>2024-12-30T02:10:19Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2019 w. sol</title>
     <collection>5108</collection>
-    <updated>2024-01-02T02:04:35Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>NBCS 2019 w. sol</title>
     <collection>5108</collection>
-    <updated>2026-04-04T13:54:08Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Boys 2019 w. sol</title>
     <collection>5108</collection>
-    <updated>2024-01-04T04:12:44Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Scots 2019</title>
     <collection>5108</collection>
-    <updated>2025-12-03T13:03:01Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2019 w. sol</title>
     <collection>5108</collection>
-    <updated>2026-09-25T23:45:52Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2019 w. sol</title>
     <collection>5108</collection>
-    <updated>2021-10-19T11:58:20Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Tech 2019 w. sol</title>
     <collection>5108</collection>
-    <updated>2023-12-09T06:25:25Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cherrybrook Tech 2019 w. sol</title>
     <collection>5218</collection>
-    <updated>2026-02-27T23:43:07Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cherrybrook Tech 2019 w. sol</title>
     <collection>5221</collection>
-    <updated>2026-02-27T23:27:57Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2019 w. sol</title>
     <collection>5221</collection>
-    <updated>2026-05-17T05:23:38Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2019 w. sol</title>
     <collection>5222</collection>
-    <updated>2026-04-04T13:34:14Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2019 w. sol</title>
     <collection>5222</collection>
-    <updated>2026-05-17T05:26:29Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Normanhurst Boys 2019 w. sol</title>
     <collection>5222</collection>
-    <updated>2026-04-06T00:34:18Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2019 w. sol</title>
     <collection>5222</collection>
-    <updated>2024-01-04T15:53:06Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2019 w. sol</title>
     <collection>5226</collection>
-    <updated>2026-04-03T11:35:43Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Ascham 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2025-09-18T13:01:12Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2021-08-22T14:14:30Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Caringbah 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2021-08-22T14:14:48Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cheltenham Girls 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2026-10-31T05:42:24Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cherrybrook Tech 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2026-02-27T23:36:02Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Fort St 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2021-08-22T14:15:14Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2023-01-07T02:51:50Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Gosford 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2021-08-22T14:22:12Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2021-08-22T14:15:46Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>International Grammar 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2022-08-18T07:27:30Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2021-08-22T14:28:20Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Kambala 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2026-09-26T00:12:18Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2025-09-10T10:36:34Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2021-08-22T13:52:10Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Normanhurst Boys 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2021-08-22T14:16:20Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2021-08-22T14:16:48Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Riverview 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2026-08-31T10:20:27Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>SCEGGS 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2024-10-08T02:07:37Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>St George Girls 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2025-09-17T14:11:09Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Girls 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2021-08-22T14:34:50Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2020-12-13T15:19:51Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Tech 2019 w. sol</title>
     <collection>5228</collection>
-    <updated>2020-04-05T16:37:57Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cherrybrook Tech 2019 w. sol</title>
     <collection>5231</collection>
-    <updated>2026-02-22T14:56:09Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2019</title>
     <collection>5231</collection>
-    <updated>2026-04-04T04:14:22Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2019 w. sol</title>
     <collection>5231</collection>
-    <updated>2026-05-17T05:28:25Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Boys 2019 w. sol</title>
     <collection>5231</collection>
-    <updated>2024-06-06T10:40:36Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2019 w. sol</title>
     <collection>5231</collection>
-    <updated>2026-01-17T01:48:52Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2019 w. sol</title>
     <collection>5232</collection>
-    <updated>2026-04-03T11:30:02Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2019 w. sol</title>
     <collection>5232</collection>
-    <updated>2026-05-17T05:29:31Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Normanhurst Boys 2019 w. sol</title>
     <collection>5232</collection>
-    <updated>2021-06-17T21:51:15Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2019 w. sol</title>
     <collection>5232</collection>
-    <updated>2024-01-04T15:50:40Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2019 w. sol</title>
     <collection>5236</collection>
-    <updated>2026-04-03T11:31:47Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2021-08-22T13:25:18Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Blacktown Boys 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2024-12-30T13:39:58Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Caringbah 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2021-08-22T14:07:38Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Fort St 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2021-08-22T14:06:10Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2023-01-07T02:54:20Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Glenwood 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2025-09-10T10:19:07Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Gosford 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2021-08-22T14:20:34Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2021-08-22T14:09:42Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2026-02-22T14:23:28Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>International Grammar 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2022-08-18T07:33:54Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2026-05-05T14:36:55Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Kings 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2026-09-26T00:10:50Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2021-08-22T13:56:36Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Manly 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2026-09-23T11:26:41Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Normanhurst Boys 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2026-05-09T07:58:22Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2021-08-22T14:12:58Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Pymble 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2024-01-04T14:51:15Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>SCEGGS 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2022-09-09T13:10:53Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2026-06-09T13:03:30Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Girls 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2021-08-22T14:13:12Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2020-09-05T07:59:48Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Tech 2019 w. sol</title>
     <collection>5238</collection>
-    <updated>2020-04-05T16:40:26Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Ascham 2019 w. sol</title>
     <collection>5318</collection>
-    <updated>2020-12-16T05:21:06Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2019 w. sol</title>
     <collection>5318</collection>
-    <updated>2020-11-11T14:01:46Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Kambala 2019 w. sol</title>
     <collection>5318</collection>
-    <updated>2020-12-16T04:47:26Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Manly 2019 w. sol</title>
     <collection>5318</collection>
-    <updated>2020-09-16T07:09:09Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Pymble 2019 w. sol</title>
     <collection>5318</collection>
-    <updated>2020-12-16T05:13:40Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Shore 2019 w. sol</title>
     <collection>5318</collection>
-    <updated>2020-12-16T05:17:16Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2019 w. sol</title>
     <collection>5318</collection>
-    <updated>2020-09-16T06:57:40Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Glenwood 2019 w. sol</title>
     <collection>5321</collection>
-    <updated>2021-12-07T04:33:20Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Normanhurst Boys 2019 w. sol</title>
     <collection>5321</collection>
-    <updated>2026-05-17T05:35:29Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Tech 2019 w. sol</title>
     <collection>5321</collection>
-    <updated>2023-01-07T01:28:06Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Fort St 2019 w. sol</title>
     <collection>5322</collection>
-    <updated>2025-09-27T10:24:10Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2019 w. sol</title>
     <collection>5322</collection>
-    <updated>2025-12-17T13:27:38Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2019 w. sol</title>
     <collection>5323</collection>
-    <updated>2026-06-06T00:17:23Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2025-09-27T09:15:11Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2020-05-03T03:24:43Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Blacktown Boys 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2022-09-24T06:57:28Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Caringbah 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2020-05-03T03:24:54Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Fort St 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2020-05-03T03:25:00Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2020-05-03T03:25:03Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Gosford 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2020-05-03T03:25:07Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2020-05-03T03:35:44Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2020-05-03T03:25:19Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2026-03-08T13:53:33Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2020-05-03T04:15:03Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Manly 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2020-05-03T04:10:43Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Normanhurst Boys 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2020-05-03T03:56:05Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Boys 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2020-05-03T03:56:37Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2020-05-03T05:11:46Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Penrith 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2020-05-03T03:25:51Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Presbyterian 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2020-10-18T01:54:04Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>St George Girls 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2020-05-03T04:09:04Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2020-05-03T05:00:00Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Girls 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2020-05-03T04:31:18Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2020-05-03T03:26:19Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Tech 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2020-05-03T03:26:26Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Trinity Grammar 2019 w. sol</title>
     <collection>5328</collection>
-    <updated>2019-09-01T17:20:40Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2019 w. sol</title>
     <collection>5331</collection>
-    <updated>2025-09-27T13:16:48Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Glenwood 2019 w. sol</title>
     <collection>5331</collection>
-    <updated>2021-12-07T04:33:25Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2019 w. sol</title>
     <collection>5331</collection>
-    <updated>2026-04-18T13:35:42Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2019</title>
     <collection>5331</collection>
-    <updated>2026-04-18T13:24:32Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Tech 2019 w. sol</title>
     <collection>5331</collection>
-    <updated>2023-01-07T01:29:01Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2019 w. sol</title>
     <collection>5332</collection>
-    <updated>2026-04-18T13:09:06Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2019 w. sol</title>
     <collection>5333</collection>
-    <updated>2026-04-04T03:04:46Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Ascham 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2020-09-15T07:14:30Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2020-05-03T05:22:12Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Blacktown Boys 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2022-09-24T06:55:05Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Caringbah 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2020-05-03T05:23:17Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cherrybrook Tech 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2021-10-10T13:24:38Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Fort St 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2020-05-03T05:23:28Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2020-05-03T05:23:37Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Gosford 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2020-05-03T05:23:52Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2020-05-03T05:24:35Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2020-05-03T05:24:48Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2026-05-22T12:04:04Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2020-05-03T05:33:40Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Manly 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2020-05-03T05:34:30Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Normanhurst Boys 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2022-11-14T04:47:52Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Boys 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2020-05-03T06:05:01Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2020-05-03T05:26:24Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Penrith 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2020-05-03T06:02:23Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Pymble 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2026-01-06T11:29:55Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Shore 2019</title>
     <collection>5338</collection>
-    <updated>2021-07-18T15:42:20Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>St George Girls 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2020-05-03T06:00:12Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2020-05-03T05:58:59Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Girls 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2020-05-03T05:54:06Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2020-05-03T05:25:35Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Tech 2019 w. sol</title>
     <collection>5338</collection>
-    <updated>2020-05-03T05:43:48Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2019 w. sol</title>
     <collection>5341</collection>
-    <updated>2025-09-27T13:18:49Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2019 w. sol</title>
     <collection>5341</collection>
-    <updated>2023-01-07T02:40:05Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Normanhurst Boys 2019 w. sol</title>
     <collection>5341</collection>
-    <updated>2025-01-13T04:18:26Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Boys 2019 w. sol</title>
     <collection>5341</collection>
-    <updated>2025-09-18T15:57:58Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2019 w. sol</title>
     <collection>5341</collection>
-    <updated>2026-09-28T11:54:30Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2019 w. sol</title>
     <collection>5341</collection>
-    <updated>2025-03-12T08:29:02Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2019 w. sol</title>
     <collection>5342</collection>
-    <updated>2026-01-18T13:03:24Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Ascham 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2020-09-15T06:50:28Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Baulkham Hills 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2020-09-15T06:53:07Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Blacktown Boys 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2020-05-03T06:10:49Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Caringbah 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2020-05-03T06:10:52Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Fort St 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2020-05-03T06:10:54Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Girraween 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2020-05-03T06:10:56Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Gosford 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2020-05-03T06:15:50Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2020-05-03T06:11:00Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hurlstone 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2020-05-03T06:23:09Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2020-05-03T06:21:58Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Killara 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2020-09-15T06:53:05Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Manly 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2020-05-03T06:20:03Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Normanhurst Boys 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2020-05-03T06:11:10Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Boys 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2020-05-03T06:28:47Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2020-05-03T06:30:54Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Penrith 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2020-05-03T06:32:28Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>St George Girls 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2020-05-03T06:32:58Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2024-01-16T15:00:08Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Girls 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2020-05-03T06:44:51Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2022-11-14T04:40:58Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Tech 2019 w. sol</title>
     <collection>5348</collection>
-    <updated>2020-05-03T06:11:22Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Barker 2019</title>
     <collection>5528</collection>
-    <updated>2025-12-20T05:19:28Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Knox 2019</title>
     <collection>5528</collection>
-    <updated>2025-12-20T12:40:28Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Shore 2019</title>
     <collection>5528</collection>
-    <updated>2025-09-27T09:20:14Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Ascham 2019 w. sol</title>
     <collection>6428</collection>
-    <updated>2025-09-27T11:04:33Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Shore 2019 w. sol</title>
     <collection>6428</collection>
-    <updated>2023-04-25T11:31:40Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2019 w. sol</title>
     <collection>6518</collection>
-    <updated>2024-12-30T00:12:30Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2019 w. sol</title>
     <collection>6518</collection>
-    <updated>2022-09-09T12:38:23Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Normanhurst Boys 2019 w. sol</title>
     <collection>6518</collection>
-    <updated>2022-11-19T01:27:10Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Riverview 2019 w. sol</title>
     <collection>6518</collection>
-    <updated>2026-11-13T12:04:58Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2019 w. sol</title>
     <collection>6518</collection>
-    <updated>2023-01-07T01:01:17Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2019 w. sol</title>
     <collection>6518</collection>
-    <updated>2024-12-30T00:14:04Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2019 w. sol</title>
     <collection>6522</collection>
-    <updated>2026-12-26T00:46:29Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Girls 2019 w. sol</title>
     <collection>6522</collection>
-    <updated>2026-12-25T23:17:52Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Pymble 2019 w. sol</title>
     <collection>6522</collection>
-    <updated>2026-12-25T23:21:56Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Shore 2019 w. sol</title>
     <collection>6526</collection>
-    <updated>2023-04-25T11:48:26Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2019 w. sol</title>
     <collection>6526</collection>
-    <updated>2023-04-25T10:03:38Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Caringbah 2019 w. sol</title>
     <collection>6528</collection>
-    <updated>2026-12-27T07:30:05Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Cherrybrook Tech 2019</title>
     <collection>6528</collection>
-    <updated>2026-03-08T14:00:18Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Hornsby Girls 2019 w. sol</title>
     <collection>6528</collection>
-    <updated>2024-12-31T01:01:49Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>James Ruse 2019 w. sol</title>
     <collection>6528</collection>
-    <updated>2020-09-16T10:03:44Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Newington 2019 w. sol</title>
     <collection>6528</collection>
-    <updated>2020-03-19T11:41:47Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>North Sydney Boys 2019 w. sol</title>
     <collection>6528</collection>
-    <updated>2020-09-05T08:27:24Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Penrith 2019 w. sol</title>
     <collection>6528</collection>
-    <updated>2021-07-18T15:08:38Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Shore 2019 w. sol</title>
     <collection>6528</collection>
-    <updated>2023-04-25T11:42:10Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Boys 2019 w. sol</title>
     <collection>6528</collection>
-    <updated>2021-11-06T00:53:34Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
   </entry>
   <entry xmlns="">
     <title>Sydney Grammar 2019 w. sol</title>
     <collection>6528</collection>
-    <updated>2020-03-19T11:41:40Z</updated>
+    <updated>2027-01-01T09:19:04Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Fort St 2018</title>
+    <collection>1368</collection>
+    <updated>2026-12-23T13:29:23Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2018</title>
+    <collection>1368</collection>
+    <updated>2022-09-09T13:49:01Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Presbyterian 2018 w. sol</title>
+    <collection>1368</collection>
+    <updated>2020-03-29T06:17:35Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2018 w. sol</title>
+    <collection>1368</collection>
+    <updated>2023-05-07T04:56:43Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2018 w. sol</title>
+    <collection>1578</collection>
+    <updated>2021-09-28T13:17:37Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2018</title>
+    <collection>1818</collection>
+    <updated>2026-12-27T16:10:58Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hornsby Girls 2018 w. sol</title>
+    <collection>1818</collection>
+    <updated>2020-04-06T11:48:55Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hurlstone 2018</title>
+    <collection>1818</collection>
+    <updated>2020-04-06T11:48:59Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2018 w. sol</title>
+    <collection>1818</collection>
+    <updated>2026-11-12T12:35:34Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Presbyterian 2018 w. sol</title>
+    <collection>1818</collection>
+    <updated>2026-03-02T13:26:21Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Pymble 2018 w. sol</title>
+    <collection>1818</collection>
+    <updated>2023-01-07T01:20:58Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Riverview 2018</title>
+    <collection>1818</collection>
+    <updated>2023-01-07T01:23:19Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2018 w. sol</title>
+    <collection>1818</collection>
+    <updated>2020-04-06T11:48:34Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2018 w. sol</title>
+    <collection>1818</collection>
+    <updated>2026-10-17T13:37:15Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2018 w. sol</title>
+    <collection>1821</collection>
+    <updated>2026-04-05T07:07:05Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2018</title>
+    <collection>1821</collection>
+    <updated>2026-01-18T09:56:53Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Scots 2018 w. sol</title>
+    <collection>1821</collection>
+    <updated>2026-04-05T07:07:45Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Ascham 2018 w. sol</title>
+    <collection>2478</collection>
+    <updated>2021-09-28T12:39:50Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Manly 2018 w. sol</title>
+    <collection>2478</collection>
+    <updated>2025-09-27T13:43:39Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Shore 2018 w. sol</title>
+    <collection>2478</collection>
+    <updated>2021-09-28T13:07:49Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2018</title>
+    <collection>5028</collection>
+    <updated>2026-05-09T07:57:09Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hurlstone 2018 w. sol</title>
+    <collection>5028</collection>
+    <updated>2026-02-15T04:09:22Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2018 w. sol</title>
+    <collection>5028</collection>
+    <updated>2025-09-25T11:26:36Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Pymble 2018</title>
+    <collection>5028</collection>
+    <updated>2026-02-19T12:13:47Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2018</title>
+    <collection>5098</collection>
+    <updated>2020-04-12T10:47:52Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Boys 2018 w. sol</title>
+    <collection>5098</collection>
+    <updated>2025-12-03T14:53:11Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Penrith 2018</title>
+    <collection>5098</collection>
+    <updated>2025-11-01T11:14:11Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>St George Girls 2018 w. sol</title>
+    <collection>5098</collection>
+    <updated>2026-11-18T13:31:54Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2018 w. sol</title>
+    <collection>5098</collection>
+    <updated>2024-01-10T14:14:39Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2018 w. sol</title>
+    <collection>5098</collection>
+    <updated>2021-10-19T12:09:28Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Tech 2018 w. sol</title>
+    <collection>5098</collection>
+    <updated>2026-11-18T13:15:50Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2018 w. sol</title>
+    <collection>5108</collection>
+    <updated>2020-01-24T20:12:18Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2018 w. sol</title>
+    <collection>5108</collection>
+    <updated>2022-11-20T03:21:16Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Scots 2018 w. sol</title>
+    <collection>5108</collection>
+    <updated>2025-12-03T13:18:05Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2018 w. sol</title>
+    <collection>5108</collection>
+    <updated>2026-09-25T23:46:09Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2018 w. sol</title>
+    <collection>5108</collection>
+    <updated>2026-06-16T11:04:49Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Tech 2018 w. sol</title>
+    <collection>5108</collection>
+    <updated>2024-01-02T00:36:01Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Cherrybrook Tech 2018 w. sol</title>
+    <collection>5218</collection>
+    <updated>2026-02-27T23:42:30Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Kings 2018 w. sol</title>
+    <collection>5218</collection>
+    <updated>2026-02-27T23:43:41Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Cherrybrook Tech 2018 w. sol</title>
+    <collection>5221</collection>
+    <updated>2026-02-27T23:27:09Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2018 w. sol</title>
+    <collection>5222</collection>
+    <updated>2024-01-04T15:52:27Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2018 w. sol</title>
+    <collection>5226</collection>
+    <updated>2020-04-06T12:20:09Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2018 w. sol</title>
+    <collection>5228</collection>
+    <updated>2020-04-05T15:28:01Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Cherrybrook Tech 2018 w. sol</title>
+    <collection>5228</collection>
+    <updated>2026-02-27T23:39:11Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>International Grammar 2018 w. sol</title>
+    <collection>5228</collection>
+    <updated>2022-08-18T07:28:10Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2018 w. sol</title>
+    <collection>5228</collection>
+    <updated>2026-06-06T00:18:58Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2018 w. sol</title>
+    <collection>5228</collection>
+    <updated>2024-01-04T15:48:06Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Riverview 2018 w. sol</title>
+    <collection>5228</collection>
+    <updated>2026-08-31T10:20:17Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Girls 2018 w. sol</title>
+    <collection>5228</collection>
+    <updated>2021-08-22T15:30:32Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Tech 2018 w. sol</title>
+    <collection>5228</collection>
+    <updated>2020-04-05T16:37:55Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Trinity Grammar 2018 w. sol</title>
+    <collection>5228</collection>
+    <updated>2026-01-18T13:21:32Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Boys 2018 w. sol</title>
+    <collection>5231</collection>
+    <updated>2024-06-06T10:40:36Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2018</title>
+    <collection>5232</collection>
+    <updated>2026-04-06T00:31:23Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Boys 2018 w. sol</title>
+    <collection>5232</collection>
+    <updated>2024-06-06T10:40:44Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2018 w. sol</title>
+    <collection>5232</collection>
+    <updated>2024-01-04T15:50:25Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2018 w. sol</title>
+    <collection>5236</collection>
+    <updated>2020-04-06T12:19:43Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2018 w. sol</title>
+    <collection>5238</collection>
+    <updated>2021-09-07T09:06:28Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Fort St 2018 w. sol</title>
+    <collection>5238</collection>
+    <updated>2022-09-09T12:12:15Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>International Grammar 2018 w. sol</title>
+    <collection>5238</collection>
+    <updated>2022-08-18T07:35:14Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2018</title>
+    <collection>5238</collection>
+    <updated>2020-12-13T15:10:26Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Knox 2018</title>
+    <collection>5238</collection>
+    <updated>2021-07-25T12:20:58Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Boys 2018 w. sol</title>
+    <collection>5238</collection>
+    <updated>2026-06-02T12:57:12Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Girls 2018 w. sol</title>
+    <collection>5238</collection>
+    <updated>2026-03-08T13:40:06Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2018</title>
+    <collection>5238</collection>
+    <updated>2025-09-27T09:17:03Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Tech 2018 w. sol</title>
+    <collection>5238</collection>
+    <updated>2020-04-05T16:40:25Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2018 w. sol</title>
+    <collection>5322</collection>
+    <updated>2025-12-17T13:07:04Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Scots 2018 w. sol</title>
+    <collection>5323</collection>
+    <updated>2026-01-18T12:59:07Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2018 w. sol</title>
+    <collection>5326</collection>
+    <updated>2020-04-05T13:37:05Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2019-11-08T10:30:16Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Blacktown Boys 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2022-09-24T06:55:52Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2019-11-08T10:45:23Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Cherrybrook Tech 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2024-01-04T16:17:28Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Fort St 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2019-11-08T10:30:24Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2019-11-08T10:30:28Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Gosford 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2026-06-02T11:09:17Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hornsby Girls 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2019-11-08T10:30:56Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hunters Hill 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2020-09-15T07:17:50Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hurlstone 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2019-11-08T10:30:59Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2019-11-08T10:31:03Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2019-11-08T10:31:08Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Kirrawee 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2019-07-25T06:59:56Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Manly 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2019-11-08T10:31:17Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Normanhurst Boys 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2019-11-08T10:31:26Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Boys 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2019-11-08T10:31:31Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2019-11-08T10:31:36Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Penrith 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2019-11-08T10:31:39Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Shore 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2020-01-25T07:46:02Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>St George Girls 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2019-11-08T10:31:45Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2019-11-08T10:31:50Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Girls 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2019-11-08T10:31:56Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2019-11-08T10:31:58Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Tech 2018 w. sol</title>
+    <collection>5328</collection>
+    <updated>2019-11-08T10:32:01Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2018 w. sol</title>
+    <collection>5331</collection>
+    <updated>2026-05-22T12:48:55Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2018 w. sol</title>
+    <collection>5331</collection>
+    <updated>2026-04-18T13:38:13Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Boys 2018 w. sol</title>
+    <collection>5331</collection>
+    <updated>2019-06-17T17:36:28Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2018 w. sol</title>
+    <collection>5333</collection>
+    <updated>2020-04-05T15:06:04Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2018 w. sol</title>
+    <collection>5333</collection>
+    <updated>2025-09-24T13:32:45Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2018 w. sol</title>
+    <collection>5333</collection>
+    <updated>2021-06-03T05:17:42Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Boys 2018 w. sol</title>
+    <collection>5334</collection>
+    <updated>2025-01-30T09:16:46Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2018 w. sol</title>
+    <collection>5336</collection>
+    <updated>2020-04-05T13:58:34Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2018 w. sol</title>
+    <collection>5336</collection>
+    <updated>2026-06-02T13:57:09Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2019-11-08T09:47:43Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Blacktown Boys 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2019-11-08T09:48:03Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2019-11-08T09:47:49Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Cherrybrook Tech 2018</title>
+    <collection>5338</collection>
+    <updated>2018-10-27T04:45:00Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Fort St 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2019-11-08T09:48:06Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2019-11-08T09:48:10Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Gosford 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2019-11-08T09:48:13Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hornsby Girls 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2019-11-08T09:48:25Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hunters Hill 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2019-11-08T09:48:20Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hurlstone 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2019-11-08T09:49:57Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2026-12-28T01:43:22Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2019-11-08T09:49:00Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Manly 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2019-11-08T09:49:04Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Merewether 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2023-12-09T14:28:03Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Normanhurst Boys 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2026-11-21T03:14:53Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Boys 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2019-11-08T09:49:32Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2019-11-08T09:49:39Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Penrith 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2019-11-08T09:50:23Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>St George Girls 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2020-04-13T17:01:12Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2019-11-08T09:50:41Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Girls 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2019-11-08T09:50:45Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2019-11-08T09:50:49Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Tech 2018 w. sol</title>
+    <collection>5338</collection>
+    <updated>2019-11-08T09:50:50Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2018 w. sol</title>
+    <collection>5341</collection>
+    <updated>2020-04-05T14:01:32Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2018 w. sol</title>
+    <collection>5341</collection>
+    <updated>2025-09-24T13:24:17Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2018 w. sol</title>
+    <collection>5341</collection>
+    <updated>2026-04-04T03:50:00Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Boys 2018 w. sol</title>
+    <collection>5341</collection>
+    <updated>2026-08-08T15:29:31Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2018 w. sol</title>
+    <collection>5343</collection>
+    <updated>2026-12-28T06:59:31Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2018 w. sol</title>
+    <collection>5343</collection>
+    <updated>2020-04-05T06:42:15Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2018 w. sol</title>
+    <collection>5346</collection>
+    <updated>2020-04-05T14:00:25Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2018 w. sol</title>
+    <collection>5346</collection>
+    <updated>2026-04-12T11:01:36Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2018 w. sol</title>
+    <collection>5346</collection>
+    <updated>2025-12-17T14:47:40Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2018 w. sol</title>
+    <collection>5346</collection>
+    <updated>2025-09-27T11:39:50Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2019-11-08T09:45:50Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Blacktown Boys 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2019-11-08T09:20:41Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Caringbah 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2019-11-08T09:20:46Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Fort St 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2019-11-08T09:20:51Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Girraween 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2019-11-08T09:20:54Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Gosford 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2019-11-08T09:20:57Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hornsby Girls 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2019-11-08T09:21:00Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hunters Hill 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2020-04-13T23:14:22Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hurlstone 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2019-11-08T09:21:12Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2019-11-08T09:21:16Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Killara 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2019-11-08T09:21:27Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Manly 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2019-11-08T09:21:34Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Normanhurst Boys 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2019-11-08T09:34:11Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Boys 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2019-11-08T09:23:49Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>North Sydney Girls 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2019-11-08T09:23:27Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Penrith 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2019-11-08T09:24:07Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>St George Girls 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2019-11-08T09:24:23Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2019-11-08T09:24:33Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Girls 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2026-06-08T12:20:07Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2019-11-08T09:24:44Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Tech 2018 w. sol</title>
+    <collection>5348</collection>
+    <updated>2019-11-08T09:24:44Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Shore 2018 w. sol</title>
+    <collection>6428</collection>
+    <updated>2023-04-25T11:31:31Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Baulkham Hills 2018 w. sol</title>
+    <collection>6518</collection>
+    <updated>2023-01-07T01:18:06Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Hornsby Girls 2018 w. sol</title>
+    <collection>6518</collection>
+    <updated>2024-12-30T00:12:18Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>James Ruse 2018 w. sol</title>
+    <collection>6518</collection>
+    <updated>2020-09-06T12:35:39Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Manly 2018 w. sol</title>
+    <collection>6518</collection>
+    <updated>2025-09-10T11:03:34Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Riverview 2018 w. sol</title>
+    <collection>6518</collection>
+    <updated>2026-11-13T12:04:47Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Boys 2018 w. sol</title>
+    <collection>6518</collection>
+    <updated>2024-01-05T05:15:54Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2018 w. sol</title>
+    <collection>6518</collection>
+    <updated>2022-11-19T01:23:38Z</updated>
+  </entry>
+  <entry xmlns="">
+    <title>Sydney Grammar 2018 w. sol</title>
+    <collection>6526</collection>
+    <updated>2024-01-04T16:50:48Z</updated>
   </entry>
 </feed>
