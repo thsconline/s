@@ -1,8 +1,0 @@
-# Prevent Cloudflare from stripping .html 200
-
-/s/yr9/* /s/app.html 200
-/s/yr10/* /s/app.html 200
-/s/yr11/* /s/app.html 200
-/s/yr12/* /s/app.html 200
-
-
