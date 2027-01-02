@@ -174,11 +174,6 @@ function getFileName(viewno, titlex) {
             fieldname = fieldname.replace("w. sol Chemistry CT2", "Chemistry CT2 & Solutions");
             break;
 
-        case "1822":
-            fieldname = titlex + " Chemistry CT3.pdf";
-            fieldname = fieldname.replace("w. sol Chemistry CT3", "Chemistry CT3 & Solutions");
-            break;
-
         case "1823":
             fieldname = titlex + " Chemistry CT3.pdf";
             fieldname = fieldname.replace("w. sol Chemistry CT3", "Chemistry CT3 & Solutions");
