@@ -375,7 +375,6 @@
 	 * Mount React into the existing page wrapper
 	 * supplied by header.html / 404.html.
 	 */
-	 /*
 	const root = document.getElementById("page-wrapper"); 
 	 
 	if (root) {
@@ -397,31 +396,3 @@
 			.createRoot(root)
 			.render(<App />);
 	}
-*/
-/*
- * Mount React.
- *
- * index.html supplies the mount element.
- */
-const root = document.getElementById("react-root");
-
-if (root) {
-	const currentPath = window.location.pathname;
-
-	const isGeneratedRoute =
-		currentPath.includes("/s/v/") ||
-		currentPath.includes("/s/v_standalone/") ||
-		currentPath.includes("/s/em/") ||
-		currentPath.includes("/s/em_standalone/");
-
-	if (!isGeneratedRoute) {
-		const heading = document.createElement("h1");
-		heading.textContent = "thsconline";
-		root.before(heading);
-	}
-
-	ReactDOM
-		.createRoot(root)
-		.render(<App />);
-
-}
