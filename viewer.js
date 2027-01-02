@@ -636,7 +636,7 @@ async function pdfa(input, _viewno, event)
 	{
 		var finalurl = resource?.url || (
 			mode == "download"
-				? viewerUrl.href // downloadUrl doesn't exist as of 2-10-2026
+				? downloaderUrl.href 
 				: viewerUrl.href
 		);
 
