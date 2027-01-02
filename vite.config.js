@@ -10,8 +10,7 @@ export default defineConfig({
 
         rollupOptions: {
             input: {
-                web: "app_web.jsx",
-                router: "app_router.jsx"
+                app: "app.jsx"
             },
 
             output: {
