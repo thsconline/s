@@ -799,6 +799,47 @@ async function fetchWorker(env, objectName, options = {}) {
     );
 }
 
+/* =========================================================
+   REQUEST LOGGING
+   ========================================================= */
+
+function logApiRequest(request) {
+    const cf = request.cf || {};
+    const headers = request.headers;
+    const url = new URL(request.url);
+
+    const log = {
+        event: "api_request",
+        timestamp: new Date().toISOString(),
+
+        // Request
+        method: request.method,
+        path: url.pathname,
+
+        // Network identification
+        ip: headers.get("CF-Connecting-IP"),
+        asn: cf.asn ?? null,
+        organization: cf.asOrganization ?? null,
+        country: cf.country ?? null,
+        colo: cf.colo ?? null,
+
+        // Browser identification
+        userAgent: headers.get("User-Agent"),
+        origin: headers.get("Origin"),
+        referer: headers.get("Referer"),
+
+        // Fetch metadata
+        fetchSite: headers.get("Sec-Fetch-Site"),
+        fetchMode: headers.get("Sec-Fetch-Mode"),
+        fetchDest: headers.get("Sec-Fetch-Dest"),
+
+        // Request characteristics
+        accept: headers.get("Accept"),
+        contentType: headers.get("Content-Type")
+    };
+
+    console.log("[API TRAFFIC]", JSON.stringify(log));
+}
 
 /* =========================================================
    API
@@ -806,6 +847,9 @@ async function fetchWorker(env, objectName, options = {}) {
 
 export async function onRequest(context) {
     const { request, env } = context;
+
+    // Log every incoming request
+    logApiRequest(request);
 
     /*
      * Handle CORS preflight.
